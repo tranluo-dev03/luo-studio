@@ -241,18 +241,24 @@ def load_project(pid):
 KHO_DIR = os.path.normpath(os.path.join(HERE, "..", "..", "SAMPLE", "_chung", "kho-nhan-vat"))
 _KHO = {"mt": 0, "items": {}, "mod": None}
 _KHO_LOCK = threading.Lock()
+# Phần người dùng tự thêm (ảnh + thể loại mới) nằm ở DATA/kho-them; kho_chung.py gộp hai phần, dùng chung cho Studio, Claude và tra-ma.py / video-moi.py.
+os.environ.setdefault("LUO_STUDIO_DATA", DATA)   # để kho_chung và các công cụ Claude gọi nhìn đúng thư mục dữ liệu này
+if KHO_DIR not in sys.path:
+    sys.path.append(KHO_DIR)
+import kho_chung as KC  # noqa: E402
 
 
 def kho_items():
-    f = os.path.join(KHO_DIR, "danh-muc.json")
-    try:
-        mt = os.path.getmtime(f)
-    except OSError:
-        return {}
+    mt = KC.dau_moc()
     if mt != _KHO["mt"]:
-        d = jread(f) or {}
-        _KHO.update(mt=mt, items={r["ma"].upper(): r for r in (d.get("nguoi") or []) + (d.get("bot") or [])})
+        _KHO.update(items={r["ma"].upper(): r for r in KC.tat_ca()}, mt=mt)
     return _KHO["items"]
+
+
+def kho_public():
+    """Danh mục cho giao diện: bỏ link Drive, thêm "pl" (chữ phân loại) và "v" (đổi khi thay ảnh, để trình duyệt tải lại)."""
+    tl = KC.the_loai()
+    return [dict({k: v for k, v in r.items() if k not in ("link", "drive_id", "file")}, pl=KC.phan_loai(r, tl), v=r.get("tao", 0)) for r in kho_items().values()]
 
 
 def kho_code(s):
@@ -262,13 +268,18 @@ def kho_code(s):
         return None
     if s in kho_items():
         return s
-    if re.match(r"(NAM|NU|BOT)-", s):
-        raise ValueError(f"mã {s} không có trong kho nhân vật")
+    if re.match(r"(NAM|NU|BOT)-", s) or s.split("-")[0] in {t["tien_to"] for t in KC.the_loai()}:
+        raise ValueError(f"mã {s} không có trong kho ảnh")
     return None
 
 
 def kho_file(code):
     """Đường dẫn ảnh của một mã trong kho; chưa có trên máy thì tải về theo danh mục."""
+    if kho_items()[code].get("them"):   # ảnh người dùng tự thêm: nằm sẵn trên máy
+        p = KC.anh_them(kho_items()[code])
+        if not os.path.isfile(p):
+            raise ValueError(f"{code}: mất file ảnh trong kho")
+        return p
     if _KHO["mod"] is None:
         with _KHO_LOCK:   # tab Kho nhân vật xin hàng chục ảnh cùng lúc: chỉ một luồng nạp module, và chỉ gán sau khi nạp XONG
             if _KHO["mod"] is None:   # (trước đây gán trước khi nạp xong -> các luồng khác gọi hàm chưa tồn tại -> ảnh lỗi 404)
@@ -288,8 +299,12 @@ def kho_thumb(code, src):
             return dst
         from PIL import Image
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        im = Image.open(src).convert("RGB")
+        im = Image.open(src)
         im.thumbnail((360, 720))
+        if im.mode in ("RGBA", "LA", "PA") or "transparency" in im.info:   # ảnh nền trong suốt (logo, đạo cụ): lót xám nhạt thay vì đen
+            im = im.convert("RGBA")
+            im = Image.alpha_composite(Image.new("RGBA", im.size, (226, 226, 226, 255)), im)
+        im = im.convert("RGB")
         im.save(dst + ".tmp", "JPEG", quality=82)
         os.replace(dst + ".tmp", dst)
         return dst
@@ -1966,7 +1981,22 @@ class H(BaseHTTPRequestHandler):
         if a == "results":
             return self.send_json(results())
         if a == "kho" and m == "GET":   # danh mục kho nhân vật / kho bot (ô chọn mã trong trình sửa biến thể)
-            return self.send_json([{k: v for k, v in r.items() if k not in ("link", "drive_id")} for r in kho_items().values()])
+            return self.send_json(KC.the_loai() if parts[1:] == ["loai"] else kho_public())
+        if a == "kho":   # người dùng tự thêm / sửa / xoá ảnh và thể loại: kho/loai[/<id>], kho/muc[/<mã>]
+            b, what, key = (self.body() if m != "DELETE" else {}), (parts[1:2] or [""])[0], (parts[2:3] or [""])[0]
+            try:
+                raw = base64.b64decode(b["data"]) if b.get("data") else None
+                if what == "loai" and (key or m == "POST"):
+                    return self.send_json(KC.xoa_loai(key) if m == "DELETE" else KC.luu_loai(b, key))
+                if what == "muc" and not key and m == "POST":
+                    if not raw:
+                        raise ValueError("Chưa chọn ảnh")
+                    return self.send_json(KC.them_muc(b, raw))
+                if what == "muc" and key:
+                    return self.send_json(KC.xoa_muc(key) if m == "DELETE" else KC.sua_muc(key, b, raw))
+            except ValueError as e:
+                return self.send_json({"error": str(e)}, 400)
+            return self.send_json({"error": "not found"}, 404)
         if a == "claude":
             return self.claude_api(m, parts[1:], q)
         if a in ("extra-preview", "extra-run") and m == "POST":

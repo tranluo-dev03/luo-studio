@@ -6,29 +6,28 @@ Dùng thay cho việc mở danh-muc.json (63 KB, phần lớn là link Drive) ha
   python SAMPLE/_chung/kho-nhan-vat/tra-ma.py NU-20-30 "hi-vis"                           đoạn mã + chữ trong mô tả
   python SAMPLE/_chung/kho-nhan-vat/tra-ma.py BOT-AIVA INDIA --gon                        chỉ in mã
 
-Mỗi từ là một điều kiện, phải khớp hết (không phân biệt hoa thường): khớp một đoạn của mã, hoặc có trong mô tả.
+Mỗi từ là một điều kiện, phải khớp hết (không phân biệt hoa thường): khớp một đoạn của mã, hoặc có trong mô tả (ảnh người dùng tự thêm: cả tên và phân loại).
 Mã đầy đủ mà không có trong kho -> in "KHÔNG CÓ TRONG KHO" và thoát với mã lỗi 1.
 Cột mô tả (`mo_ta`) chép thẳng vào token NGUOI_<KHOÁ> của biến thể; mã thì ghi vào `refs`."""
-import json
 import os
-import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MA_DAY_DU = re.compile(r"(?:NAM|NU)-\d+-\d+-[A-Z]+-\d+|BOT-[A-Z]+-[A-Z]+-[A-Z]+-\d+")
+sys.path.insert(0, HERE)
+import kho_chung as KC  # noqa: E402 - kho có sẵn + ảnh / thể loại người dùng tự thêm
+
+MA_DAY_DU = KC.MA_CO_SAN
 
 
 def danh_muc():
-    d = json.load(open(os.path.join(HERE, "danh-muc.json"), encoding="utf-8"))
-    return d["nguoi"] + d["bot"]
+    return KC.tat_ca()
 
 
 def dong(r, gon=False):
     """Một dòng gọn cho một mục của danh mục."""
     if gon:
         return r["ma"]
-    loai = " · ".join(str(r[k]) for k in ("gioi", "tuoi", "bot", "loai_bot", "thi_truong") if r.get(k))
-    return f"{r['ma']} | {loai} | {r.get('mo_ta') or '(chưa có mô tả: mở ảnh anh/' + r['ma'] + '.webp)'}"
+    return KC.dong(r)
 
 
 def tra(tu):
@@ -36,12 +35,12 @@ def tra(tu):
     ds = danh_muc()
     co = {r["ma"] for r in ds}
     tu = [t.strip() for t in tu if t.strip()]
-    ma = [t.upper() for t in tu if MA_DAY_DU.fullmatch(t.upper())]
+    ma = [t.upper() for t in tu if MA_DAY_DU.fullmatch(t.upper()) or t.upper() in co]
     if ma and len(ma) == len(tu):   # chỉ gồm các mã đầy đủ: tra từng mã, giữ thứ tự người dùng ghi
         return [r for m in ma for r in ds if r["ma"] == m], [m for m in ma if m not in co]
 
     def khop(r, t):
-        return t.upper() in r["ma"] or t.lower() in (r.get("mo_ta") or "").lower()
+        return t.upper() in r["ma"] or t.lower() in (r.get("mo_ta") or "").lower() or (r.get("them") and t.lower() in KC.phan_loai(r).lower())
     return [r for r in ds if all(khop(r, t) for t in tu)], []
 
 

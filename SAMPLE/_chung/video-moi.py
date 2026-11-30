@@ -615,10 +615,13 @@ def cmd_kiem_tra(a):
                 c.w(f"parse_script: {ex}")
     # refs
     try:
-        _dm = json.load(open(os.path.join(ROOT, "SAMPLE", "_chung", "kho-nhan-vat", "danh-muc.json"), encoding="utf-8"))
-        kho = {r["ma"].upper(): r for r in _dm.get("nguoi", []) + _dm.get("bot", [])}
-    except (OSError, ValueError):
-        kho = {}
+        _kd = os.path.join(ROOT, "SAMPLE", "_chung", "kho-nhan-vat")
+        if _kd not in sys.path:
+            sys.path.append(_kd)
+        import kho_chung   # kho có sẵn + ảnh người dùng tự thêm
+        kho = {r["ma"].upper(): r for r in kho_chung.tat_ca()}; tien_to = {t["tien_to"] for t in kho_chung.the_loai()}
+    except (ImportError, OSError, ValueError):
+        kho, tien_to = {}, set()
     for v in variants:
         refs = v.get("refs")
         if refs is None:
@@ -631,12 +634,12 @@ def cmd_kiem_tra(a):
             for it in items or []:
                 url = it if isinstance(it, str) else (it.get("url") or it.get("ma") or "")
                 ma = str(url).strip().upper()
-                if re.fullmatch(r"[A-Z0-9]+(?:-[A-Z0-9]+)+", ma) and (ma in kho or re.match(r"(NAM|NU|BOT)-", ma)):   # mã kho nhân vật / kho bot
+                if re.fullmatch(r"[A-Z0-9]+(?:-[A-Z0-9]+)+", ma) and (ma in kho or re.match(r"(NAM|NU|BOT)-", ma) or ma.split("-")[0] in tien_to):   # mã kho nhân vật / kho bot
                     if ma not in kho:
-                        c.e(f"[{v.get('name')}] refs.{k}: mã {ma} không có trong kho nhân vật (SAMPLE/_chung/kho-nhan-vat/danh-muc.json)")
+                        c.e(f"[{v.get('name')}] refs.{k}: mã {ma} không có trong kho ảnh (tra bằng SAMPLE/_chung/kho-nhan-vat/tra-ma.py)")
                     else:
                         r = kho[ma]
-                        c.o(f"[{v.get('name')}] refs.{k}: kho {ma} ({' · '.join(str(r[x]) for x in ('gioi', 'tuoi', 'bot', 'loai_bot', 'thi_truong') if r.get(x))})")
+                        c.o(f"[{v.get('name')}] refs.{k}: kho {ma} ({kho_chung.phan_loai(r)})")
                     continue
                 if a.tai_anh:
                     ok, msg = _download_ok(url)

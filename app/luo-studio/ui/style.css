@@ -428,7 +428,7 @@ details.jd-card>summary{cursor:pointer;color:var(--mute);font-size:13px}
 #lb button:hover{background:rgba(255,255,255,.24)}
 #lb .lb-nav{width:44px;height:44px;font-size:28px}#lb .lb-x{position:absolute;top:16px;right:18px;width:36px;height:36px;font-size:22px}
 
-/* tab Kho nhân vật */
+/* tab Kho ảnh */
 .kh{display:flex;flex-direction:column;gap:12px;width:100%}
 .kh-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.kh-bar label{color:var(--dim);font-size:12.5px;margin-left:4px}.kh-bar:empty{display:none}
 .kh-n{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
@@ -438,6 +438,22 @@ details.jd-card>summary{cursor:pointer;color:var(--mute);font-size:13px}
 .kh-img{aspect-ratio:3/4;background:var(--bg);overflow:hidden}.kh-img img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;cursor:zoom-in;display:block}
 .kh-ma{padding:8px 10px 2px;text-align:left;font-family:Consolas,monospace;font-size:12px;font-weight:600;color:var(--text);cursor:copy;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:none;border:0}
 .kh-ma:hover{color:var(--accent2)}
+.kh-img{position:relative}.kh-img.fit img{object-fit:contain}
+.kh-act{position:absolute;top:6px;right:6px;display:flex;gap:4px;opacity:0;transition:.12s}.kh-card:hover .kh-act,.kh-act:focus-within{opacity:1}
+.kh-act .ib{background:rgba(13,15,20,.82);color:var(--text)}.kh-act .ib:hover{background:var(--panel2)}
+.kh-meta b{color:var(--accent2);font-weight:600}
+.kh-note{color:var(--mute);font-size:12.5px}.kh-note span{min-width:0;overflow-wrap:anywhere}.kh-note code{color:var(--text)}
+.kh-hint{color:var(--mute);font-size:12.5px;line-height:1.5;margin-bottom:12px}
+.kh-at{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 12px}
+.kh-f2{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 12px}
+.kh-rf{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px}
+.kh-drop{display:flex;align-items:center;justify-content:center;gap:10px;padding:20px;border:1px dashed var(--line2);border-radius:12px;color:var(--mute);cursor:pointer;font-size:13.5px;text-align:center}
+.kh-drop:hover,.kh-drop.on{border-color:var(--accent);color:var(--text);background:var(--accent-bg)}
+.kh-row{display:grid;grid-template-columns:84px minmax(0,1fr) 32px;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.kh-row>img{width:84px;height:112px;object-fit:contain;background:var(--bg);border-radius:8px}.kh-row textarea{margin-top:8px}
+.kh-rm{display:flex;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:12px;margin-top:5px;overflow-wrap:anywhere}.kh-rm b{color:var(--err);font-weight:550}
+.kh-attr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 32px;gap:8px;align-items:center;margin-bottom:8px}
+@media(max-width:720px){.kh-f2,.kh-rf{grid-template-columns:minmax(0,1fr)}}
 .kh-meta{padding:0 10px 9px;color:var(--mute);font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 .apvpn{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:12px}.apvpn-on{display:flex;align-items:center;gap:8px;font-weight:600;cursor:pointer;white-space:nowrap}.apvpn-on input{width:16px;height:16px;accent-color:var(--accent);margin:0}.apvpn select{width:auto;min-width:260px}.apvpnh{flex-basis:100%;color:var(--mute);font-size:12.5px;line-height:1.5}

@@ -40,6 +40,15 @@ python SAMPLE/_chung/kho-nhan-vat/tra-ma.py BOT-AIVA INDIA --gon                
 
 Khi người dùng ghi mã vào ô mô tả nhóm biến thể (hoặc ô yêu cầu thêm / insight / cấu trúc lúc phân tích video), Studio tự tra và chèn sẵn dòng thông tin của từng mã vào lời giao việc cho Claude; mã không có trong kho thì Studio báo ngay khi bấm viết biến thể.
 
-## Thêm nhân vật mới
+## Ảnh và thể loại người dùng tự thêm
+
+Trong Studio, tab **Kho ảnh**: nút **Thêm ảnh** (nhiều ảnh một lần, chọn file / kéo thả / dán) và **Thêm thể loại** (nền, đạo cụ, trang phục, logo... tự đặt tên, tiền tố mã, cách dùng, các nhóm phân loại).
+
+- Lưu ở `userdata/studio/kho-them/` (`danh-muc.json` + `anh/`), tách khỏi kho có sẵn nên cập nhật Studio không mất. Không sửa tay khi Studio đang chạy.
+- Mã tự sinh: người `NU-20-30-AUMY-101`, bot `BOT-AIVA-DEF-AUMY-101` (số từ 101 để không đụng mã có sẵn); thể loại khác `<TIỀN TỐ>-<TÊN ẢNH>-01`, vd. `NEN-QUAN-CA-PHE-01`. Cũng đặt tay được.
+- Dùng y như mã có sẵn: ghi ở `refs` (`"NEN_HOC": "NEN-QUAN-CA-PHE-01"`), ô "mã kho ảnh", ô mô tả nhóm biến thể, `tra-ma.py NEN-`.
+- `kho_chung.py` gộp hai phần; mọi nơi đọc kho (Studio, Claude, `tra-ma.py`, `video-moi.py`) đều qua file này.
+
+## Thêm nhân vật vào kho có sẵn (phát hành cho mọi máy)
 
 Thêm một mục vào `danh-muc.json` (mã, phân loại, `link`, `drive_id`, `mo_ta`) rồi chạy `tai-anh.py <MÃ>`. Link Drive phải chia sẻ công khai. `mo_ta` viết tiếng Anh theo ảnh, dạng `<tuổi, da, tóc, dáng>; <trang phục>`.

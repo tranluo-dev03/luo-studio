@@ -5,6 +5,9 @@ Nguồn sự thật của số phiên bản: dòng đầu của `version.txt` (c
 
 ## [Chưa phát hành]
 
+- Tab **Kho ảnh** (trước là Kho nhân vật): thêm ảnh của bạn vào kho (nhiều ảnh một lần, kéo thả, dán), sửa / xoá ảnh đã thêm; tự tạo thể loại mới
+  (nền, đạo cụ, trang phục, logo...) với tiền tố mã, cách dùng và nhóm phân loại riêng. Lưu trong `userdata`, cập nhật Studio không mất. Claude và ô mã trong trình sửa dùng được mã tự thêm.
+
 ## [1.4.0] - 2026-11-17
 
 - Tab **Video mới (Claude)**: giao video gốc cho Claude CLI phân tích, tự tạo kịch bản + biến thể, chạy thử, góp ý (chung/từng cảnh, kèm ảnh) rồi gen lại.

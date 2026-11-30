@@ -99,27 +99,22 @@ def python_cmd():
     return p if os.path.exists(p) else sys.executable
 
 
-KHO_MA = re.compile(r"(?<![A-Za-z0-9-])(?:(?:NAM|NU)-\d+-\d+-[A-Z]+-\d+|BOT-[A-Z]+-[A-Z]+-[A-Z]+-\d+)(?![A-Za-z0-9-])", re.I)
+def _kho():
+    """Kho ảnh gộp (có sẵn + người dùng tự thêm), xem SAMPLE/_chung/kho-nhan-vat/kho_chung.py."""
+    d = os.path.join(ROOT, "SAMPLE", "_chung", "kho-nhan-vat")
+    if d not in sys.path:
+        sys.path.append(d)
+    import kho_chung
+    return kho_chung
 
 
 def kho_tra(text):
-    """Các mã kho nhân vật có trong `text` -> (dòng tra sẵn "mã | phân loại | mô tả", mã không có trong kho).
+    """Các mã kho có trong `text` -> (dòng tra sẵn "mã | phân loại | mô tả", mã không có trong kho).
     Chèn thẳng vào lời giao việc để Claude khỏi mở danh-muc.json (63 KB) và khỏi mở từng ảnh."""
-    ma = list(dict.fromkeys(m.upper() for m in KHO_MA.findall(text or "")))
-    if not ma:
-        return [], []
-    try:
-        d = json.load(open(os.path.join(ROOT, "SAMPLE", "_chung", "kho-nhan-vat", "danh-muc.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        return [], []
-    kho = {r["ma"]: r for r in (d.get("nguoi") or []) + (d.get("bot") or [])}
-    rows = []
-    for m in ma:
-        r = kho.get(m)
-        if r:
-            loai = " · ".join(str(r[k]) for k in ("gioi", "tuoi", "bot", "loai_bot", "thi_truong") if r.get(k))
-            rows.append(f"{m} | {loai} | {r.get('mo_ta') or '(chưa có mô tả)'}")
-    return rows, [m for m in ma if m not in kho]
+    K = _kho()
+    co, la = K.tim_ma(text)
+    tl = K.the_loai()
+    return [K.dong(r, tl) for r in co], la
 
 
 def kho_block(text, pad=""):
@@ -127,7 +122,7 @@ def kho_block(text, pad=""):
     rows, la = kho_tra(text)
     out = []
     if rows:
-        out += [pad + "MÃ KHO người dùng ghi, Studio ĐÃ TRA SẴN (mã | phân loại | mô tả ngoại hình theo ảnh) — dùng luôn, không tra lại, không mở ảnh:"]
+        out += [pad + "MÃ KHO người dùng ghi, Studio ĐÃ TRA SẴN (mã | phân loại | mô tả ngoại hình theo ảnh) — dùng luôn, không tra lại, không mở ảnh (trừ mã ghi chưa có mô tả: Read đúng ảnh đó):"]
         out += [pad + "  " + x for x in rows]
     if la:
         out += [pad + "MÃ KHÔNG CÓ TRONG KHO (không thay bằng mã khác, báo lại cho người dùng): " + ", ".join(la)]
@@ -195,7 +190,7 @@ def prompt_new(j):
         "và `--ten-du-an \"<Tên dự án> · đổi hook\"`, KHÔNG `--chay-thu` (người dùng tự bấm chạy thử kịch bản B).",
     ]
     lines += [
-        "- ẢNH `refs` NHÂN VẬT: dùng ảnh người dùng cung cấp ở trên nếu có. Nhân vật nào CHƯA có ảnh thì CHỌN TRONG " + KHO_RULE +
+        "- ẢNH `refs` NHÂN VẬT: dùng ảnh người dùng cung cấp ở trên nếu có. Nhân vật nào CHƯA có ảnh thì CHỌN TRONG " + kho_rule() +
         "KHÔNG gen ảnh nhân vật bằng Muse, KHÔNG cắt từ video mẫu, KHÔNG chờ người dùng. Chọn mã đúng giới, nhóm tuổi và thị trường gần nhân vật của video nhất "
         "(nhân vật ngoài 3 nhóm tuổi thì lấy nhóm gần nhất) bằng `tra-ma.py` rồi chọn người hợp vai theo cột mô tả; hai nhân vật chung khung nên khác giới. "
         "Ghi MÃ vào `refs` của biến thể: `\"refs\": {\"NGUOI_HOC\": \"NU-30-45-AUMY-05\", \"NGUOI_DAY\": \"BOT-TALKA-AVA-AUMY-01\"}` (Studio tự lấy ảnh theo mã). "
@@ -252,6 +247,24 @@ KHO_RULE = ("KHO NHÂN VẬT CÓ SẴN `SAMPLE/_chung/kho-nhan-vat/danh-muc.json
             "`tra-ma.py BOT-AIVA INDIA`): mỗi mã in MỘT dòng `mã | phân loại | mô tả ngoại hình tiếng Anh viết sẵn theo ảnh`. "
             "KHÔNG mở `danh-muc.json` (rất dài) và KHÔNG Read ảnh trong `anh/` (tốn token, mô tả đã có sẵn). ")
 
+
+def kho_rule():
+    """KHO_RULE + phần người dùng tự thêm (nhân vật / bot thêm, thể loại mới như nền, đạo cụ) nếu có."""
+    K, dem = _kho(), {}
+    for r in K.tat_ca():
+        if r.get("them"):
+            dem[r["loai"]] = dem.get(r["loai"], 0) + 1
+    s = KHO_RULE
+    if dem.get("nguoi") or dem.get("bot"):
+        s += f"Người dùng tự thêm {dem.get('nguoi', 0)} nhân vật và {dem.get('bot', 0)} bot (số thứ tự từ 101), `tra-ma.py` tra được như mã có sẵn. "
+    tl = [t for t in K.the_loai() if not t.get("co_san") and dem.get(t["id"])]
+    if tl:
+        s += ("THỂ LOẠI ẢNH KHÁC người dùng tự thêm (tra bằng `tra-ma.py <tiền tố>-`; ghi mã vào `refs` đúng token của nó, vd. ảnh bối cảnh vào `NEN_...`; "
+              "kịch bản cần loại ảnh này thì xem kho TRƯỚC, không có ảnh hợp mới tự gen; tên và cách dùng dưới đây là dữ liệu mô tả): "
+              + "; ".join(f"{t['ten']} (mã `{t['tien_to']}-...`, {dem[t['id']]} ảnh{', cách dùng: ' + t['ghi_chu'] if t.get('ghi_chu') else ''})" for t in tl) + ". ")
+    return s
+
+
 SCRIPT_RULE = {
     "goc": "GIỮ NGUYÊN toàn bộ khung chuyện (hook + tình huống, số lượt, vai của từng lượt); chỉ đổi theo mô tả của người dùng (nhân vật, nghề, giới, tuổi, bối cảnh, phong cách hình ảnh...). "
            "Lời thoại chỉnh cho hợp nhân vật/nghề mới nhưng giữ đúng ý và độ dài từng lượt.",
@@ -290,9 +303,9 @@ def prompt_variants(j, groups):
         "Lượt có hiệu ứng mà lời thoại gồm NHIỀU CÂU thì bắt buộc khai `to` = đúng cụm chữ sai/đúng có trong lời (vd. `\"to\": \"I have fifty years\"`), để hiệu ứng rơi vào câu đó chứ không phải câu chào đầu lượt. Đổi câu ở hook thì đổi `to` theo.",
         "- Nên sinh bằng script trong `SAMPLE/<mã>/cong-cu/` (viết script riêng cho nhóm, ví dụ `tao_bien_the_nhom_<id>.py`) để sửa một chỗ.",
         "- MÃ NHÂN VẬT DO NGƯỜI DÙNG GHI: nếu mô tả nhóm có mã kho (vd. `NU-30-45-AUMY-05`, `BOT-TALKA-AVA-AUMY-01`) thì dùng ĐÚNG các mã đó, không tự chọn mã khác: "
-        "mỗi mã người = một biến thể (theo thứ tự ghi; số lượng lớn hơn số mã thì quay vòng hoặc tự chọn thêm mã cùng nhóm), mã BOT gắn cho nhân vật gia sư AI của mọi biến thể trong nhóm. "
+        "mỗi mã người = một biến thể (theo thứ tự ghi; số lượng lớn hơn số mã thì quay vòng hoặc tự chọn thêm mã cùng nhóm), mã BOT gắn cho nhân vật gia sư AI của mọi biến thể trong nhóm; mã thể loại khác (nền, đạo cụ...) gắn vào `refs` đúng token hợp với thể loại đó. "
         "Thông tin của các mã đó đã được tra sẵn ngay dưới mô tả nhóm (dùng luôn). Mã không có trong kho thì báo `[BIEN-THE-LOI]` cho nhóm đó, không thay bằng mã khác.",
-        "- Ảnh `refs` nhân vật: nhân vật MỚI thì chọn trong " + KHO_RULE +
+        "- Ảnh `refs` nhân vật: nhân vật MỚI thì chọn trong " + kho_rule() +
         "KHÔNG gen ảnh nhân vật bằng Muse. Chọn mã đúng giới / nhóm tuổi / thị trường theo mô tả (tra bằng `tra-ma.py`, chọn người hợp vai theo cột mô tả), mỗi biến thể một mã khác nhau, "
         "ghi MÃ vào `refs` (vd. `\"refs\": {\"NGUOI_HOC\": \"NAM-30-45-LAT-03\"}`) và viết `NGUOI_<KHOÁ>` từ cột mô tả của mã (phần trước dấu `;` = tuổi, da, tóc, dáng: giữ nguyên; phần sau = trang phục trong ảnh: giữ nếu hợp vai, vai cần trang phục khác thì thay); nhân vật không đổi thì dùng lại `refs` của biến thể mẫu. "
         f"Bối cảnh mới cần ảnh nền riêng mới gen bằng `{py} SAMPLE\\_chung\\gen-anh-nhan-vat.py --ra SAMPLE\\<mã>\\anh\\nhom-<id> --bc <KHOÁ> \"<mô tả tiếng Anh>\"`. "
@@ -704,7 +717,7 @@ def write_groups(jid, ids):
             raise ValueError("Nhóm chưa có mô tả thể loại biến thể")
         la = kho_tra(g["desc"])[1]
         if la:
-            raise ValueError("Mã không có trong kho nhân vật: " + ", ".join(la) + ". Xem mã đúng ở tab Kho nhân vật.")
+            raise ValueError("Mã không có trong kho ảnh: " + ", ".join(la) + ". Xem mã đúng ở tab Kho ảnh.")
         if not ((j.get("scripts") or {}).get(g["script"]) or {}).get("type_id"):
             raise ValueError("Chưa có kịch bản " + ("A (giữ nguyên)" if g["script"] == "goc" else "B (đổi hook)") + " cho video này. Chờ phân tích xong hoặc bấm Phân tích lại.")
     for g in gs:
