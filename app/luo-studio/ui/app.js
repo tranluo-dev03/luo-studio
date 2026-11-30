@@ -948,7 +948,7 @@ async function pageApi(auto) {
   // Tài khoản báo hết hạn mức: LUO-API tự tắt + ghi quota_hit {at, reopen_at}; người dùng tự bật lại (~12 giờ sau).
   const qhit = a => { const h = a.quota_hit; if (!h || !h.at || a.enabled) return "";
     const left = (h.reopen_at || h.at + 43200) - Date.now() / 1000, t = s => new Date(s * 1000).toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit" });
-    if (h.kind === "plan") return `<div class="apqhit plan" title="${esc(h.msg || "")}"><b>Hết hạn mức gói</b> · tự tắt lúc ${t(h.at)} · Muse báo hết sạch hạn mức của gói, đòi nâng cấp (không phải limit 24 giờ), chờ sẽ không tự hồi: gia hạn / nạp gói rồi mới bật lại</div>`;
+    if (h.kind === "plan") return `<div class="apqhit plan" title="${esc(h.msg || "")}"><b>Hết hạn mức gói</b> · tự tắt lúc ${t(h.at)} · Muse báo hết sạch hạn mức của gói, đòi nâng cấp (không phải limit 24 giờ): nâng gói, hoặc chờ Muse làm mới hạn mức, rồi bật lại</div>`;
     return `<div class="apqhit" title="${esc(h.msg || "")}"><b>Hết hạn mức</b> · tự tắt lúc ${t(h.at)} · ${left > 0 ? `mở lại sau ~${left >= 3600 ? Math.ceil(left / 3600) + " giờ" : Math.ceil(left / 60) + " phút"} (từ ${t(h.reopen_at || h.at + 43200)})` : `<span class="ok">đã đủ ~12 giờ, có thể bật lại</span>`}</div>`; };
   const acc = a => { const q = a.quota || {}, pct = quotaPct(q), extra = q.extra_used_pct != null, dd = days(a), bad = a.ok === false;
     return `<div class="card apacc ${a.enabled ? "" : "off"}" data-id="${a.id}">

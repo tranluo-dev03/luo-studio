@@ -58,18 +58,19 @@ QUOTA_TEXT_RE = re.compile(r"额度不足|积分不足|out of (?:credits|tokens)
                            r"(?:limit|quota|cap\b|allowance|used (?:up|all)|maxed out|limited to)[^.!?\n]{0,80}(?:24[ -]?h(?:ours?|rs?)?\b|24 giờ)|"
                            r"(?:cap|allowance|quota)\b[^.!?\n]{0,40}(?:reached|used up|exhausted|maxed|full|hit)|maxed out your|"
                            r"(?:only|up to|maximum of|max\.?) [^.!?\n]{0,40}\b(?:per|every|each|a|in) (?:24[ -]?h(?:ours?|rs?)?\b|day\b)|"
-                           r"(?:credits?|balance)[^.!?\n]{0,30}(?:exhausted|used up|depleted|run out|ran out)|"
-                           r"(?:ran|run) out of (?:credits|tokens|usage)|subscription (?:limit|quota|credits)|budget (?:is |was |has been )?(?:still )?exhausted|"
-                           r"used (?:up )?all (?:of )?(?:your|the) [\w ]{0,20}(?:credits|tokens|quota|usage)", re.I)
-# Trong các lỗi limit ở trên: loại "HẾT GÓI" (hết sạch hạn mức của gói, Muse đòi nâng cấp / mua thêm) khác với limit tạm
-# (24 giờ / theo ngày / tốc độ: chờ là dùng lại). Hết gói = có dấu hiệu nâng cấp/hết credit VÀ không nhắc thời hạn chờ.
-PLAN_TEXT_RE = re.compile(r"upgrade (?:now|today|your (?:plan|account|subscription)|to (?:continue|keep|get|unlock|a higher|pro|plus|premium)|for more)|"
-                          r"out of (?:credits|tokens)|积分不足|no (?:more )?(?:credits|tokens) (?:left|remaining)|"
-                          r"(?:credits?|plan|subscription|balance)[^.!?\n]{0,30}(?:exhausted|used up|depleted|run out|ran out|expired)|"
-                          r"(?:ran|run) out of (?:credits|tokens|usage)|(?:monthly|plan|subscription) (?:limit|quota|allowance|credits)|"
-                          r"used (?:up )?all (?:of )?(?:your|the) [\w ]{0,20}(?:credits|tokens)|buy more|top up|purchase (?:more )?credits|renew your", re.I)
-TEMP_LIMIT_RE = re.compile(r"24[ -]?h|24 giờ|twenty-four|daily|today|tomorrow|hourly|per day|last 24|past 24|"
-                           r"in (?:\d+|a few|an?) (?:hours?|minutes?)|resets?\b|rate limit|too many requests", re.I)
+                           r"your [\w ]{0,20}(?:credits|tokens)[^.!?\n]{0,20}(?:exhausted|used up|depleted|run out|ran out)|"
+                           r"you(?:'ve|’ve| have)? (?:ran|run) out of (?:[\w ]{0,20}(?:credits|tokens)|usage)|budget (?:is |was |has been )?(?:still )?exhausted|"
+                           r"used (?:up )?(?:all (?:of )?)?your [\w ]{0,20}(?:credits|tokens|quota)|you have no (?:more )?(?:credits|tokens)|"
+                           r"subscription (?:limit|quota|credits)|upgrade (?:your plan )?to (?:continue|keep) (?:generating|creating|using)", re.I)
+# Trong các lỗi limit ở trên: loại "HẾT GÓI" (hết sạch token của gói, Muse đòi nâng cấp) khác limit tạm 24 giờ / theo ngày.
+# Câu thật: "You've reached your usage limit. Upgrade now or invite friends to get more Muse tokens. Your full weekly usage
+# will reset…" -> HẾT GÓI dù có chữ reset/weekly. Chỉ mốc 24 giờ / ngày / tốc độ / budget video mới kéo về limit tạm.
+PLAN_TEXT_RE = re.compile(r"\bupgrade (?:now|your|to|for)\b|get more Muse tokens|积分不足|out of (?:credits|tokens)|"
+                          r"no (?:more )?(?:credits|tokens)\b|(?:credits|tokens|plan|subscription)[^.!?\n]{0,30}(?:exhausted|used up|depleted|run out|ran out|expired)|"
+                          r"(?:ran|run) out of|used (?:up )?(?:all (?:of )?)?your [\w ]{0,20}(?:credits|tokens|quota)|"
+                          r"(?:monthly|plan|subscription) (?:limit|quota|allowance|credits)|buy more|purchase (?:more )?credits", re.I)
+TEMP_LIMIT_RE = re.compile(r"24[ -]?h|24 giờ|twenty-four|\bdaily\b|tomorrow|\bhourly\b|per day|budget|"
+                           r"in (?:\d+|a few|an?) (?:hours?|minutes?)|rate limit|too many requests|video limit", re.I)
 
 
 def is_plan_exhausted(msg: str) -> bool:
@@ -1503,8 +1504,9 @@ class MuseEngine:
                 except Exception:  # noqa: BLE001
                     pass
             tail = st.get("tail") or ""
-            if QUOTA_TEXT_RE.search(tail) and not busy:
-                raise MuseGenerationError(f"账号额度不足: {tail[-300:]}")
+            qm = QUOTA_TEXT_RE.search(tail)
+            if qm and not busy:   # trích quanh câu limit (không lấy cuối trang): phân loại hết gói / 24 giờ dựa vào câu này
+                raise MuseGenerationError(f"账号额度不足: {tail[max(0, qm.start() - 80):qm.end() + 220]}")
             cnt, txt = st.get("agentCount") or 0, st.get("lastText") or ""
             if cnt > base_agent_cnt and txt and not busy and len(atts) <= base_att_cnt and not MEDIA_REPORT_RE.search(txt):
                 if txt == last_txt:

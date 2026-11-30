@@ -447,7 +447,7 @@ class Vpn:
                     log.warning("【vpn】trang Touch VPN chưa sẵn sàng: %s", c.evaluate("location.href+' | '+(document.body?document.body.innerText.slice(0,200):'')", timeout=5))
                 except Exception:  # noqa: BLE001
                     pass
-                raise VpnError("Trình duyệt không nạp được Touch VPN (Google Chrome 137+ chặn --load-extension; cần Edge hoặc Chromium)")
+                raise VpnError("Trang Touch VPN không mở được (tiện ích treo, hoặc trình duyệt chặn --load-extension: cần Edge / Chromium)")
             loc = self.location(key, st.get("rows") or None)
             if st.get("on") and st.get("loc") == loc:
                 pass
@@ -507,11 +507,12 @@ class Vpn:
 
 
 class _AccBrowser:
-    __slots__ = ("acc", "proc", "port", "cdp", "profile", "checked", "started")
+    __slots__ = ("acc", "proc", "port", "cdp", "profile", "checked", "started", "fresh")
 
     def __init__(self, acc, proc, port, cdp, profile):
         self.acc, self.proc, self.port, self.cdp, self.profile = acc, proc, port, cdp, profile
         self.checked = self.started = time.time()
+        self.fresh = True   # engine chưa nhận trình duyệt này (chưa đặt cookie): lần get() đầu trả "mới"
 
     def alive(self) -> bool:
         return bool(self.proc and self.proc.poll() is None and self.cdp and self.cdp.alive)
@@ -543,22 +544,63 @@ class AccountBrowsers:
         with self._acc_lock(acc):
             b = self._b.get(acc)
             if b and b.alive():
-                if time.time() - b.checked > self.RECHECK:
-                    b.checked = time.time()
-                    if not self.vpn.is_on(b.cdp, b.port):
-                        log.warning("【vpn】Touch VPN của %s bị ngắt, nối lại", acc)
-                        self.vpn.connect(b.cdp, b.port, acc)
-                return b, False
-            if b:
-                self._kill(b)
-            b = self._launch(acc)
-            try:
-                self.vpn.connect(b.cdp, b.port, acc)
-            except Exception:
-                self._kill(b)
-                raise
-            self._b[acc] = b
+                if time.time() - b.checked <= self.RECHECK or self._still_on(acc, b):
+                    new, b.fresh = b.fresh, False
+                    return b, new
+            b = self._open(acc)
+            b.fresh = False
             return b, True
+
+    def _still_on(self, acc: str, b: _AccBrowser) -> bool:
+        """Kiểm lại VPN của trình duyệt đang mở. `checked` chỉ ghi khi VPN chắc chắn còn bật: nối lại hỏng thì KHÔNG được
+        dùng tiếp trình duyệt này (sẽ gen bằng IP thật) mà phải mở lại."""
+        if not self.vpn.is_on(b.cdp, b.port):
+            # Trang tiện ích có khi treo trắng trong khi proxy vẫn chạy: IP ra ngoài đúng IP VPN đã đo thì vẫn ổn.
+            known = (self.vpn.ips.get(acc) or {}).get("ip") or ""
+            try:
+                ip = self.vpn._measure_ip(b.cdp, b.port) if known else ""
+            except Exception:  # noqa: BLE001
+                ip = ""
+            if not (ip and ip == known):
+                log.warning("【vpn】Touch VPN của %s bị ngắt, nối lại", acc)
+                try:
+                    self.vpn.connect(b.cdp, b.port, acc)
+                except Exception as exc:  # noqa: BLE001
+                    log.warning("【vpn】%s: nối lại không được (%s), mở lại trình duyệt", acc, exc)
+                    return False
+        b.checked = time.time()
+        return True
+
+    def _others_ip(self, acc: str) -> set:
+        return {v.get("ip") for k, v in list(self.vpn.ips.items()) if k != acc and self.peek(k) and v.get("ip")}
+
+    def _open(self, acc: str) -> _AccBrowser:
+        """Mở trình duyệt mới (bỏ cái cũ) + bật VPN, hỏng thì mở lại một lần nữa. IP trùng tài khoản khác đang mở thì thử nơi khác."""
+        last: Exception | None = None
+        for _ in range(2):
+            old = self._b.pop(acc, None)
+            if old:
+                self._kill(old)
+            b = None
+            try:
+                b = self._launch(acc)
+                info = self.vpn.connect(b.cdp, b.port, acc)
+                tried: set = {info.get("loc")}
+                for i in range(3):
+                    if not info.get("ip") or info["ip"] not in self._others_ip(acc):
+                        break
+                    log.info("【vpn】%s: IP %s trùng tài khoản khác, thử nơi khác (%d/3)", acc, info["ip"], i + 1)
+                    tried.add(self.vpn.reroll(acc, exclude=tried))
+                    info = self.vpn.connect(b.cdp, b.port, acc)
+                b.checked = time.time()
+                self._b[acc] = b
+                return b
+            except Exception as exc:  # noqa: BLE001
+                last = exc
+                log.warning("【vpn】%s: mở trình duyệt VPN lỗi: %s", acc, exc)
+                if b:
+                    self._kill(b)
+        raise last or VpnError("Không mở được trình duyệt VPN")
 
     def _launch(self, acc: str) -> _AccBrowser:
         exe = self.vpn.ensure_browser()
@@ -614,32 +656,42 @@ class AccountBrowsers:
         """Nút "Đổi IP": chọn nơi khác trong vùng, nối lại và đo IP; IP trùng IP cũ (hoặc IP tài khoản khác đang dùng)
         thì thử nơi khác (vd. New York / Newark chung dải IP). Trình duyệt VPN chưa mở thì mở luôn để IP mới có hiệu lực ngay."""
         old_ip = (self.vpn.ips.get(acc) or {}).get("ip") or ""
-        others = {v.get("ip") for k, v in self.vpn.ips.items() if k != acc and k in self._b and v.get("ip")}
+        others = self._others_ip(acc)
         with self._acc_lock(acc):
-            b = self._b.get(acc)
-            if not b or not b.alive():
-                if b:
-                    self._kill(b)
-                b = self._launch(acc)
-                self._b[acc] = b
-            tried: set = set()
-            info: dict = {}
-            fallback: dict | None = None
-            for i in range(max(1, tries)):
-                tried.add(self.vpn.reroll(acc, exclude=tried))
+            b = self.peek(acc)
+            if not b or not self._still_on(acc, b):   # chưa mở, hoặc tiện ích treo: mở lại
+                b = self._open(acc)
+            try:
+                return self._change_ip(acc, b, old_ip, others, tries)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("【vpn】%s: đổi IP lỗi (%s), mở lại trình duyệt rồi thử lần nữa", acc, exc)
+            b = self._open(acc)
+            try:
+                return self._change_ip(acc, b, old_ip, others, tries)
+            except Exception:   # vẫn hỏng: đóng hẳn, không để trình duyệt mất VPN lại cho lượt gen sau
+                self._b.pop(acc, None)
+                self._kill(b)
+                raise
+
+    def _change_ip(self, acc: str, b: _AccBrowser, old_ip: str, others: set, tries: int) -> dict:
+        tried: set = set()
+        info: dict = {}
+        fallback: dict | None = None
+        for i in range(max(1, tries)):
+            tried.add(self.vpn.reroll(acc, exclude=tried))
+            info = self.vpn.connect(b.cdp, b.port, acc)
+            ip = info.get("ip") or ""
+            if ip and ip != old_ip and ip not in others:
+                break
+            if ip and ip != old_ip and fallback is None:
+                fallback = dict(info)   # khác IP cũ nhưng trùng tài khoản khác: giữ làm phương án cuối
+            log.info("【vpn】%s: %s ra IP %s trùng, thử nơi khác (%d/%d)", acc, info.get("loc"), ip or "?", i + 1, tries)
+        else:
+            if fallback:   # không tìm được IP "riêng": quay về nơi cho IP khác IP cũ
+                self.vpn.assign(acc, fallback["loc"])
                 info = self.vpn.connect(b.cdp, b.port, acc)
-                ip = info.get("ip") or ""
-                if ip and ip != old_ip and ip not in others:
-                    break
-                if ip and ip != old_ip and fallback is None:
-                    fallback = dict(info)   # khác IP cũ nhưng trùng tài khoản khác: giữ làm phương án cuối
-                log.info("【vpn】%s: %s ra IP %s trùng, thử nơi khác (%d/%d)", acc, info.get("loc"), ip or "?", i + 1, tries)
-            else:
-                if fallback:   # không tìm được IP "riêng": quay về nơi cho IP khác IP cũ
-                    self.vpn.assign(acc, fallback["loc"])
-                    info = self.vpn.connect(b.cdp, b.port, acc)
-            b.checked = time.time()
-            return dict(info, old_ip=old_ip, tries=len(tried), same=bool(old_ip) and info.get("ip") == old_ip)
+        b.checked = time.time()
+        return dict(info, old_ip=old_ip, tries=len(tried), same=bool(old_ip) and info.get("ip") == old_ip)
 
     def idle_since(self, acc: str) -> float:
         b = self._b.get(acc)

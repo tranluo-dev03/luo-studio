@@ -215,7 +215,7 @@ def _quota_hit(aid: str, msg: str):
     now = int(time.time())
     if kind == "plan":
         store.update_account(aid, enabled=False, quota_hit={"at": now, "kind": "plan", "reopen_at": 0, "msg": str(msg)[:200]})
-        store.mark(aid, True, "Hết hạn mức GÓI Muse (đòi nâng cấp): tự tắt tài khoản, chờ không tự hồi")
+        store.mark(aid, True, "Hết hạn mức GÓI Muse (đòi nâng cấp): tự tắt tài khoản")
     else:
         store.update_account(aid, enabled=False, quota_hit={"at": now, "kind": "limit", "reopen_at": now + QUOTA_REOPEN_H * 3600,
                                                             "msg": str(msg)[:200]})
@@ -2072,7 +2072,7 @@ VPN_DAILY_PENDING: set = set()   # tài khoản đến lượt đổi IP hằng 
 
 
 def _vpn_daily_tick():
-    """Tự đổi IP mọi tài khoản mỗi 24 giờ (bật ở tab Tài khoản). Tài khoản đang mở trình duyệt VPN: đổi nơi + nối lại ngay
+    """Tự đổi IP mọi tài khoản mỗi `daily_hours` giờ (bật ở tab Tài khoản). Tài khoản đang mở trình duyệt VPN: đổi nơi + nối lại ngay
     (đảm bảo ra IP khác); chưa mở: đổi nơi đã lưu, IP mới có khi dùng lần sau. Tài khoản đang gen thì để tới khi rảnh."""
     vpn = engine.vpn
     if not vpn.enabled:
