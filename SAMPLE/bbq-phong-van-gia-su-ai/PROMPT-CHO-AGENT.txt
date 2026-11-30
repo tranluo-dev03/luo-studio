@@ -1,0 +1,6 @@
+Thể loại bbq-phong-van-gia-su-ai. Chỉ thêm biến thể: sửa bảng trong cong-cu/tao_bien_the.py, giữ đúng tập token và thứ tự 47 lượt.
+- Cảnh không lời: text = "[KHONG LOI]" (lượt 1, 5-9, 16, 17, 22).
+- Phần 1 lượt "phan": 1, phần 2 "phan": 2. Cặp sai/đúng ở lượt 34-35, đổi thì đổi cả "to".
+- Tên token không được kết thúc bằng _HOC/_CHONG/_BAN/_JEFA/_CHI/_DAY nếu không thuộc nhân vật đó (bị lọc theo phần).
+- refs chỉ dùng ảnh AI người dùng cung cấp.
+Tự kiểm: runtime hoặc .venv\Scripts\python.exe SAMPLE\_chung\video-moi.py kiem-tra <kịch bản> <biến thể>

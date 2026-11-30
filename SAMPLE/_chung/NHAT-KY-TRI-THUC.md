@@ -1200,3 +1200,11 @@ Người dùng báo 6 lỗi; nguyên nhân đã chứng minh bằng số đo tr�
 
 ## 23/11/2026 · 6fbf4a4b-ref-noi-chuyen: nhóm biến thể qfbq3s (kịch bản goc, tiếng Tây Ban Nha, 45 biến thể)
 - Đủ 45 mã người dùng ghi (15 NAM + BOT-TALKA-AVA-LATIN-03, 15 NAM + BOT-TALKA-DEF-LATIN-02, 15 NU + BOT-TALKA-AVA-LATIN-02), lời giống v0dukv/kb3lqv; script `tao_bien_the_nhom_qfbq3s.py` (sinh từ script 2bjjk4, bỏ HOOK_TV vì kịch bản goc không có token này). `kiem-tra` 0 lỗi, cảnh báo lượt 7 = 22 từ (giữ nguyên lời). CHỜ KIỂM CHỨNG, chưa gen; trùng mã người với các nhóm Latinh khác.
+
+### 2026-11-30 · bbq-phong-van-gia-su-ai · tạo mới (chưa gen) · kich-ban
+- Hiện tượng: `kiem-tra` báo "Script còn token chưa có giá trị: DAO_XE_DAY" dù biến thể có khai.
+- Nguyên nhân: nhieu_phan.sub_variant bỏ token kết thúc bằng _<KHOÁ> của nhân vật không có trong phần (DAY là robot phần 2).
+- Cách làm / sửa: đổi tên thành DAO_XEDAY; kiem-tra 0 lỗi.
+- Kết quả: ĐẠT (kiểm tra), CHỜ KIỂM CHỨNG khi gen.
+- Áp dụng chung?: CÓ (mọi dự án nhiều phần)
+- Đã chưng cất vào: chưa
