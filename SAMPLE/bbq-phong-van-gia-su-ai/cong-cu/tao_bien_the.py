@@ -1,11 +1,35 @@
 """Sinh BIEN-THE-BBQ-PHONG-VAN.json. Biến thể đầu bám video gốc.
-Thêm ảnh tham chiếu vào REFS (CHỈ ảnh AI do người dùng cung cấp, không cắt từ video mẫu) rồi chạy lại."""
+Nhân vật lấy từ KHO (MA bên dưới, người dùng chọn 30/11/2026): mô tả ngoại hình = phần trước dấu ';' của mô tả kho + trang phục theo vai.
+Màn hình điện thoại cảnh CHI giơ app: kỹ năng chung SAMPLE/_chung/man_hinh_dt.py (app 003 Talka AI)."""
 import json
 import os
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+CHUNG_DIR = os.path.normpath(os.path.join(HERE, "..", "..", "_chung"))
+sys.path[:0] = [CHUNG_DIR, os.path.join(CHUNG_DIR, "kho-nhan-vat")]
+import kho_chung as KC  # noqa: E402
+import man_hinh_dt as DT  # noqa: E402
+
 OUT = os.path.join(HERE, "..", "BIEN-THE-BBQ-PHONG-VAN.json")
-REFS = {}   # ví dụ {"NGUOI_HOC": ["<link hoặc đường dẫn>"]}
+APP = "003"
+MA = {"HOC": "NU-20-30-LAT-06", "CHONG": "NAM-20-30-LAT-08", "BAN": "NAM-20-30-LAT-02",
+      "JEFA": "NU-30-45-AUMY-02", "CHI": "NU-30-45-LAT-08", "DAY": "BOT-TALKA-DEF-LATIN-02"}
+KHO = {r["ma"]: r for r in KC.tat_ca()}
+GIU_CA_NGUOI = {"DAY"}   # robot giữ trang phục trong ảnh; người thật chỉ gửi ảnh MẶT (cong-cu/cat_mat.py)
+
+
+def anh(k):
+    return MA[k] if k in GIU_CA_NGUOI else f"SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/{MA[k]}.jpg"
+
+
+def ngoai(k, trang_phuc=""):
+    """Ngoại hình theo ảnh kho; trang phục của vai (bỏ trang phục trong ảnh). Không truyền trang phục -> giữ nguyên mô tả kho (robot)."""
+    mo_ta = KHO[MA[k]]["mo_ta"]
+    if not trang_phuc:
+        return mo_ta
+    than = mo_ta.split(";")[0].strip()
+    return than if trang_phuc == "-" else f"{than}, {trang_phuc}"
 STILL = "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them"
 GAZE = "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens"
 M = "[KHONG LOI]"
@@ -33,20 +57,20 @@ def ME(text, emo, **kw):
 
 
 v = {"name": "bbq-goc-lucia"}
-v.update(char("HOC", "the young mother", "a Mexican woman of 23, slim, a soft oval face, warm brown eyes, very long straight black hair, light natural makeup",
+v.update(char("HOC", "the young mother", ngoai("HOC", "-"),
               "a soft young Mexican woman's voice around 200-220 Hz, gentle and a little unsure", "young mother", "LEFT"))
 v["NHIN_HOC@2"] = "looks into the lens, as if talking to the AI tutor on the call"
-v.update(char("CHONG", "the husband", "a Mexican man in his late twenties, athletic, short neat dark hair, light stubble, a plain grey t-shirt, beige shorts outdoors and dark jeans indoors",
+v.update(char("CHONG", "the husband", ngoai("CHONG", "a plain grey t-shirt, beige shorts outdoors and dark jeans indoors"),
               "a mid-low young Mexican man's voice around 130-145 Hz, casual and dismissive", "husband", "CENTER"))
-v.update(char("BAN", "the friend", "a Mexican man of about thirty, side-parted dark hair, a light grey polo shirt, blue denim shorts, a black wristwatch",
+v.update(char("BAN", "the friend", ngoai("BAN", "a light grey polo shirt, blue denim shorts, a black wristwatch"),
               "a relaxed man's voice", "husband's friend", "RIGHT"))
-v.update(char("JEFA", "the interviewer", "a Mexican woman in her forties, shoulder-length dark brown hair, dark-framed glasses, a black blazer over a pale pink blouse",
+v.update(char("JEFA", "the interviewer", ngoai("JEFA", "a black blazer over a pale pink blouse"),
               "a warm, clear, professional woman's voice around 190 Hz", "interviewer", "RIGHT"))
-v.update(char("CHI", "the older woman", "a Mexican woman in her fifties, thick wavy black hair, a dark purple zip jacket over a grey t-shirt",
+v.update(char("CHI", "the older woman", ngoai("CHI", "a dark purple zip jacket over a grey t-shirt"),
               "a lower, mature, direct Mexican woman's voice around 180 Hz, slightly husky", "older relative", "RIGHT"))
 v.update({
     "TEN_DAY": "the AI tutor",
-    "NGUOI_DAY": "a glossy white female humanoid robot with a smooth bald head, bright blue eyes, light-blue ear modules and black mechanical neck parts",
+    "NGUOI_DAY": ngoai("DAY"),
     "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother",
     "VAI_DAY": "AI tutor", "NHIN_DAY": "looks straight into the lens",
     "NEN_DAY": "a black backdrop with soft concentric white rings of light",
@@ -58,7 +82,6 @@ v.update({
     "DAO_DIA": "a white plate with grilled meat and small sauce cups",
     "DAO_BEP_NUONG": "a round black charcoal grill with burger patties",
     "DAO_XEDAY": "a grey baby stroller",
-    "DAO_DIEN_THOAI": "a smartphone whose screen shows only a white robot portrait on blue, no text",
     "NEN_SAN": "a back garden with green grass, a palm tree and a beige block wall",
     "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
     "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
@@ -68,6 +91,9 @@ v.update({
     "UNG_VIEN": "four young Mexican job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
     "nguoi_theo_canh": True,
 })
+
+token_dt, ref_dt = DT.bien_the(APP)   # LOGO_DT, DAO_DIENTHOAI, PHAT_AM + ảnh màn hình chuẩn
+v.update(token_dt)
 
 v["LUOT"] = [
     K(),
@@ -104,7 +130,7 @@ v["LUOT"] = [
     ME("Siempre me confundo con eso.", "embarrassed"),
     AI("Para eso estoy yo, para ayudarte a hablar bien.", "warm"),
     ME("Pero no tengo dinero.", "worried", icon="dollar"),
-    AI("¿Qué? No necesitas dinero. Con Talka AI puedes practicar inglés gratis.", "upbeat"),
+    AI("¿Qué? No te preocupes. Con Talka AI no necesitas gastar mucho dinero para aprender inglés.", "warm, reassuring"),
     AI("No es como las otras apps o cursos caros.", "confident"),
     ME("¿Es en serio?", "surprised"),
     AI("Claro, nada de trampas. Solo práctica real de conversación en inglés.", "reassuring"),
@@ -114,6 +140,6 @@ v["LUOT"] = [
     ME("Ok, entonces voy a descargar Talka AI ahorita mismo.", "excited"),
     AI("Muy buena decisión. Vamos a hablar inglés juntos.", "delighted"),
 ]
-v["refs"] = REFS
+v["refs"] = {**{f"NGUOI_{k}": anh(k) for k in MA}, **ref_dt}
 json.dump([v], open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("Đã ghi", os.path.normpath(OUT), len(v["LUOT"]), "lượt")

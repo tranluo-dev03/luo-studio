@@ -2,7 +2,7 @@
  {
   "name": "bbq-goc-lucia",
   "TEN_HOC": "the young mother",
-  "NGUOI_HOC": "a Mexican woman of 23, slim, a soft oval face, warm brown eyes, very long straight black hair, light natural makeup",
+  "NGUOI_HOC": "a woman in her early twenties with fair skin and dark-brown hair in a low ponytail",
   "GIONG_HOC": "a soft young Mexican woman's voice around 200-220 Hz, gentle and a little unsure",
   "VAI_HOC": "young mother",
   "POS_HOC": "LEFT",
@@ -10,35 +10,35 @@
   "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
   "TEN_CHONG": "the husband",
-  "NGUOI_CHONG": "a Mexican man in his late twenties, athletic, short neat dark hair, light stubble, a plain grey t-shirt, beige shorts outdoors and dark jeans indoors",
+  "NGUOI_CHONG": "a slim man in his early twenties with fair skin and wavy dark-brown hair, a plain grey t-shirt, beige shorts outdoors and dark jeans indoors",
   "GIONG_CHONG": "a mid-low young Mexican man's voice around 130-145 Hz, casual and dismissive",
   "VAI_CHONG": "husband",
   "POS_CHONG": "CENTER",
   "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
   "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "TEN_BAN": "the friend",
-  "NGUOI_BAN": "a Mexican man of about thirty, side-parted dark hair, a light grey polo shirt, blue denim shorts, a black wristwatch",
+  "NGUOI_BAN": "a muscular man in his mid twenties with light-brown skin and a short black fade haircut, a light grey polo shirt, blue denim shorts, a black wristwatch",
   "GIONG_BAN": "a relaxed man's voice",
   "VAI_BAN": "husband's friend",
   "POS_BAN": "RIGHT",
   "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
   "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "TEN_JEFA": "the interviewer",
-  "NGUOI_JEFA": "a Mexican woman in her forties, shoulder-length dark brown hair, dark-framed glasses, a black blazer over a pale pink blouse",
+  "NGUOI_JEFA": "a woman about forty with fair skin and wavy dark-brown hair tied back, a black blazer over a pale pink blouse",
   "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz",
   "VAI_JEFA": "interviewer",
   "POS_JEFA": "RIGHT",
   "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
   "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "TEN_CHI": "the older woman",
-  "NGUOI_CHI": "a Mexican woman in her fifties, thick wavy black hair, a dark purple zip jacket over a grey t-shirt",
+  "NGUOI_CHI": "a woman in her mid forties with dark-brown skin and short curly gray hair, a dark purple zip jacket over a grey t-shirt",
   "GIONG_CHI": "a lower, mature, direct Mexican woman's voice around 180 Hz, slightly husky",
   "VAI_CHI": "older relative",
   "POS_CHI": "RIGHT",
   "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
   "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "TEN_DAY": "the AI tutor",
-  "NGUOI_DAY": "a glossy white female humanoid robot with a smooth bald head, bright blue eyes, light-blue ear modules and black mechanical neck parts",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
   "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother",
   "VAI_DAY": "AI tutor",
   "NHIN_DAY": "looks straight into the lens",
@@ -51,7 +51,6 @@
   "DAO_DIA": "a white plate with grilled meat and small sauce cups",
   "DAO_BEP_NUONG": "a round black charcoal grill with burger patties",
   "DAO_XEDAY": "a grey baby stroller",
-  "DAO_DIEN_THOAI": "a smartphone whose screen shows only a white robot portrait on blue, no text",
   "NEN_SAN": "a back garden with green grass, a palm tree and a beige block wall",
   "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
   "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
@@ -60,6 +59,9 @@
   "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
   "UNG_VIEN": "four young Mexican job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
   "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
   "LUOT": [
    {
     "who": "hoc",
@@ -340,8 +342,8 @@
    },
    {
     "who": "day",
-    "text": "¿Qué? No necesitas dinero. Con Talka AI puedes practicar inglés gratis.",
-    "emo": "upbeat",
+    "text": "¿Qué? No te preocupes. Con Talka AI no necesitas gastar mucho dinero para aprender inglés.",
+    "emo": "warm, reassuring",
     "fx": "none",
     "phan": 2,
     "c": "yellow"
@@ -408,6 +410,16 @@
     "c": "yellow"
    }
   ],
-  "refs": {}
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-LAT-06.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-LAT-08.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-LAT-02.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-AUMY-02.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-LAT-08.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
  }
 ]
