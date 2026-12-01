@@ -6,6 +6,8 @@ Studio gọi: python post.py raw.mp4 --scenes scenes.json --out final.mp4 --vari
   y_theo_phan              {"<phần>": độ cao tâm phụ đề}
   kieu_theo_phan           {"<phần>": {"<người nói>" hoặc "*": {"c": màu chữ, "o": màu ô}}}  - lượt không ghi "c"/"o" thì lấy ở đây
   whisper                  model căn lời (mặc định small.en)
+  toi_da_tu                (tuỳ chọn) N: mọi dòng phụ đề + dòng dịch của nó <= N từ mỗi bên (cắt ở dấu phẩy nếu gần), chia trước khi căn giờ
+  shaping                  (tuỳ chọn) "complex" cho chữ Ả Rập/Hindi (libass HarfBuzz + FriBidi)
   cum_tu_theo_phan         (tuỳ chọn) {"<phần>": N}: chia phụ đề phần đó thành cụm <= N từ (không khai = giữ nguyên câu)
   vien                     (tuỳ chọn) {"x": 0.5, "rong": 0.5, "cuoi_cau": true}: viền sai/đúng chỉ nháy trong vùng dọc đó, ở cuối câu
 Cảnh nào thuộc phần nào: phan.json do nhieu_phan.py ghi cạnh raw.mp4 (không có thì lượt thứ i = cảnh thứ i, coi như phần 1).
@@ -67,7 +69,8 @@ def main(type_dir, argv=None):
     if not plan:   # chạy tay trên video không có phan.json: lượt thứ i = cảnh thứ i
         n = len([t for t in v.get("LUOT", []) if str(t.get("text", "")).strip()])
         scene_of_turn, phan_of_turn = {i: i for i in range(n)}, {i: "1" for i in range(n)}
-    units = PD.units_from_variant(v, scene_of_turn)
+    mw = int(cfg.get("toi_da_tu", 0) or 0)   # phụ đề (và dòng dịch) mỗi dòng <= mw từ; chia TRƯỚC khi căn giờ nên giờ từng cụm lấy từ Whisper
+    units = PD.units_from_variant(v, scene_of_turn, **({"max_words": mw} if mw else {}))
     kieu, ys = cfg.get("kieu_theo_phan", {}), cfg.get("y_theo_phan", {})
 
     def style_of(u):

@@ -75,8 +75,99 @@ def _dich_by_sentence(dich, en):
     return [" ".join(g) if g else min(zip(d, dpos), key=lambda q: abs(q[1] - epos[i]))[0] for i, g in enumerate(groups)]
 
 
-def units_from_variant(v, scene_of_turn):
-    """Các dòng phụ đề từ LUOT. scene_of_turn: {chỉ số lượt -> chỉ số cảnh (0-based) trong raw.mp4}; lượt không có cảnh thì bỏ."""
+def _cut_words(words, k):
+    """Chia danh sách từ thành k đoạn gần bằng nhau; chỗ cắt nhích (1 từ tới dấu phẩy/chấm câu, 2 từ tới chấm câu) nếu có."""
+    n, cuts = len(words), [0]
+    for i in range(1, k):
+        ideal = round(i * n / k)
+        best = ideal
+        for d in (0, -1, 1, -2, 2):   # nhích 1 từ tới dấu phẩy/chấm câu; nhích 2 từ chỉ tới chấm câu (kết thúc câu ngắn như "Thank you.")
+            c = ideal + d
+            if cuts[-1] < c < n and re.search(r"[,;:.!?…،؛؟]$" if abs(d) < 2 else r"[.!?…؟]$", words[c - 1]):
+                best = c
+                break
+        cuts.append(max(best, cuts[-1] + 1))
+    cuts.append(n)
+    return [" ".join(words[cuts[i]:cuts[i + 1]]) for i in range(k)]
+
+
+def _plan_en(words, n):
+    """Kế hoạch chia câu tiếng Anh thành cụm <= n từ: ưu tiên cắt ở dấu phẩy/chấm phẩy (gộp các mệnh đề liền nhau nếu còn vừa n từ; mệnh đề <= 2 từ như "Ma'am,"
+    dính vào mệnh đề sau), mệnh đề dài hơn n thì chia đều. Trả về danh sách độ dài (số từ) của từng cụm."""
+    clauses, cur = [], []
+    for w in words:
+        cur.append(w)
+        if re.search(r"[,;:.!?…]$", w):
+            clauses.append(cur)
+            cur = []
+    if cur:
+        clauses.append(cur)
+    merged = []
+    for c in clauses:
+        if merged and len(merged[-1]) <= 2 and merged[-1][-1][-1:] in ",;:":
+            merged[-1] = merged[-1] + c
+        else:
+            merged.append(c)
+    out, cur = [], 0
+    for c in merged:
+        ln = len(c)
+        if ln > n:
+            if cur:
+                out.append(cur)
+                cur = 0
+            k = -(-ln // n)
+            out += [round((i + 1) * ln / k) - round(i * ln / k) for i in range(k)]
+        elif cur + ln <= n:
+            cur += ln
+        else:
+            out.append(cur)
+            cur = ln
+    if cur:
+        out.append(cur)
+    return out
+
+
+def split_max_words(text, dich, n):
+    """Chia một câu (+ dòng dịch của nó) thành các cụm <= n từ MỖI BÊN: cụm Anh theo _plan_en; dòng dịch cắt thành cùng số cụm (cắt đều, nhích tới dấu phẩy gần nhất),
+    nên cụm Anh thứ i đi với cụm dịch thứ i. Câu dịch dài hơn cần nhiều cụm hơn thì cả hai bên dùng số cụm đó. Trả về [(Anh, dịch)]."""
+    ew, dw = str(text).split(), str(dich or "").split()
+    plan = _plan_en(ew, n)
+    k = max(len(plan), -(-len(dw) // n), 1)
+    if k == 1 or len(ew) < k:
+        return [(str(text), str(dich or ""))]
+    if k == len(plan):
+        cuts = [sum(plan[:i]) for i in range(k + 1)]
+        en = [" ".join(ew[cuts[i]:cuts[i + 1]]) for i in range(k)]
+    else:
+        en = _cut_words(ew, k)
+    return list(zip(en, _cut_words(dw, k) if len(dw) >= k else [" ".join(dw)] + [""] * (k - 1)))
+
+
+def _chia_toi_da(us, n):
+    """Chia các dòng phụ đề của MỘT lượt thành cụm <= n từ (cả dòng dịch). Cụm nhấn (ô vàng) và dòng có tô từ giữ nguyên; viền/tiếng "fx" ở cụm đầu, icon ở cụm cuối."""
+    out = []
+    for u in us:
+        if u.get("box") or u.get("to") or len(u["t"].split()) <= n and len(str(u.get("dich") or "").split()) <= n:
+            out.append(u)
+            continue
+        pieces = split_max_words(u["t"], u.get("dich"), n)
+        for i, (en, d) in enumerate(pieces):
+            c = dict(u, t=en)
+            if d:
+                c["dich"] = d
+            else:
+                c.pop("dich", None)
+            if i > 0:
+                c.pop("fx", None)
+            if i < len(pieces) - 1:
+                c.pop("icon", None)
+            out.append(c)
+    return out
+
+
+def units_from_variant(v, scene_of_turn, max_words=0):
+    """Các dòng phụ đề từ LUOT. scene_of_turn: {chỉ số lượt -> chỉ số cảnh (0-based) trong raw.mp4}; lượt không có cảnh thì bỏ.
+    max_words > 0 (config.json phu_de.toi_da_tu): mỗi dòng phụ đề (và dòng dịch của nó) <= max_words từ; mặc định 0 = giữ nguyên câu."""
     units = []
     for ti, t in enumerate(x for x in v.get("LUOT", []) if str(x.get("text", "")).strip()):
         if ti not in scene_of_turn:
@@ -100,6 +191,9 @@ def units_from_variant(v, scene_of_turn):
         if units and units[-1]["lid"] == ti:
             if t.get("icon"):
                 units[-1]["icon"] = t["icon"]
+        if max_words > 0:
+            mine = [u for u in units if u["lid"] == ti]
+            units = [u for u in units if u["lid"] != ti] + _chia_toi_da(mine, max_words)
     return units
 
 

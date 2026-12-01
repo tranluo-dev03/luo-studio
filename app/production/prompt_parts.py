@@ -86,7 +86,12 @@ EMO_CUES.update({
     "patient": "a soft patient smile, the head steady",
     "interested": "eyebrows lift slightly, eyes bright and focused",
     "listening": "eyes follow the speaker, the head steady",
+    "arrogant": "the chin lifts, eyes look down the nose, a thin sneer; the voice is haughty, superior and clipped",
+    "contemptuous": "the chin lifts, eyes look down the nose, a thin sneer; the voice is haughty, superior and clipped",
+    "harsh": "a hard stare, tight jaw, a sharp head shake; the voice is loud, cutting and unkind",
+    "dismissive": "a hard stare, tight jaw, a brusque flick of the hand; the voice is cutting and brushes the person off",
 })
+EMO_FAMILY.update({"arrogant": "scorn", "contemptuous": "scorn", "harsh": "harsh", "dismissive": "harsh"})
 
 
 def listen_cues(emo):

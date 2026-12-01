@@ -36,6 +36,8 @@ Nếu không chắc giữa hai khuôn (ví dụ cửa sổ gọi video to kiểu
 
 ## Bước 3. Viết hồ sơ thể loại
 
+**Cảnh giơ / chìa màn hình điện thoại cho người đối diện xem** (bất kỳ dự án nào): HỎI người dùng làm cho app nào (chỉ 003 Talka AI hoặc 005 Aiva AI), rồi làm theo mục 6c sổ tay bằng `SAMPLE/_chung/man_hinh_dt.py` (logo + tên app trên màn hình, khung đầu cận vừa riêng, token `LOGO_DT`, lời đọc đúng tên app, tên dự án ghi mã app). Không hỏi gì thêm về cách ghép.
+
 Tạo `SAMPLE/<mã>/` (mã chữ thường không dấu, nối `-`) với:
 1. `PHAN-TICH-VIDEO-MAU.md`: tổng quan (độ dài, cỡ, tốc độ nói, cảnh cắt), cấu trúc phần, bố cục/vị trí nhân vật, giọng (Hz), hiệu ứng/chữ và cách Studio làm, **bảng hành động**, **bảng "video gốc → kịch bản"**. Theo mẫu `SAMPLE/soi-hanh-ly-gia-su-ai/PHAN-TICH-VIDEO-MAU.md`.
 2. Kịch bản `KICH-BAN-<MÃ>.txt`: sao từ kịch bản mẫu gần nhất rồi sửa; nhiều cảnh (≥ 8) thì viết `cong-cu/tao_kich_ban.py` sinh từ bảng cảnh (như soi hành lý) để sửa một chỗ. Áp các kỹ thuật mục 3 của sổ tay: khối khoá ngắn, câu khẳng định, một người nói mỗi cảnh, hành động trong lúc nói, khung cuối, tốc độ nói theo số đo, `NHIN_/NGHE_/QUAY_LUNG_`, `Prompt ảnh` khi đổi góc, `[GHEP HAI LOP]` đúng định dạng x,y,RỘNG,CAO, `[HAU KY] loai:` khi nhiều phần/hậu kỳ riêng.

@@ -1,0 +1,163 @@
+[HAU KY]:
+loai: f367a5ff-canh-sat-chan-xe-tai-boicanh
+
+[CAT LOI]:
+vad
+
+[GHI CHU]:
+Thể loại "cảnh sát chặn xe tải ban đêm, tài xế khoe tiếng Anh nhờ app" (người thật, ảnh chân thực, ~24 s, 11 cảnh, MỘT góc máy đứng yên). Kịch bản sinh bằng cong-cu/tao_kich_ban.py.
+  Cảnh 1 có "Prompt ảnh" (khung đầu); cảnh 2-11 nối từ khung cuối cảnh trước. Tài xế (HOC) nhoài ra cửa sổ cabin ở TRÁI-TRÊN, cảnh sát (CANHSAT) đứng PHẢI dưới đường.
+  HOOK = cảnh 1-2 (cảnh sát rọi đèn pin hỏi, tài xế đáp). TÌNH HUỐNG = cảnh 3-11 (hỏi dồn, xin giấy tờ, bất ngờ vì tiếng Anh tốt, tài xế khoe app, giơ điện thoại).
+  Đạo cụ: đèn pin (DAO_DEN, trong MỘT tay cảnh sát cả video, không đổi tay), giấy tờ (DAO_GIAY, trao ở cảnh 8 rồi nằm trong tay cảnh sát tới hết video), điện thoại (DAO_DT, chỉ cảnh 11).
+  Cảnh 8 giữ ~2,8 s sau lời (nhận giấy xong, cảnh sát xem giấy) rồi cảnh 9 nối tiếp; KHÔNG dùng đoạn "Mở đầu video" riêng.
+  [CAT LOI] vad: cắt đoạn im đầu clip theo giọng người thật (tiếng nền làm Whisper báo lời bắt đầu từ 0,0 s).
+  Không có phần demo app trong hình; end card / logo do Thương hiệu của dự án.
+  BẢN BỐI CẢNH (tao_boi_canh.py): nơi chốn, giờ, thời tiết, xe, góc máy lấy theo token của từng biến thể.
+  BẢN THEO APP (tao_app.py): cảnh 11 góc cận, điện thoại hiện màn hình app (token LOGO_DT, kỹ năng SAMPLE/_chung/man_hinh_dt.py).
+
+[STYLE LOCK]:
+Vertical 9:16 photorealistic video in {{NOI}} {{SANG}}, natural colours, the look of a real documentary moment. {{MAY}}, the same framing in every clip; the camera stays still. The same two characters, the same truck and the same place in every clip. No captions, text, logos or icons anywhere in the frame and no lettering on the uniform, vest, badge, truck or number plate; the only app name is on the phone screen in the clip that describes it. {{CHU_THEM}}
+
+[CHAR LOCK]:
+The {{VAI_CANHSAT}}, {{TEN_CANHSAT}} ({{POS_CANHSAT}}): {{NGUOI_CANHSAT}}. VOICE LOCK OFFICER: one single voice, {{GIONG_CANHSAT}}, the same in every clip.
+The {{VAI_HOC}}, {{TEN_HOC}} ({{POS_HOC}}): {{NGUOI_HOC}}. VOICE LOCK DRIVER: one single voice, {{GIONG_HOC}}, the same in every clip.
+When silent, the officer {{NGHE_CANHSAT}}; when silent, the driver {{NGHE_HOC}}.
+The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here.
+INTERACTION: the two react to each other like real people in one continuous moment, with the eyes and the face.
+EYE LINE (every clip, whoever speaks): the officer looks up at the driver in the cab window (or down at the item in hand when the clip says so); the driver looks down at the officer, head in three-quarter profile turned to the right of the frame, even when smiling. The speaker's head never turns toward the camera, to the side or out of the frame while talking. Nobody looks into the lens.
+RULE: in each clip exactly ONE character speaks, one line, with lip-sync, keeping the EYE LINE. The other character stays silent the whole clip, mouth closed, but stays alive and reacts with the eyes and face as the clip describes.
+PROPS: {{DAO_DEN}} stays in the officer's hand next to the truck (far from the camera) and never changes hands. After the handover {{DAO_GIAY}} stays in the officer's other hand in every later clip. The phone appears ONLY in the clip that names it; only the driver ever holds it, never the officer. The driver's hands rest on the window sill unless a clip says otherwise. In every clip the truck door stays shut, flush with the cab, and the driver leans out through its rolled-down side window, head and shoulders outside the truck; the driver is never behind the windshield or any glass. Arms keep a natural length, elbows bent when reaching.
+
+[SET LOCK]:
+{{NEN_DUONG}}. The truck: {{XE}}, parked with the engine off; {{THAN_XE}}. {{NEN_DONG}}
+
+[VIDEO SUFFIX]:
+Static camera, no zoom, no pan, no shake, no cut. The speaker starts right away at a brisk natural pace, about 4.5 words per second, like real people caught on camera, not actors, and finishes the line. After the last word both keep a calm closed-mouth face and stay still until the end of the clip. No subtitles, no text, no music, no engine, traffic or wind noise. 9:16.
+
+[NEGATIVE]:
+captions, subtitles, emoji, text laid over the video, lettering on uniform, vest, badge or truck; the words LEFT, RIGHT or TOP or any label written in the frame; camera movement, zoom, shake, cut; two voices in one clip; the silent character moving the mouth; extra people; {{CAM_NEN}}; the officer holding a phone; face, hair or outfit changing; one character copying the other's movements; the officer facing the camera; background music, engine noise; robotic or text-to-speech voice; silent clip with no speech; movement during the final still; props that do not belong in the clip; truck badge or nameplate; flashlight changing hands; stretched arm; driver facing the lens; an open truck door; the door swung open; the driver behind the windshield or behind glass; the driver sitting back inside the cab; phone held sideways; flashing red or blue lights; slow, dragged speech.
+
+CẢNH 1 (0:00–0:02): Lượt 1 (HOOK)
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_1}}
+Khung đầu: ảnh mới theo Prompt ảnh (bố cục như trên); tài xế tì tay bậu cửa sổ nhìn xuống, cảnh sát ngẩng nhìn lên, đèn pin cầm thấp; miệng hai người khép.
+Khung cuối: cảnh sát ngẩng nhìn tài xế, đèn pin cầm thấp bên hông; tài xế tì tay bậu cửa sổ nhìn xuống; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer.
+Diễn biến: Cảnh sát đứng dưới, cầm đèn pin thấp bên hông, ngẩng nhìn tài xế, hỏi nghiêm túc; tài xế nhoài trên bậu cửa sổ, nghe. Nói xong cả hai đứng im đến hết clip.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, {{SANG}}. {{GOC_1}} {{XE}} {{GOC_XE}} The driver's door is SHUT and latched: the whole side of the cab is one continuous surface and the door shows only as a thin even seam line in it, its lower edge in line with the body above the step, no edge of the door standing out from the body, no gap and no cab interior visible around it; only the glass of its SIDE window is lowered. In that window opening, never behind the windshield: {{TEN_HOC}} ({{NGUOI_HOC}}), leaning OUT through the window of the closed door, the head, shoulders and both folded forearms outside the truck in the open air, the forearms resting on top of the closed door along the window sill, the head at about one third of the frame height, looking down at the officer. On the ground in the right third: {{TEN_CANHSAT}} ({{NGUOI_CANHSAT}}), standing close to the truck, {{GOC_CS}}; the hand on the far side from the camera, next to the truck, holds {{DAO_DEN}} low by the hip and the hand nearer the camera hangs empty. Behind them: {{NEN_DUONG}}. {{CUA_XE}} The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. Mouths closed, natural expressions, nobody looks into the lens. Only these two people. No text, no logos, no lettering anywhere. The photo shows ONLY the two people in the truck window and on the ground: the background of the reference photos is removed and their standing poses are ignored. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_1}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: a firm businesslike face, chin up, the flashlight stays low and still. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 2 (0:02–0:04): Lượt 2 (HOOK)
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_2}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: tài xế tì tay bậu cửa sổ nhìn xuống; cảnh sát ngẩng nhìn lên; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the driver looks down at the officer the whole clip; the officer looks up at the driver.
+Diễn biến: Tài xế nhìn xuống cảnh sát, trả lời gọn, bình tĩnh; cảnh sát ngẩng nghe, gật nhẹ. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_2}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the driver looks down at the officer the whole clip; the officer looks up at the driver. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: the driver answers promptly and calmly, one small confident nod, a faint half-smile on the last word. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 3 (0:04–0:06): Lượt 3
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_3}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: cảnh sát ngẩng nhìn tài xế; tài xế nhìn xuống; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer.
+Diễn biến: Cảnh sát ngẩng nhìn tài xế, hỏi tiếp bằng giọng đều, công việc; tài xế nghe. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_3}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: a flat, routine, official tone. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 4 (0:06–0:08): Lượt 4
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_4}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: tài xế nhìn xuống cảnh sát; cảnh sát ngẩng nhìn; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the driver looks down at the officer the whole clip; the officer looks up at the driver.
+Diễn biến: Tài xế trả lời ngay, tự nhiên, nhấn "ago"; cảnh sát nghe. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_4}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the driver looks down at the officer the whole clip; the officer looks up at the driver. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: calm and matter-of-fact, a small nod on "sir". After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 5 (0:08–0:10): Lượt 5
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_5}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: cảnh sát ngẩng nhìn tài xế; tài xế nhìn xuống; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer.
+Diễn biến: Cảnh sát ngẩng nhìn tài xế, hỏi tiếp, hơi nheo mắt vì ánh đèn; tài xế nghe. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_5}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: the same routine tone, eyes slightly narrowed. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 6 (0:10–0:12): Lượt 6
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_6}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: tài xế nhìn xuống cảnh sát; cảnh sát ngẩng nhìn; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the driver looks down at the officer the whole clip; the officer looks up at the driver.
+Diễn biến: Tài xế đáp gọn, hai từ, thoải mái; cảnh sát nghe. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_6}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the driver looks down at the officer the whole clip; the officer looks up at the driver. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: short and relaxed. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 7 (0:12–0:14): Lượt 7
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_7}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: cảnh sát ngẩng nhìn tài xế, bàn tay trống chìa ngửa lên cao, tay kia vẫn cầm đèn pin thấp; tài xế nhìn xuống; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer.
+Diễn biến: Cảnh sát ngẩng nhìn tài xế, nói yêu cầu MỘT lần từ chữ đầu tiên của clip (không có tiếng cười, hắng giọng hay chữ nào trước đó); trong lúc nói CHỈ bàn tay trống (phía gần máy quay) chìa ngửa lên cao về phía cửa sổ và giữ đến hết clip; tay cầm đèn pin buông yên bên đùi, không cử động. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_7}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the officer looks up at the driver in the cab window the whole clip; the driver looks down at the officer. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: firm and polite; speech begins directly with the word "Give", with no chuckle, cough or any other vocal sound before it, and the sentence is said once; while speaking, ONLY the empty hand (the one nearer the viewer, with nothing in it) rises palm up, open and flat, high toward the cab window, and stays there; the other hand with the flashlight does not move at all, it hangs low beside the thigh next to the truck from the first frame to the last. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 8 (0:14–0:16): Lượt 8
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_8}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: cảnh sát cầm {{DAO_GIAY}} bằng tay gần máy quay, cúi nhìn giấy, đèn pin ở tay kia; tài xế tì tay bậu cửa sổ nhìn xuống; hai người miệng khép. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the driver looks down at the officer; the officer looks up at the driver, then down at the papers after taking them.
+Diễn biến: Tài xế nói "Here they are" và đưa {{DAO_GIAY}} xuống (khuỷu tay gập, tay dài tự nhiên) vào bàn tay đang giơ cao của cảnh sát; cảnh sát nhận lấy ngay sau chữ cuối; tài xế rút tay về bậu cửa sổ; cảnh sát hạ giấy ngang ngực, cúi xem im lặng đến hết clip.
+Giữ sau lời: 2.8
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_8}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the driver looks down at the officer; the officer looks up at the driver, then down at the papers after taking them. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: helpful and calm; the papers come out on "Here", the driver's elbow stays bent; the officer's raised empty hand reaches up high to the bottom of the window, so the driver only reaches a short way, and takes the papers right after the last word; the flashlight hand stays low. After the line the handover is completed: the driver draws the empty hand back to the sill, and the officer lowers the papers to chest height and studies them in silence until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 9 (0:16–0:18): Lượt 9
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_9}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: cảnh sát ngẩng nhìn tài xế, mày nhướn, giấy và đèn pin cầm thấp ngang hông; tài xế nhìn xuống; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the officer starts with the eyes on the papers in the hand and lifts them to the driver right after the first word; the driver looks down at the officer.
+Diễn biến: Cảnh sát đang cầm giấy, nói chữ đầu khi mắt còn ở giấy rồi ngẩng lên nhìn tài xế ngay, không ngừng, nhướn mày ngạc nhiên thật lòng, khen tiếng Anh; giấy vẫn trong tay. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_9}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the officer starts with the eyes on the papers in the hand and lifts them to the driver right after the first word; the driver looks down at the officer. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: the first sound is "Okay", said while still looking at the papers; with no pause the eyes come up and the rest follows at once, genuinely surprised and impressed. The papers and the flashlight stay in the officer's hands. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 10 (0:18–0:20): Lượt 10
+Bối cảnh: một góc máy cố định: xe tải bên trái, tài xế nhoài ra cửa sổ cabin (trái-trên), cảnh sát đứng dưới đất bên phải, nhìn từ hơi sau lưng bên trái, mặt nghiêng ngẩng lên; không có chữ, không người lạ.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_10}}
+Khung đầu: khung cuối của cảnh trước (cùng góc máy).
+Khung cuối: tài xế tì tay bậu cửa sổ, cười tự hào nhìn xuống cảnh sát; cảnh sát ngẩng nhìn, mỉm cười khép môi, giấy trong tay; hai người miệng khép, đứng im. Khung này là khung đầu của cảnh sau.
+Hướng nhìn: the driver looks down at the officer the whole clip; the officer looks up at the driver.
+Diễn biến: Lời thoại bắt đầu NGAY khung đầu tiên của clip; tài xế nói liền một mạch, không ngắt quãng, không ngừng giữa hai câu, chỉ mỉm cười (không bật cười thành tiếng); mặt quay chếch sang phải nhìn cảnh sát; cảnh sát cũng chỉ mỉm cười, miệng khép, giấy vẫn trong tay. Nói xong cả hai đứng im đến hết clip.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_10}} Only that character speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second. EYE LINE for the whole clip: the driver looks down at the officer the whole clip; the officer looks up at the driver. The speaker never turns the head toward the camera while talking. The other person keeps the mouth closed and reacts only with the eyes and face. DELIVERY: pronouncing the app name in this line as {{PHAT_AM}}, exactly once; speech starts at the very first frame; one continuous flow with no pause or breath gap between the two sentences; only a small closed-lip smile, no laughing out loud, no laugh sound; warm and proud, the head stays turned down toward the officer. The officer keeps holding the papers and the flashlight low the whole clip. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; a silent character moving the mouth; text or captions; camera movement; the officer facing the camera; no speech.
+
+CẢNH 11 (0:20–0:22): Lượt 11
+Bối cảnh: góc máy MỚI, cận vừa ngang tầm cửa sổ: tài xế nhoài ra cửa cabin, một tay cầm điện thoại DỌC ngay ngoài cửa, màn hình quay về máy quay; cảnh sát chỉ thấy vai và gáy ở góc phải dưới, đang ngẩng nhìn tài xế.
+Voice: (English, chỉ một người nói trong clip này) {{LUOT_11}}
+Khung đầu: ảnh mới theo Prompt ảnh (đổi góc máy).
+Khung cuối: điện thoại đưa gần hơn một chút, màn hình vẫn rõ; tài xế nhìn xuống cảnh sát; hai người miệng khép, đứng im.
+Hướng nhìn: the driver looks down at the officer at the lower right; the officer looks up at the driver.
+Diễn biến: Tài xế nói liền một hơi, mắt nhìn cảnh sát; đúng chữ "Here" đưa điện thoại gần về phía trước một chút và giữ tới hết. Màn hình điện thoại hiện đúng {{LOGO_DT}}. Nói xong cả hai đứng im đến hết clip.
+Ảnh bố cục: 1
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, {{SANG}}. NEW CAMERA ANGLE, much closer than the layout reference: a medium close shot at the height of the driver's window, from just behind the officer's shoulder. {{TEN_HOC}} ({{NGUOI_HOC}}) leans out of the open window of {{XE}}, head and shoulders filling the upper left and middle of the frame, the top of the head at about 14% from the top edge, looking down toward the lower right at the officer, a proud smile, mouth closed. The driver's hand holds {{DAO_DIENTHOAI}} upright just outside the window, to the right of the face and not covering it, near the camera: the phone is about one third of the frame width, its top at about 30% and its bottom no lower than 64% from the top edge, fully visible, the fingers only on its sides. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. At the lower right corner, out of focus: the back of the head and one shoulder of {{TEN_CANHSAT}} ({{NGUOI_CANHSAT}}), lower than 68% from the top edge. Behind: {{NEN_DUONG}}. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No other text, no logos or lettering anywhere except on the phone screen. Only these two people. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera framing. CHAR LOCK. In this clip: {{LUOT_11}} Only the driver speaks, with lip-sync, at a brisk natural pace, about 4.5 words per second, the whole line in one breath with no pause after "Here". EYE LINE for the whole clip: the driver looks down at the officer at the lower right, never into the lens. The officer stays still, back to the camera, silent. DELIVERY: enthusiastic; on the word "Here" the driver brings the phone a little closer, keeping it upright with the screen facing the camera, and holds it there until the end. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. The picture on the screen stays exactly as in the start frame: still and flat, it never moves, blinks, talks or changes. After the line both stay still until the end. Same voices as always, clean dry sound, no music. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần; phần còn lại im lặng. Không nhạc, không tiếng động cơ, không tiếng xe, không tiếng gió.
+Negative prompt: two voices; captions; camera movement; zoom; no speech; the phone screen turned away; the picture on the phone screen moving, blinking, talking or changing; garbled or misspelled letters on the phone screen; a different logo or picture on the phone screen; a second phone; a robot standing in the room; the phone covering the face; the phone held sideways.

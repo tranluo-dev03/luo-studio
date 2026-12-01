@@ -1,0 +1,3452 @@
+[
+  {
+    "name": "Spanish_NAM-30-45-LAT-01_BOT-TALKA-AVA-LATIN-03_02-05",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman about forty with fair skin and a short red pixie cut, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy man in his mid forties with tan skin and short black hair; a faded dark-gray baseball cap worn backwards; a maroon long-sleeved henley work shirt, dark work jeans, tan work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "the shoulder of an American interstate highway at a roadside inspection area: orange traffic cones, a metal guardrail, wide highway lanes with a few small distant vehicles, flat green countryside, under a glowing orange-red sunset sky, with no police lights and no red or blue flashing lights",
+    "SANG": "at sunset, low golden-orange evening light on the faces and reflecting on the truck body and windows",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a roadside inspection area beside an American interstate highway",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-LAT-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NAM-30-45-LAT-02_BOT-TALKA-AVA-LATIN-03_19-09",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman about thirty with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his mid thirties with light skin and wavy dark-brown hair; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a monster-truck version of a big glossy dark-blue American semi-truck cab, with an aggressive massive front end, enormous oversized off-road tyres almost as tall as the officer's chest and a lifted chassis, a tall side mirror on a metal arm; the truck towers over the officer, while the open driver's window sill stays just within reach of the officer's raised hand",
+    "NEN_DUONG": "a straight highway across the Texas desert: dry cracked earth, sparse scrub and cacti, red rocky mesas far away, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "under a strong midday sun, bright light with crisp shadows, the faces clearly lit",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "the roadside of a highway across the Texas desert",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-LAT-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NAM-30-45-LAT-03_BOT-TALKA-AVA-LATIN-03_10-12",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman about thirty with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man about forty with dark-brown skin and short curly black hair; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy bright yellow American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "an industrial park: factory buildings, a tall metal fence, large pipes and storage tanks, a few parked freight trucks standing still, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an industrial park",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-LAT-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NAM-20-30-LAT-01_BOT-TALKA-AVA-LATIN-03_26-30",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman in her mid twenties with fair freckled skin and a short ginger pixie cut, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his mid twenties with light-tan skin and short black hair combed back; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a futuristic electric American semi-truck cab: a smooth minimalist white-silver aerodynamic body, a huge wraparound windshield, thin steadily glowing LED edge lines, covered wheels and a slim camera-mirror on an arm beside the open driver's window",
+    "NEN_DUONG": "a wide street in the centre of an American city: tall skyscrapers, a few yellow taxis and light traffic far away, shop fronts without readable signs, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a kerbside in the centre of an American city",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-LAT-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NAM-20-30-LAT-02_BOT-TALKA-AVA-LATIN-03_09-12-22",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid thirties with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a muscular man in his mid twenties with light-brown skin and a short black fade haircut; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy bright red American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, caked in road dust and dried mud after a very long journey, the wheels mud-splashed",
+    "NEN_DUONG": "a straight highway across the Texas desert: dry cracked earth, sparse scrub and cacti, red rocky mesas far away, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "under a strong midday sun, bright light with crisp shadows, the faces clearly lit",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "the roadside of a highway across the Texas desert",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-LAT-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NU-30-45-LAT-01_BOT-TALKA-AVA-LATIN-02_27-30",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his late twenties with fair skin and short dark-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy woman about forty with brown skin and wavy black hair tied back; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big American semi-truck cab covered all over in colourful street-art graffiti: bold abstract shapes, cartoon characters and splashes in strongly contrasting colours without any readable letters, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a wide street in the centre of an American city: tall skyscrapers, a few yellow taxis and light traffic far away, shop fronts without readable signs, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a kerbside in the centre of an American city",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-LAT-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NU-30-45-LAT-02_BOT-TALKA-AVA-LATIN-02_04-28",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his late twenties with fair skin and short dark-brown hair, a white European-American police officer, the hair neat; a dark navy police winter jacket with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a warm navy knit watch cap, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman about forty with dark-brown skin and curly black hair tied back; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots, all of it now worn under a thick zipped dark-green winter parka with a fur-trimmed hood hanging down, and a warm knit scarf",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, with a light layer of snow on the cab roof and hood",
+    "NEN_DUONG": "a highway pull-off in the Rocky Mountains: majestic snow-capped peaks and dense pine forest behind a guardrail, thick fresh snow covering the ground, under a bright pale winter sky, with no police lights and no red or blue flashing lights",
+    "SANG": "on a bright winter day, soft even light on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a highway pull-off in the Rocky Mountains",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-LAT-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NU-30-45-LAT-03_BOT-TALKA-AVA-LATIN-02_33-05",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his early twenties with light skin and short light-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy woman in her early forties with brown skin and a long black side braid; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy black American semi-truck cab decorated with many strips of white and amber LED lights along the body, the cab roof and the front grille, all glowing steadily without blinking, chrome steps, a tall side mirror on a metal arm",
+    "NEN_DUONG": "the shoulder of an American interstate highway at a roadside inspection area: orange traffic cones, a metal guardrail, wide highway lanes with a few small distant vehicles, flat green countryside, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a roadside inspection area beside an American interstate highway",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-LAT-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-07"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NU-20-30-LAT-01_BOT-TALKA-AVA-LATIN-02_29-15",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his early twenties with light skin and short light-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her mid twenties with tan skin and black hair tied back; a gray short-sleeved work polo under an open brown canvas work jacket, work jeans, boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a modern premium metallic dark-blue American semi-truck cab with a rounded aerodynamic nose, slim LED headlights, a large high-roof sleeper cabin and sleek side fairings, a tall side mirror on a metal arm",
+    "NEN_DUONG": "an inspection area at the shore beside a long sea bridge: a calm blue sea and the long bridge stretching into the distance, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an inspection area beside a long sea bridge",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-20-30-LAT-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-07"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "Spanish_NU-20-30-LAT-02_BOT-TALKA-AVA-LATIN-02_16-28",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his mid twenties with fair skin and short black hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman in her mid twenties with light-brown skin and curly black hair in a top bun; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab airbrushed with a large soaring bald eagle, orange-red flames and sporty racing stripes, chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a highway pull-off in the Rocky Mountains: majestic snow-capped peaks and dense pine forest behind a guardrail, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a highway pull-off in the Rocky Mountains",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-20-30-LAT-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_ONG-GIA-NOEL_BOT-TALKA-AVA-LATIN-03_01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid twenties with lightly tanned skin and wavy dark-blond hair in a low ponytail, a white European-American police officer, the hair neat and tied back; a dark navy police winter jacket with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a warm navy knit watch cap, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "Santa Claus himself: a jolly, stout old man around seventy with rosy cheeks, kind blue eyes, small round gold spectacles and a long thick snow-white beard and moustache; the classic red velvet Santa suit with white fur trim, a wide black belt with a gold buckle, and a red Santa hat with a white pom-pom",
+    "GIONG_HOC": "a deep, warm, jolly old man's voice around 95–115 Hz, hearty and friendly, clear and brisk; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a very big American semi-truck decked out as Santa's reindeer sleigh: glossy deep-red paint with gold scrollwork, two large golden reindeer figures mounted at the front bumper, antlers on the cab roof, a curved sleigh runner along the side steps, strings of warm white fairy lights and a huge sack of wrapped presents behind the cab, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a truck-stop lot dressed for Christmas: thick snow on the ground, tall decorated Christmas trees, strings of warm golden lights on the lamp posts, a few trailers far away, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "on a snowy Christmas night lit by warm golden fairy lights and lamps, the faces lit warmly and softly",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a snowy truck-stop lot decorated for Christmas",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "The fairy lights glow steadily with only a very gentle twinkle; nothing else moves in the background and the sky does not change.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "SAMPLE/f367a5ff-canh-sat-chan-xe-tai/bien-the-boi-canh/anh/ong-gia-noel.png"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NAM-30-45-AUMY-02_BOT-TALKA-AVA-LATIN-03_03-08",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman about forty with fair skin and a short red pixie cut, a white European-American police officer, the hair neat; American police rain gear: a glossy high-visibility lime-yellow police rain jacket with silver reflective bands and no words or letters on it, beaded with raindrops, worn over the dark navy uniform shirt, a plain silver badge on the chest, a dark navy police cap under a clear rain cover, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "an athletic man in his late thirties with fair skin and short blond hair; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, beaded with raindrops and glossy with water",
+    "NEN_DUONG": "an American truck weigh station: an inspection lane with painted lines, a long flat truck scale, a small inspection booth, orange cones, and far in the background one plain road sign reading WEIGH STATION, the ground wet with puddles reflecting the lights, under a dark rainy night sky, the lamps glowing warm, with no police lights and no red or blue flashing lights",
+    "SANG": "on a rainy night under warm lamp light, wet surfaces reflecting the lights, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an American truck weigh station",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Light rain falls steadily and evenly in every clip; everything else stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "The one exception is the single road sign far in the background reading WEIGH STATION, spelled exactly like that; there is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-AUMY-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NAM-30-45-AUMY-03_BOT-TALKA-AVA-LATIN-03_19-10-12",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid thirties with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man about forty with dark-brown skin and short black hair; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a monster-truck version of a big glossy bright green American semi-truck cab, with an aggressive massive front end, enormous oversized off-road tyres almost as tall as the officer's chest and a lifted chassis, a tall side mirror on a metal arm; the truck towers over the officer, while the open driver's window sill stays just within reach of the officer's raised hand",
+    "NEN_DUONG": "an industrial park: factory buildings, a tall metal fence, large pipes and storage tanks, a few parked freight trucks standing still, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an industrial park",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-AUMY-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NAM-20-30-AUMY-01_BOT-TALKA-AVA-LATIN-03_11-12-18",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid forties with fair skin and long dark-blond hair in a low ponytail, a white European-American police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his early twenties with fair skin and blond hair; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy clean white American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a shipping container yard: tall stacks of red, blue, green and orange containers with plain unmarked sides, a gantry crane far away, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a shipping container yard at a port",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height standing diagonally in front of the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height standing diagonally in front of the truck's front-left corner and looking back toward the driver's door, a three-quarter front view.",
+    "GOC_XE": "fills the left two thirds of the frame: the big front grille and one headlight in the lower left, the windshield at the top-left, the open driver's window in the upper middle-left with a big side mirror on a metal arm beside it, the side of the truck running back into the distance.",
+    "GOC_CS": "seen from the front side in three-quarter view, body from the knees up, head at about 40% of the frame height, the face turned up toward the driver's window with the lips clearly visible",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-AUMY-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NAM-20-30-AUMY-02_BOT-TALKA-AVA-LATIN-03_13-05",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman about thirty with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his mid twenties with tan skin, short black hair and a round face; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy American semi-truck cab painted with an American flag design: red and white stripes along the body and a blue panel with white stars on the door, with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "the shoulder of an American interstate highway at a roadside inspection area: orange traffic cones, a metal guardrail, wide highway lanes with a few small distant vehicles, flat green countryside, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a roadside inspection area beside an American interstate highway",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-AUMY-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NU-30-45-AUMY-01_BOT-TALKA-AVA-LATIN-02_30-02-12",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a lean man about thirty with fair weathered skin and a shaved head, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her mid forties with fair skin and light-brown hair in a low bun; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy metallic silver American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a wide street in the centre of an American city: tall skyscrapers, a few yellow taxis and light traffic far away, shop fronts without readable signs, under a glowing orange-red sunset sky, with no police lights and no red or blue flashing lights",
+    "SANG": "at sunset, low golden-orange evening light on the faces and reflecting on the truck body and windows",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a kerbside in the centre of an American city",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-AUMY-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NU-30-45-AUMY-02_BOT-TALKA-AVA-LATIN-02_26-29",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a muscular man about forty with fair skin and short ginger hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman about forty with fair skin and wavy dark-brown hair tied back; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a futuristic electric American semi-truck cab: a smooth minimalist white-silver aerodynamic body, a huge wraparound windshield, thin steadily glowing LED edge lines, covered wheels and a slim camera-mirror on an arm beside the open driver's window",
+    "NEN_DUONG": "an inspection area at the shore beside a long sea bridge: a calm blue sea and the long bridge stretching into the distance, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an inspection area beside a long sea bridge",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-AUMY-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-30-45-AUMY-09"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NU-30-45-AUMY-03_BOT-TALKA-AVA-LATIN-02_05-22",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his late twenties with fair skin and short dark-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her early forties with fair skin and blond hair tied back; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, caked in road dust and dried mud after a very long journey, the wheels mud-splashed",
+    "NEN_DUONG": "the shoulder of an American interstate highway at a roadside inspection area: orange traffic cones, a metal guardrail, wide highway lanes with a few small distant vehicles, flat green countryside, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a roadside inspection area beside an American interstate highway",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "A few small vehicles move slowly far in the background; everything near the two people stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-AUMY-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NU-20-30-AUMY-01_BOT-TALKA-AVA-LATIN-02_01-21",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his early twenties with light skin and short light-brown hair, a white European-American police officer, the hair neat; a dark navy police winter jacket with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a warm navy knit watch cap, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her late twenties with brown skin, with long golden-blonde hair worn loose in big glossy beauty-pageant waves flowing over the shoulders; an elegant floor-length strapless Christmas evening gown in deep-red velvet, a sleeveless design, with a neat white faux-fur trim along the neckline, a wide black belt with a gold buckle, a red Santa hat with a white pom-pom, small sparkling earrings, soft glamorous make-up with red lips; beautiful, graceful and festive, in a tasteful holiday fashion-catalogue style",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy white-and-red long-nose conventional American semi-truck decorated all over for Christmas, with a long engine hood and the front wheel ahead of the cab: strings of warm coloured fairy lights along the cab roof and the hood, a green wreath with a red bow on the side of the hood, red ribbon bows, painted snowflakes on the side panels, small reindeer decorations, golden bells and a cheerful red Santa hat ornament on the roof, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a truck-stop lot dressed for Christmas: thick snow on the ground, tall decorated Christmas trees, strings of warm golden lights on the lamp posts, a few trailers far away, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "on a snowy Christmas night lit by warm golden fairy lights and lamps, the faces lit warmly and softly",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a snowy truck-stop lot decorated for Christmas",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "The fairy lights glow steadily with only a very gentle twinkle; nothing else moves in the background and the sky does not change.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, photographed square-on from the SIDE so that the whole side of the cab is one continuous flat surface: the engine hood and front wheel at the left edge, then the driver's door, closed, drawn only as a thin seam line in that same flat surface (no edge of the door stands out from the body, no gap, no cab interior visible around it; never on the front of the truck, never above a grille), the lowered driver's window in the upper-left third and a big side mirror on a metal arm just beside it.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "SAMPLE/f367a5ff-canh-sat-chan-xe-tai/bien-the-boi-canh/anh/nu-noel-003.png"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-07"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "English_NU-20-30-AUMY-02_BOT-TALKA-AVA-LATIN-02_08-12",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his mid twenties with fair skin and short black hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim woman in her mid twenties with fair skin and a short blond pixie cut; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy bright orange American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "an American truck weigh station: an inspection lane with painted lines, a long flat truck scale, a small inspection booth, orange cones, and far in the background one plain road sign reading WEIGH STATION, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an American truck weigh station",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "The one exception is the single road sign far in the background reading WEIGH STATION, spelled exactly like that; there is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-20-30-AUMY-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NAM-30-45-IND-01_BOT-TALKA-DEF-INDIA-01_19-13-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman in her mid twenties with fair freckled skin and a short ginger pixie cut, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy man about forty with brown skin, a shaved head and a large curled handlebar mustache; a faded dark-gray baseball cap worn backwards; a maroon long-sleeved henley work shirt, dark work jeans, tan work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a monster-truck version of a big glossy American semi-truck cab, painted with an American flag design: red and white stripes along the body and a blue panel with white stars on the door, with an aggressive massive front end, enormous oversized off-road tyres almost as tall as the officer's chest and a lifted chassis, a tall side mirror on a metal arm; the truck towers over the officer, while the open driver's window sill stays just within reach of the officer's raised hand",
+    "NEN_DUONG": "a huge empty truck-stop parking lot: tall lamp posts and a few trailers far away standing still, under a glowing orange-red sunset sky, with no police lights and no red or blue flashing lights",
+    "SANG": "at sunset, low golden-orange evening light on the faces and reflecting on the truck body and windows",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a large truck-stop parking lot",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-IND-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NAM-30-45-IND-02_BOT-TALKA-DEF-INDIA-01_28-02-12",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid twenties with lightly tanned skin and wavy dark-blond hair in a low ponytail, a white European-American police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a thin man in his early forties with brown skin and side-parted black hair; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy bright green American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a highway pull-off in the Rocky Mountains: majestic snow-capped peaks and dense pine forest behind a guardrail, under a glowing orange-red sunset sky, with no police lights and no red or blue flashing lights",
+    "SANG": "at sunset, low golden-orange evening light on the faces and reflecting on the truck body and windows",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a highway pull-off in the Rocky Mountains",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-IND-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-20-30-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NAM-30-45-IND-03_BOT-TALKA-DEF-INDIA-01_26-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman about forty with fair skin and a short red pixie cut, a white European-American police officer, the hair neat; American police rain gear: a glossy high-visibility lime-yellow police rain jacket with silver reflective bands and no words or letters on it, beaded with raindrops, worn over the dark navy uniform shirt, a plain silver badge on the chest, a dark navy police cap under a clear rain cover, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a heavyset man about forty with brown skin, curly black hair and a black mustache; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a futuristic electric American semi-truck cab: a smooth minimalist white-silver aerodynamic body, a huge wraparound windshield, thin steadily glowing LED edge lines, covered wheels and a slim camera-mirror on an arm beside the open driver's window, beaded with raindrops and glossy with water",
+    "NEN_DUONG": "a huge empty truck-stop parking lot: tall lamp posts and a few trailers far away standing still, the ground wet with puddles reflecting the lights, under a dark rainy night sky, the lamps glowing warm, with no police lights and no red or blue flashing lights",
+    "SANG": "on a rainy night under warm lamp light, wet surfaces reflecting the lights, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a large truck-stop parking lot",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Light rain falls steadily and evenly in every clip; everything else stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-30-45-IND-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NAM-20-30-IND-01_BOT-TALKA-DEF-INDIA-01_03-30",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid thirties with fair skin and wavy dark-blond hair tied back, a white European-American police officer, the hair neat; American police rain gear: a glossy high-visibility lime-yellow police rain jacket with silver reflective bands and no words or letters on it, beaded with raindrops, worn over the dark navy uniform shirt, a plain silver badge on the chest, a dark navy police cap under a clear rain cover, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his early twenties with brown skin and short black hair; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, beaded with raindrops and glossy with water",
+    "NEN_DUONG": "a wide street in the centre of an American city: tall skyscrapers, a few yellow taxis and light traffic far away, shop fronts without readable signs, the ground wet with puddles reflecting the lights, under a dark rainy night sky, the lamps glowing warm, with no police lights and no red or blue flashing lights",
+    "SANG": "on a rainy night under warm lamp light, wet surfaces reflecting the lights, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a kerbside in the centre of an American city",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Light rain falls steadily and evenly in every clip and a few small vehicles move slowly far in the background; everything else stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "vehicles driving close to the two people, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-IND-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NAM-20-30-IND-02_BOT-TALKA-DEF-INDIA-01_27-11",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid forties with fair skin and long dark-blond hair in a low ponytail, a white European-American police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his mid twenties with brown skin, wavy black hair and a black mustache; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big American semi-truck cab covered all over in colourful street-art graffiti: bold abstract shapes, cartoon characters and splashes in strongly contrasting colours without any readable letters, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a shipping container yard: tall stacks of red, blue, green and orange containers with plain unmarked sides, a gantry crane far away, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a shipping container yard at a port",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NAM-20-30-IND-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NU-30-45-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NU-30-45-IND-01_BOT-TALKA-DEF-INDIA-02_04-10",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a lean man about thirty with fair weathered skin and a shaved head, a white European-American police officer, the hair neat; a dark navy police winter jacket with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a warm navy knit watch cap, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman in her mid forties with brown skin and black hair in a low bun; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots, all of it now worn under a thick zipped dark-green winter parka with a fur-trimmed hood hanging down, and a warm knit scarf",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm, with a light layer of snow on the cab roof and hood",
+    "NEN_DUONG": "an industrial park: factory buildings, a tall metal fence, large pipes and storage tanks, a few parked freight trucks standing still, thick fresh snow covering the ground, under a dark navy night sky, the lamps glowing warm orange, with no police lights and no red or blue flashing lights",
+    "SANG": "on a snowy winter night under warm lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an industrial park",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-IND-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-10"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NU-30-45-IND-02_BOT-TALKA-DEF-INDIA-02_33-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a muscular man about forty with fair skin and short ginger hair, a white European-American police officer, the hair neat; American police rain gear: a glossy high-visibility lime-yellow police rain jacket with silver reflective bands and no words or letters on it, beaded with raindrops, worn over the dark navy uniform shirt, a plain silver badge on the chest, a dark navy police cap under a clear rain cover, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a lean woman in her mid forties with brown skin and a long black side braid; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy black American semi-truck cab decorated with many strips of white and amber LED lights along the body, the cab roof and the front grille, all glowing steadily without blinking, chrome steps, a tall side mirror on a metal arm, beaded with raindrops and glossy with water",
+    "NEN_DUONG": "a huge empty truck-stop parking lot: tall lamp posts and a few trailers far away standing still, the ground wet with puddles reflecting the lights, under a dark rainy night sky, the lamps glowing warm, with no police lights and no red or blue flashing lights",
+    "SANG": "on a rainy night under warm lamp light, wet surfaces reflecting the lights, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "a large truck-stop parking lot",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Light rain falls steadily and evenly in every clip; everything else stands still and the scenery and the sky do not change.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-IND-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-30-45-AUMY-09"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NU-30-45-IND-03_BOT-TALKA-DEF-INDIA-02_09-02-35",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his late twenties with fair skin and short dark-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and completely plain sleeves with no shoulder patch, no emblem and no lettering, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman about forty with brown skin and wavy black hair tied back; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a straight highway across the Texas desert: dry cracked earth, sparse scrub and cacti, red rocky mesas far away, under a glowing orange-red sunset sky, with no police lights and no red or blue flashing lights",
+    "SANG": "at sunset, low golden-orange evening light on the faces and reflecting on the truck body and windows",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "the roadside of a highway across the Texas desert",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at the officer's shoulder height just behind the officer, tilted slightly up toward the driver",
+    "GOC_1": "CAMERA ANGLE: a fixed over-the-shoulder shot from just behind the officer's shoulder, tilted slightly up toward the driver's window.",
+    "GOC_XE": "fills most of the frame, seen from below at a low angle: the windshield at the top, the open driver's window in the upper-left third with a big side mirror on a metal arm beside it.",
+    "GOC_CS": "large in the lower right foreground, seen from behind at a three-quarter angle, head and upper body, the head at about 52% of the frame height, the cheek, jaw and lips clearly visible in profile, turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-30-45-IND-03"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-06"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NU-20-30-IND-01_BOT-TALKA-DEF-INDIA-02_16-09",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his early twenties with light skin and short light-brown hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim woman in her early twenties with brown skin and long wavy black hair in a side ponytail; a gray short-sleeved work polo under an open brown canvas work jacket, work jeans, boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab airbrushed with a large soaring bald eagle, orange-red flames and sporty racing stripes, chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a straight highway across the Texas desert: dry cracked earth, sparse scrub and cacti, red rocky mesas far away, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "under a strong midday sun, bright light with crisp shadows, the faces clearly lit",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "the roadside of a highway across the Texas desert",
+    "THAN_XE": "the paintwork carries only the decoration described, as pictures, shapes and lights, with no letters, numbers, badge or nameplate",
+    "CUA_XE": "The truck carries only the decoration described, with no letters, numbers, badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height beside the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height on the lot beside the truck, a little behind and to the right of the officer, looking along the side of the truck.",
+    "GOC_XE": "fills the left 60% of the frame, its long left SIDE facing the camera at a shallow angle (only a narrow slice of the front visible), seen from a slightly low angle: the windshield edge at the top-left, the open driver's window in the upper-left third and a big side mirror on a metal arm just right of that window.",
+    "GOC_CS": "seen from slightly behind the left side, body from the knees up, head at about 40% of the frame height, the face in left profile turned up toward the driver's window",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-20-30-IND-01"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-07"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  },
+  {
+    "name": "HINDI_NU-20-30-IND-02_BOT-TALKA-DEF-INDIA-02_29-12-18",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his mid twenties with fair skin and short black hair, a white European-American police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman about thirty with light-brown skin and black hair in a low bun; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy bright red American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "an inspection area at the shore beside a long sea bridge: a calm blue sea and the long bridge stretching into the distance, under a clear blue sky, with no police lights and no red or blue flashing lights",
+    "SANG": "in bright clear daylight, soft natural sunlight on the faces",
+    "DAO_DEN": "a compact black flashlight, switched off",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "TAL-ka A-I",
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Talka AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ],
+    "POS_DAY": "LEFT",
+    "NOI": "an inspection area beside a long sea bridge",
+    "THAN_XE": "smooth bare body panels with no badge, nameplate or writing",
+    "CUA_XE": "The truck doors and panels are smooth bare paint with no badge or nameplate.",
+    "NEN_DONG": "Nothing moves in the background: the far scenery stands still, the lamps and the sky do not move.",
+    "CAM_NEN": "passing cars, moving clouds",
+    "CHU_THEM": "There is no other writing anywhere in the picture.",
+    "MAY": "One fixed camera at chest height standing diagonally in front of the truck",
+    "GOC_1": "CAMERA ANGLE: a fixed camera at chest height standing diagonally in front of the truck's front-left corner and looking back toward the driver's door, a three-quarter front view.",
+    "GOC_XE": "fills the left two thirds of the frame: the big front grille and one headlight in the lower left, the windshield at the top-left, the open driver's window in the upper middle-left with a big side mirror on a metal arm beside it, the side of the truck running back into the distance.",
+    "GOC_CS": "seen from the front side in three-quarter view, body from the knees up, head at about 40% of the frame height, the face turned up toward the driver's window with the lips clearly visible",
+    "refs": {
+      "NGUOI_HOC": [
+        "NU-20-30-IND-02"
+      ],
+      "NGUOI_CANHSAT": [
+        "NAM-20-30-AUMY-08"
+      ],
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+      ]
+    }
+  }
+]

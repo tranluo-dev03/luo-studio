@@ -38,7 +38,7 @@ def parse(text):
     """(cấu hình bố cục, các khối [TÊN]: nội dung). Khoá trong khối [GHEP HAI LOP] viết có dấu hay không dấu đều được."""
     parts = re.split(r"^\[([A-Z0-9 ]+)\]:\s*$", text, flags=re.M)
     blocks = {parts[i].strip(): parts[i + 1].strip() for i in range(1, len(parts), 2)}
-    cfg = {"bg": None, "panels": {}, "radius": 0.05, "border": ("#FFFFFF", 3), "listen": ("reuse", 3), "join": ("chain", 0), "refresh": 0, "lock": False}
+    cfg = {"bg": None, "panels": {}, "radius": 0.05, "border": ("#FFFFFF", 3), "listen": ("reuse", 3), "join": ("chain", 0), "refresh": 0, "lock": False, "cam": False}
     for ln in blocks.get(HDR, "").splitlines():
         if ":" not in ln:
             continue
@@ -65,6 +65,8 @@ def parse(text):
         elif k == "noi":   # chỗ nối giữa các cảnh: "lien" (mặc định) = clip sau của mỗi nhân vật bắt đầu từ khung cuối clip trước của chính nó;
             pv = _plain(v)     # "morph [giây]" = vẫn bắt đầu từ ảnh gốc, chèn hình chuyển mượt ở chỗ nối; "cat" = bắt đầu từ ảnh gốc, cắt thẳng
             cfg["join"] = ("cut", 0) if "cat" in pv else ("morph", min(0.5, max(0.1, nums[0])) if nums else MORPH_DUR) if "morph" in pv else ("chain", 0)
+        elif k == "khoa cam":   # "co" = KHOÁ CỨNG góc cam từng nhân vật kể cả khi `noi: cat`: mỗi clip nói/nghe được căn về ảnh gốc base_<K> (phóng/dời/xoay về đúng khung gốc),
+            cfg["cam"] = "khong" not in _plain(v)   # khoá camera trong clip, gen lại clip Muse tự phóng/đổi cỡ; mặc định TẮT. Dùng cho phần 2 mọi dự án speaker
         elif k == "lam moi":   # nối khung: cứ N cảnh gen lại khung nối thành ảnh sạch (giữ tư thế, lấy mặt/da từ ảnh gốc); 0 = tắt
             cfg["refresh"] = int(nums[0]) if nums else 0
         elif k == "khoa mieng":   # clip nghe gen bằng Muse: dán vùng môi khép lên từng khung, mặc định TẮT (môi trông cứng; gốc lỗi đã sửa ở prompt nghe); "co" = bật
@@ -373,6 +375,7 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
     P = lambda f: os.path.join(out_dir, f)
     emit("scene_init", scenes=[{"n": i + 1, "who": t["who"], "text": t["text"], "state": "wait"} for i, t in enumerate(luot)])
     chain = cfg["join"][0] == "chain"
+    cam = chain or cfg["cam"]   # căn khung/khoá camera từng clip về khung gốc (nối khung: về khung nối; `noi: cat` + "khoa cam: co": về ảnh gốc, một góc cam duy nhất cả phần)
     if chain and mode == "reuse":
         mode = "scene"   # nối khung: clip nghe phải bắt đầu từ khung cuối của chính nhân vật đó nên không dùng thư viện clip nghe ("tinh" giữ nguyên)
     emit("log", msg=f"Ghép 2 lớp: nền {cfg['bg']}, khung {', '.join(f'{k} ({aspect_of(cfg, k)})' for k in cfg['panels'])}; clip nghe: "
@@ -536,10 +539,10 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
                                   and _audio_db(p) > float("-inf") and not _talky(p)), None)                                # có rãnh tiếng nhưng im; clip ảnh tĩnh không có rãnh tiếng)
                     _gen_listen(gen, blocks, k, vdata, cfg, tail[k] if chain else base[k], raw, dur, check and not _lock_on(cfg, k), emit, n=n, t_end=need + 0.3,
                                 ident=base[k] if chain else None, spare=spare, orig=att[k][0])   # có khoá miệng thì không cần đo miệng + gen lại (đỡ tốn lượt gen)
-                if not chain:
+                if not cam:
                     break
                 if not _fresh(fa, raw):   # khớp khung đầu clip nghe với khung người xem vừa thấy
-                    emit("log", msg=f"Cảnh {n}: khớp clip nghe {k} với khung nối ({align_to_tail(raw, seen[k], fa, base[k])})")
+                    emit("log", msg=f"Cảnh {n}: khớp clip nghe {k} với khung nối ({align_to_tail(raw, seen[k] if chain else base[k], fa, base[k])})")
                 dev = size_dev(fa, base[k]) if opts.get("check_size", True) else 1.0
                 if dev <= SIZE_MAX:
                     break
@@ -558,7 +561,7 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
             for x in (raw + ".r1.mp4", fa + ".r1.mp4"):
                 if os.path.exists(x):
                     os.remove(x)
-            f = fa if chain else raw
+            f = fa if cam else raw
             if _lock_on(cfg, k):
                 f = _locked(f, emit, f"Cảnh {n}: ", k)
             elif check:   # gen lại rồi vẫn mấp máy (_gen_listen giữ bản ít nhất): chỉ GHI CẢNH BÁO, giữ nguyên clip Muse. Người dùng bỏ "dán miệng" (06/11/2026,
@@ -649,7 +652,7 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
                         raise RuntimeError("Muse trả về clip không có tiếng (mất lời thoại)")
                 attempt("video", gv, n)
                 def frame_bad():   # > 1 = hỏng: Muse tự phóng / vẽ lại khác khung nối / mặt nhân vật nền lọt dưới ô khác
-                    v = max(_zoom_of(spk_f) / ZOOM_REGEN, _start_mismatch(spk_f, tail[spk]) / START_REGEN) if chain else 0.0
+                    v = max(_zoom_of(spk_f) / ZOOM_REGEN, _start_mismatch(spk_f, tail[spk] if chain else base[spk]) / START_REGEN) if cam else 0.0
                     try:
                         v = max(v, face_under_panels(spk_f, cfg, spk) / FACE_PANEL_MAX)
                     except Exception:  # noqa: BLE001 - không có mediapipe: bỏ qua phần đo mặt
@@ -686,10 +689,10 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
             emit("scene", n=n, state="cut", pct=100)
             vf_fix = ""
             src_f = spk_f
-            if chain:   # Muse không giữ đúng khung đầu (tự thu khung, đổi màu): căn khớp hình + màu về khung người xem vừa thấy, hoà 0,2s đầu
+            if cam:   # Muse không giữ đúng khung đầu (tự thu khung, đổi màu): căn khớp hình + màu về khung người xem vừa thấy, hoà 0,2s đầu
                 src_f = P(f"scene{n}_spk_khop.mp4")
                 if not _fresh(src_f, spk_f):
-                    emit("log", msg=f"Cảnh {n}: khớp clip {spk} với khung nối ({align_to_tail(spk_f, seen[spk], src_f, base[spk])})")
+                    emit("log", msg=f"Cảnh {n}: khớp clip {spk} với khung nối ({align_to_tail(spk_f, seen[spk] if chain else base[spk], src_f, base[spk])})")
                     try:
                         fp = face_under_panels(src_f, cfg, spk)
                         if fp > FACE_PANEL_MAX:
@@ -702,7 +705,7 @@ def _run_split(vdata, template, out_dir, opts, emit, cancel, jobs):
                 vf_fix, note = E.color_match(ref_stats[spk], c_start, c_end, E.duration(spk_f))
                 if vf_fix:
                     emit("log", msg=f"Cảnh {n}: cân màu {spk} ({note})")
-            dev = size_dev(src_f, base[spk]) if chain and opts.get("check_size", True) else 1.0
+            dev = size_dev(src_f, base[spk]) if cam and opts.get("check_size", True) else 1.0
             if dev <= SIZE_MAX:
                 break
             if rnd == 0:   # nhân vật to/nhỏ hơn ảnh gốc quá mức (Muse tự phóng, nối khung giữ luôn): gen lại cảnh này từ ảnh gốc

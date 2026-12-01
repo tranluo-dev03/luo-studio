@@ -1,0 +1,3002 @@
+[
+  {
+    "name": "Spanish_NAM-30-45-LAT-04_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman in her mid twenties with fair freckled skin and a short ginger pixie cut, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a heavyset man in his mid forties with dark-brown skin and short curly black hair; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-LAT-04",
+      "NGUOI_CANHSAT": "NU-20-30-AUMY-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NAM-30-45-LAT-05_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her early forties with light olive skin and curly dark-brown hair tied back, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his mid forties with fair skin and short light-brown hair; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-LAT-05",
+      "NGUOI_CANHSAT": "NU-30-45-AUMY-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NAM-20-30-LAT-03_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a full-figured woman in her late twenties with light-brown skin and curly black hair tied back, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his early twenties with light-tan skin and short black hair; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-LAT-03",
+      "NGUOI_CANHSAT": "NU-20-30-AUMY-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NAM-20-30-LAT-04_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid forties with fair skin and long dark-blond hair in a low ponytail, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a stocky man in his late twenties with brown skin and long black hair tied back in a ponytail; a gray short-sleeved work polo under an open brown canvas work jacket, work jeans, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-LAT-04",
+      "NGUOI_CANHSAT": "NU-30-45-AUMY-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NAM-20-30-LAT-05_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her mid twenties with lightly tanned skin and wavy dark-blond hair in a low ponytail, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his early twenties with tan skin and wavy dark-brown hair; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-LAT-05",
+      "NGUOI_CANHSAT": "NU-20-30-AUMY-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NU-30-45-LAT-04_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his mid twenties with fair skin and short black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman about forty with light-brown skin and long wavy black hair in a side ponytail; a faded dark-gray baseball cap worn backwards; a maroon long-sleeved henley work shirt, dark work jeans, tan work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-LAT-04",
+      "NGUOI_CANHSAT": "NAM-20-30-AUMY-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NU-30-45-LAT-05_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a muscular man about forty with fair skin and short ginger hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her late thirties with light skin and curly dark-brown shoulder-length hair; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-LAT-05",
+      "NGUOI_CANHSAT": "NAM-30-45-AUMY-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NU-20-30-LAT-03_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his early twenties with light olive skin, dark hair and light stubble, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her mid twenties with tan skin and a long black side braid; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-LAT-03",
+      "NGUOI_CANHSAT": "NAM-20-30-AUMY-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NU-20-30-LAT-04_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man in his mid forties with olive skin and curly salt-and-pepper hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy woman about thirty with brown skin and a long black side braid; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-LAT-04",
+      "NGUOI_CANHSAT": "NAM-30-45-AUMY-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "Spanish_NU-20-30-LAT-05_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a lean man about thirty with fair weathered skin and a shaved head, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman in her late twenties with brown skin and very short curly black hair; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Spanish accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-LAT-05",
+      "NGUOI_CANHSAT": "NAM-20-30-AUMY-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NAM-30-45-AUMY-04_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a full-figured woman in her late twenties with dark-brown skin and long wavy black hair in a side ponytail, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his mid thirties with light skin and short dark-brown hair; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-AUMY-04",
+      "NGUOI_CANHSAT": "NU-20-30-IND-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NAM-30-45-AUMY-05_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her early forties with brown skin and black hair tied back, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man about forty with fair skin and short brown hair; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-AUMY-05",
+      "NGUOI_CANHSAT": "NU-30-45-IND-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NAM-20-30-AUMY-03_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her early twenties with brown skin and curly black hair in a top bun, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his early twenties with dark-brown skin and very short black hair; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-AUMY-03",
+      "NGUOI_CANHSAT": "NU-20-30-IND-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NAM-20-30-AUMY-04_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a full-figured woman in her mid forties with brown skin and a long black side braid, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a man in his late twenties with light olive skin, short black hair and a short black beard; a gray short-sleeved work polo under an open brown canvas work jacket, work jeans, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-AUMY-04",
+      "NGUOI_CANHSAT": "NU-30-45-IND-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NAM-20-30-AUMY-05_BOT-AIVA-DEF-LATIN-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a woman in her late twenties with brown skin and black hair in a low ponytail, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his mid twenties with fair freckled skin and short ginger hair; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-AUMY-05",
+      "NGUOI_CANHSAT": "NU-20-30-IND-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NU-30-45-AUMY-04_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his early twenties with light-brown skin and wavy black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her mid forties with light olive skin and long dark hair in a side braid; a faded dark-gray baseball cap worn backwards; a maroon long-sleeved henley work shirt, dark work jeans, tan work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-AUMY-04",
+      "NGUOI_CANHSAT": "NAM-20-30-IND-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NU-30-45-AUMY-05_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a thin man in his mid thirties with brown skin and curly black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman about forty with light-brown skin and curly black hair tied back; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-AUMY-05",
+      "NGUOI_CANHSAT": "NAM-30-45-IND-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NU-20-30-AUMY-03_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a heavyset man about thirty with light-brown skin, slicked-back black hair and a thick black mustache, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman in her late twenties with dark-brown skin and short natural black curls; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-AUMY-03",
+      "NGUOI_CANHSAT": "NAM-20-30-IND-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NU-20-30-AUMY-04_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a lean man in his mid forties with brown weathered skin, combed-back gray hair and a gray mustache, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim woman in her mid twenties with fair skin and light-brown hair in a low ponytail; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-AUMY-04",
+      "NGUOI_CANHSAT": "NAM-30-45-IND-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "English_NU-20-30-AUMY-05_BOT-AIVA-AVA-LATIN-01",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man about twenty with brown skin and straight black hair with a fringe, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim woman in her mid twenties with dark-brown skin and black braids tied back; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light European accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-AUMY-05",
+      "NGUOI_CANHSAT": "NAM-20-30-IND-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NAM-30-45-IND-04_BOT-AIVA-DEF-INDIA-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman in her mid twenties with brown skin and black hair in a low bun, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a lean man in his mid forties with brown skin, slicked-back graying hair and a thin goatee; a plain black hooded sweatshirt under a yellow high-visibility vest, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-IND-04",
+      "NGUOI_CANHSAT": "NU-20-30-LAT-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NAM-30-45-IND-05_BOT-AIVA-DEF-INDIA-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a heavyset woman about forty with brown skin and wavy black hair tied back, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his early thirties with brown skin and wavy black hair; a charcoal quilted work vest over a blue long-sleeved work shirt, dark jeans, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-30-45-IND-05",
+      "NGUOI_CANHSAT": "NU-30-45-LAT-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NAM-20-30-IND-03_BOT-AIVA-DEF-INDIA-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a sturdy woman in her late twenties with brown skin and black hair tied back, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim man in his early twenties with dark-brown skin and short curly black hair; a plain navy work coverall with a zip front, sleeves rolled, work boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-IND-03",
+      "NGUOI_CANHSAT": "NU-20-30-LAT-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NAM-20-30-IND-04_BOT-AIVA-DEF-INDIA-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim woman in her mid thirties with light-tan skin and curly dark-brown hair in a top bun, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a heavyset man about thirty with dark-brown skin, short black hair and a thick black mustache; a gray short-sleeved work polo under an open brown canvas work jacket, work jeans, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-IND-04",
+      "NGUOI_CANHSAT": "NU-30-45-LAT-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NAM-20-30-IND-05_BOT-AIVA-DEF-INDIA-03",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a full-figured woman about thirty with tan skin and black hair in a low ponytail, a police officer, the hair neat and tied back; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American woman's voice around 190–220 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a tall thin man in his mid twenties with brown skin, wavy black hair and light stubble; a plain dark-green fleece work jacket over a black T-shirt, work trousers, boots",
+    "GIONG_HOC": "a warm, friendly man's voice around 120–150 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NAM-20-30-IND-05",
+      "NGUOI_CANHSAT": "NU-20-30-LAT-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, ma'am.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, ma'am.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, ma'am.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NU-30-45-IND-04_BOT-AIVA-DEF-INDIA-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his early twenties with fair skin and wavy dark-brown hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman in her mid forties with brown skin and a wavy black chin-length bob; a faded dark-gray baseball cap worn backwards; a maroon long-sleeved henley work shirt, dark work jeans, tan work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-IND-04",
+      "NGUOI_CANHSAT": "NAM-20-30-LAT-08",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NU-30-45-IND-05_BOT-AIVA-DEF-INDIA-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a heavyset man in his mid forties with tan skin and short slicked-back black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a full-figured woman in her early forties with light-brown skin and a long black side braid; a plain orange high-visibility work vest with reflective strips over a dark-gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-30-45-IND-05",
+      "NGUOI_CANHSAT": "NAM-30-45-LAT-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NU-20-30-IND-03_BOT-AIVA-DEF-INDIA-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a man about thirty with tan skin and slicked-back black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a slim woman in her early twenties with brown skin and very long straight black hair in a side ponytail; a red-and-black plaid flannel shirt over a plain white T-shirt, blue work jeans, brown work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-IND-03",
+      "NGUOI_CANHSAT": "NAM-20-30-LAT-09",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NU-20-30-IND-04_BOT-AIVA-DEF-INDIA-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a short man about forty with brown skin and straight black hair with a fringe, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a woman about thirty with brown skin and wavy black hair tied back; a dark-blue denim work jacket over a gray T-shirt, black work trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-IND-04",
+      "NGUOI_CANHSAT": "NAM-30-45-LAT-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  },
+  {
+    "name": "HINDI_NU-20-30-IND-05_BOT-AIVA-DEF-INDIA-02",
+    "TEN_CANHSAT": "the officer",
+    "NGUOI_CANHSAT": "a slim man in his early twenties with brown skin and chin-length straight black hair, a police officer, the hair neat; a dark navy police uniform shirt with a plain silver badge and the same small round gold-and-navy shoulder emblem on each sleeve with no words on it, a body camera on the chest, a black duty belt with radio, dark navy uniform trousers, black boots",
+    "GIONG_CANHSAT": "a clear, firm American man's voice around 110–135 Hz, businesslike, softening into surprise at the end",
+    "VAI_CANHSAT": "police officer",
+    "POS_CANHSAT": "RIGHT",
+    "NGHE_CANHSAT": "stands still on the ground looking up at the driver with a calm attentive face, mouth closed, flashlight held low",
+    "NHIN_CANHSAT": "keeps looking up at the driver in the cab window, never into the lens",
+    "TEN_HOC": "the truck driver",
+    "NGUOI_HOC": "a sturdy woman in her late twenties with brown skin and short curly black hair; a plain olive-green canvas work shirt with rolled sleeves, khaki cargo trousers, work boots",
+    "GIONG_HOC": "a warm, friendly woman's voice around 190–230 Hz with a light Indian English accent, relaxed, livelier and prouder when talking about learning English; a real person, not an actor",
+    "VAI_HOC": "truck driver",
+    "POS_HOC": "LEFT",
+    "NGHE_HOC": "stays leaning on the window sill looking down at the officer with a friendly attentive face, mouth closed",
+    "NHIN_HOC": "keeps looking down at the officer standing below the window, never into the lens",
+    "XE": "a big glossy dark-blue American semi-truck cab with chrome steps and tanks, a tall side mirror on a metal arm",
+    "NEN_DUONG": "a huge empty truck-stop parking lot at night: tall lamp posts glowing warm orange, a few trailers far away standing still, a dark navy sky, only steady warm lamp light with no police lights and no red or blue lights",
+    "SANG": "at night under warm orange lamp light, the faces lit softly by the lamps and the flashlight glow",
+    "DAO_DEN": "a compact black flashlight with a warm white beam",
+    "DAO_GIAY": "a plain light-colored driver's license card and a folded paper, no printing or letters on them",
+    "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a deep navy-purple background, a glossy white humanoid robot with a calm female face, blue eyes, white headphones with a thin microphone, the small mark \"AI\" on its forehead and one small white open-book symbol printed on its chest, head and shoulders facing front, filling the upper part of the screen, and below it the words \"Aiva AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; the name is the lowest thing on the screen: under it there is only plain smooth deep-navy colour down to the bottom edge, the book symbol appearing once only, on the chest above the name",
+    "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+    "PHAT_AM": "EYE-va A-I",
+    "refs": {
+      "NGUOI_HOC": "NU-20-30-IND-05",
+      "NGUOI_CANHSAT": "NAM-20-30-LAT-10",
+      "LOGO_DT": [
+        "SAMPLE/_chung/man-hinh-dt/aiva-005.png"
+      ]
+    },
+    "LUOT": [
+      {
+        "who": "canhsat",
+        "text": "Are you loaded or empty?",
+        "emo": "decisive, confident",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "I'm loaded, sir.",
+        "emo": "calm, confident",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "When was your last inspection?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Two weeks ago, sir.",
+        "emo": "calm, factual",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Where's your company located?",
+        "emo": "calm, decisive",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Dallas, Texas.",
+        "emo": "calm, relaxed",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Give me your license and registration.",
+        "emo": "decisive, helpful",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Here they are, sir.",
+        "emo": "helpful, calm",
+        "fx": "none"
+      },
+      {
+        "who": "canhsat",
+        "text": "Okay. Wow, you're not from the United States. Your English is really good.",
+        "emo": "impressed, surprised",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Thank you. Honestly, I just practiced 10 minutes a day with Aiva AI.",
+        "emo": "proud, warm",
+        "fx": "none"
+      },
+      {
+        "who": "hoc",
+        "text": "Real conversations exactly like this one. Here, let me show you.",
+        "emo": "enthusiastic, proud",
+        "fx": "none"
+      }
+    ]
+  }
+]

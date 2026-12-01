@@ -1,0 +1,11 @@
+Thể loại f367a5ff-canh-sat-chan-xe-tai: viết biến thể mới (đổi nhân vật, bối cảnh, hook) theo cong-cu/tao_bien_the.py.
+- Cặp tài xế/cảnh sát luôn KHÁC GIỚI. Kịch bản không dùng đại từ cho hai nhân vật (chỉ "the officer"/"the driver"): đổi giới chỉ cần đổi NGUOI_/GIONG_ và refs kho.
+- Mỗi lượt 3-20 từ, một người nói, fx "none" (video mẫu không có nhịp sửa lỗi). Tên app là Talka AI.
+- Kịch bản A (goc): đổi nhân vật / nghề / giới / tuổi / phong cách hình ảnh bằng token NGUOI_*, GIONG_*, XE, NEN_DUONG, SANG, DAO_*; lời giữ nguyên.
+- Kịch bản B (hook): đổi hook chỉ ở lượt 1-2 (LUOT[0..1].text) + HOOK_CS (cách cảnh sát hỏi) + HOOK_TV (cách tài xế đáp); lượt 3-11 không đụng.
+- Đạo cụ: DAO_DEN (cảnh sát cầm cả video), DAO_GIAY (cảnh 8-9), DAO_DT (chỉ cảnh 11, màn hình robot không chữ). Không chữ/logo trong prompt; không ai nhìn camera.
+- Một góc máy đứng yên; cảnh 1 có Prompt ảnh, cảnh sau nối khung cuối. Ảnh refs lấy MÃ KHO (tra-ma.py); ảnh nền xanh nên kịch bản dặn bỏ nền + tư thế đứng.
+- Tự kiểm: .venv\Scripts\python.exe SAMPLE\_chung\video-moi.py kiem-tra <kịch bản> <biến thể> --tai-anh.
+- Xưng hô theo giới người NGHE: cảnh sát nữ thì tài xế nói "ma'am", cảnh sát nam thì "sir" (sửa ở tao_bien_the.py khi đổi giới).
+- Không dùng "Mở đầu video" cho thể loại này. Cảnh trao đồ phải "Giữ sau lời" đủ để trao xong.
+- XE và trang phục không tả huy hiệu / hãng xe; giữ [CAT LOI]: vad.
