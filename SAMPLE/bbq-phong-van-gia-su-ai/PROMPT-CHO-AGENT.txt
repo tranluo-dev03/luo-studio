@@ -18,3 +18,5 @@ QUY TẮC TỪ GÓP Ý CỦA NGƯỜI DÙNG (01/12/2026; các lỗi này đã s�
 8. Không viết câu quảng cáo hứa hẹn ("gratis", "hoàn toàn miễn phí"); một mốc thời gian duy nhất (ba tuần) xuyên suốt.
 9. Phần 2 (ghép 2 lớp): clip nghe của người thật bị trôi máy hoặc hé môi đã được bắt tự động bằng `_chung/bbq_kiem_nghe.py` (gen.py của ba thể loại BBQ bật). Muốn đổi ngưỡng thì sửa hằng số trong file đó, đừng sửa split.py.
 10. Mỗi lần sửa kịch bản chạy lại `cong-cu/tao_30.py` (bộ 30 biến thể) và `cong-cu/phan3_rieng.py tao` (phần cuối gen riêng).
+11. Người dùng nói "gọi dự án Nói xấu vợ" = chạy `cong-cu/goi_noi_xau_vo.py` (xem README). Không tự ghép tay hai phần, không nhập dự án thứ hai. Thêm `--uu-tien` khi người dùng bảo ưu tiên.
+12. Trước khi giao: chạy `cong-cu/kiem_loi_gop_y.py` (đủ 21 mục phải ĐẠT). Có lỗi góp ý mới thì thêm một mục vào file đó cùng lúc sửa tao_kich_ban.py.

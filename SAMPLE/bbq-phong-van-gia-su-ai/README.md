@@ -36,7 +36,14 @@ Sửa 01/12/2026 theo góp ý xem thử:
 
 Trạng thái (01/12/2026): `kiem-tra --tai-anh` 0 lỗi; bản trước góp ý đã gen tới cảnh 46/47; bản sửa CHƯA gen kiểm chứng (Muse chặn vùng khi không VPN).
 
-## Chạy trên máy khác
+## Gọi dự án "Nói xấu vợ" (đủ 2 phần, 57 cảnh): MỘT lệnh
+    .venv\Scripts\python.exe SAMPLE\bbq-phong-van-gia-su-ai\cong-cu\goi_noi_xau_vo.py          (thêm --uu-tien: lên đầu hàng chờ; --khong-chay: chỉ chuẩn bị)
+Lệnh tự: sinh lại kịch bản + biến thể, chạy `cong-cu/kiem_loi_gop_y.py` (21 mục lỗi đã góp ý, hỏng thì dừng), tìm Studio đang mở, tạo (hoặc cập nhật) dự án
+"Nói xấu vợ" với loại "Nói xấu vợ (đủ 2 phần)", tái dùng clip của hai dự án cũ nếu còn (cảnh đổi lời được xoá để gen lại), rồi chạy ra video đủ 2 phần.
+Máy khác (không có clip cũ): cùng lệnh đó tạo dự án và gen từ đầu. Số cảnh: video chính 1-47, phần cuối 48-57 (đề cương `DE-CUONG-PHAN-3.md`).
+Cảnh 8 nối khung cuối cảnh 7 và cảnh 19 vợ quay đầu về phía chồng (02/12/2026, người dùng góp ý). Dự án cũ "3011 BBQ nói xấu vợ" (47 cảnh) và "phần cuối" giữ nguyên, không dùng nữa.
+
+## Chạy trên máy khác (cách thủ công cũ)
 Gọi dự án bằng mã `bbq-phong-van-gia-su-ai` (biến thể `bbq-goc-lucia`; tên đặt trong Studio: "3011 BBQ nói xấu vợ"). Dự án Studio nằm trong `userdata/` nên không đi theo git: mở Studio rồi nhập:
 
     runtime\python.exe SAMPLE\_chung\video-moi.py nhap SAMPLE\bbq-phong-van-gia-su-ai\KICH-BAN-BBQ-PHONG-VAN.txt SAMPLE\bbq-phong-van-gia-su-ai\BIEN-THE-BBQ-PHONG-VAN.json --ten-loai "BBQ phỏng vấn gia sư AI" --ten-du-an "3011 BBQ nói xấu vợ"

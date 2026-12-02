@@ -1951,3 +1951,10 @@ Người dùng báo 6 lỗi; nguyên nhân đã chứng minh bằng số đo tr�
 - Kết quả: ĐẠT cảnh 8 (khung đầu lệch 4,9/255 so với khung cuối cảnh 7). Cảnh 19: vợ quay đầu về phía chồng từ giây 1,6; lời nghe đủ "Tengo otra entrevista en una semana." (lần gen thứ 3; hai lần đầu Muse nói sai chữ). CHỜ NGƯỜI DÙNG DUYỆT.
 - Áp dụng chung?: CÓ (cảnh 8 nối khung cuối cảnh 7 và hướng nhìn của cảnh 19 nằm trong bộ sinh kịch bản nên bộ 30 biến thể sinh lại sẽ có)
 - Đã chưng cất vào: chưa
+
+### 2026-12-02 · bbq-phong-van-gia-su-ai · dự án "Nói xấu vợ" đủ 2 phần, gọi một lần · loai: cong-cu
+- Hiện tượng: video chính (47 cảnh) và phần cuối (10 cảnh) là hai dự án Studio riêng, ghép bằng tay; người dùng muốn một dự án, gọi một lần là ra video đủ.
+- Cách làm: `cong-cu/kiem_loi_gop_y.py` (21 mục kiểm mọi lỗi đã góp ý trong kịch bản đủ 57 cảnh) và `cong-cu/goi_noi_xau_vo.py` (sinh lại, kiểm, tạo hoặc cập nhật dự án "Nói xấu vợ" trong Studio, tái dùng clip hai dự án cũ, xoá cảnh đổi lời + cảnh nối khung sau nó, chạy). Dự án tạo trong Studio: `Noi-xau-vo-e97d`, đã chép sẵn clip, còn gen lại cảnh 14, 15, 19, 20 (lời đổi sang "ba tuần").
+- Kết quả: CHỜ KIỂM CHỨNG (21/21 đạt; chưa chạy). Video chính cũ xong 47/47, xuất `D:\Final Luotool\3011 BBQ nói xấu vợ\bbq-goc-lucia.mp4` (bản "một tuần").
+- Áp dụng chung?: CÓ một phần (mẫu "gọi một lần" dùng được cho thể loại khác: kiểm lỗi cũ -> tạo dự án -> tái dùng clip -> chạy)
+- Đã chưng cất vào: chưa
