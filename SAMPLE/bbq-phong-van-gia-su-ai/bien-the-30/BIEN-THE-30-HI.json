@@ -1,0 +1,5222 @@
+[
+ {
+  "name": "0112_Hindi Nói xấu vợ 01_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a slim woman in her early twenties with brown skin and long wavy black hair in a side ponytail",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a man in his early twenties with light skin and short light-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a man about forty with fair skin and short brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman in her mid forties with brown skin and black hair in a low bun, wearing an elegant black saree with a white border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man about forty with dark-brown skin and short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a woman about forty with brown skin and black hair in a low ponytail, wearing an elegant moss-green saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a mustard-yellow salwar kameez",
+  "DO_PHONG_VAN": "a white kurta under a navy blue blazer with straight trousers",
+  "DO_BEP": "a grey cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "a quiet American cul-de-sac with big leafy trees, a shiny blue pickup truck",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted black t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
+  "DO_MO_DAU": "a orange cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a clean burgundy cotton polo shirt, tailored khaki shorts and a smart wristwatch",
+  "DO_BAN_MD": "a clean premium slate grey t-shirt and tailored shorts",
+  "DO_CHONG_TOI": "a clean well-fitted navy blue t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "soft early-morning light just after rain, wet reflective pavement",
+  "MD_SANG_BEP": "soft cool daylight inside a modern open kitchen by a glass sliding door",
+  "MD_KHUNG_DAU": "a close shot with the young mother's face large in the left foreground, looking hurt, the two men small and soft far behind her.",
+  "MD_HAI_ONG_LAM": "rinsing and soaping a car",
+  "MD_B_TRAI": "holds a garden hose, spraying water over the soapy car in the bottom foreground",
+  "MD_B_PHAI": "holds a big sponge covered in white foam",
+  "MD_DONG_MOT": "he sprays water across the car with the hose while his friend scrubs with the sponge",
+  "MD_DONG_HAI": "he shrugs very slightly while his friend squeezes the sponge and smirks",
+  "MD_DONG_BA": "he lowers the hose and shakes his head once while his friend smirks",
+  "DAO_CAM": "a folded cleaning cloth",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-01.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-07.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-05.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-01.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-06.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-03.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 02_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a full-figured woman in her early twenties with light-brown skin and black hair in a low bun",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his mid twenties with fair skin and short black hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a muscular man about forty with fair skin and short ginger hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a lean woman in her mid forties with brown skin and a long black side braid, wearing an elegant grey saree with a blue blouse",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man about forty with medium-brown skin and very short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a woman in her mid forties with brown skin and black hair in a low bun, wearing an elegant denim-blue saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a navy blue salwar kameez",
+  "DO_PHONG_VAN": "a light-blue kurta under a charcoal grey blazer with straight trousers",
+  "DO_BEP": "a green cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "the driveway of an American house, a shiny blue sedan raised on a jack",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden in the late afternoon",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted blue flannel shirt and dark jeans",
+  "NEN_CUOI": "a cosy home kitchen with a small round wooden table, two wooden chairs, a window and an open doorway",
+  "DO_MO_DAU": "a green cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a clean charcoal grey chambray shirt with rolled sleeves, dark jeans and a smart wristwatch",
+  "DO_BAN_MD": "a clean white polo shirt and dark jeans",
+  "DO_CHONG_TOI": "a clean well-fitted white t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "golden late-afternoon light",
+  "MD_SANG_BEP": "warm golden late-afternoon light through a glass sliding door into a modern open kitchen",
+  "MD_KHUNG_DAU": "an over-the-shoulder shot from the house doorway into the garage: the young mother's shoulder and her face in profile in the foreground, the two men at the car beyond.",
+  "MD_HAI_ONG_LAM": "fixing a car with its hood up",
+  "MD_B_TRAI": "leans over the open engine bay with a clean wrench in his hand",
+  "MD_B_PHAI": "holds a clean cloth beside the raised hood",
+  "MD_DONG_MOT": "he turns the wrench under the hood while his friend watches",
+  "MD_DONG_HAI": "he wipes his hands on a clean cloth and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he sets the wrench down and shakes his head once while his friend smirks",
+  "DAO_CAM": "a white coffee mug",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-02.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-08.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-09.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-02.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-07.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-06.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 03_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a slim woman in her early twenties with brown skin and very long straight black hair in a side ponytail",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a lean man about thirty with fair skin and a shaved head, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "an athletic man in his late thirties with fair skin and short blond hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman about forty with brown skin and wavy black hair tied back, wearing an elegant beige saree with a black blouse",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a slim man in his late thirties with dark-brown skin and very short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman about forty with brown skin and wavy black hair tied back, wearing an elegant brick-red saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a denim-blue salwar kameez",
+  "DO_PHONG_VAN": "a cream kurta under a black blazer with straight trousers",
+  "DO_BEP": "a lavender cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "an American loft apartment with exposed brick walls and a navy blue sofa",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden in the late afternoon",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted brown t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
+  "DO_MO_DAU": "a mustard yellow cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a quality burgundy hoodie and dark jeans",
+  "DO_BAN_MD": "a thin slate grey knit sweater and jeans",
+  "DO_CHONG_TOI": "a clean well-fitted burgundy t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "late-afternoon light and warm string lights",
+  "MD_SANG_BEP": "warm golden late-afternoon light through a glass sliding door into a modern open kitchen",
+  "MD_KHUNG_DAU": "a shot with the two men large in the foreground on a sofa, watching a TV that is out of frame, the young mother standing behind the sofa.",
+  "MD_HAI_ONG_LAM": "cheering at a football game on a TV that stays out of frame",
+  "MD_B_TRAI": "sits on the sofa leaning forward",
+  "MD_B_PHAI": "sits beside him on the sofa",
+  "MD_DONG_MOT": "he throws one hand up as if at a big play while his friend pumps a fist quietly",
+  "MD_DONG_HAI": "he sinks back into the sofa and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he sets a glass of lemonade down on the coffee table and shakes his head once while his friend smirks",
+  "DAO_CAM": "a bowl of popcorn",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-03.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-10.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-02.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-03.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-08.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-07.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 04_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a woman in her early twenties with brown skin and wavy black hair tied back",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his mid twenties with fair freckled skin and short ginger hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a slim man in his mid thirties with light skin and short dark-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman in her mid forties with brown skin and a wavy black chin-length bob, wearing an elegant navy blue saree with a white border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man in his mid forties with light olive skin and short gray hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a woman in her early forties with brown skin and black hair tied back, wearing an elegant purple saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a cream salwar kameez",
+  "DO_PHONG_VAN": "a white kurta under a beige blazer with straight trousers",
+  "DO_BEP": "a red cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "the front yard of a brick American house with beds of chrysanthemums, orange fallen leaves and a green garden bin",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden in the late afternoon",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted blue t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy home kitchen with a small round wooden table, two wooden chairs, a window and an open doorway",
+  "DO_MO_DAU": "a yellow cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a new burgundy flannel shirt, tailored chinos and clean leather gardening gloves",
+  "DO_BAN_MD": "a clean slate grey polo shirt, chinos and clean gardening gloves",
+  "DO_CHONG_TOI": "a clean well-fitted grey henley shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "autumn afternoon light",
+  "MD_SANG_BEP": "warm golden late-afternoon light through a glass sliding door into a modern open kitchen",
+  "MD_KHUNG_DAU": "a slightly high-angle shot over a flower bed: the two men kneeling at the bed in the lower part of the frame, the young mother walking toward them.",
+  "MD_HAI_ONG_LAM": "weeding a flower bed in clean gardening gloves",
+  "MD_B_TRAI": "kneels at the flower bed wearing clean gardening gloves, a small trowel beside him",
+  "MD_B_PHAI": "kneels beside the bed holding a clean bucket",
+  "MD_DONG_MOT": "he pulls up one weed while his friend holds the bucket",
+  "MD_DONG_HAI": "he rests a gloved hand on his knee and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he tosses the weeds into the bucket and shakes his head once while his friend smirks",
+  "DAO_CAM": "a tray with two glasses of iced lemonade",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-04.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-05.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-04.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-04.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-09.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-08.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 05_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a sturdy woman in her early twenties with brown skin and short curly black hair",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his late twenties with fair skin and short dark-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a man about forty with fair skin and short brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman in her early forties with light-brown skin and a long black side braid, wearing an elegant brown saree with a cream border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man in his mid forties with olive skin and curly salt-and-pepper hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman in her mid forties with brown skin and a long black side braid, wearing an elegant teal saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a wine-red salwar kameez",
+  "DO_PHONG_VAN": "a white kurta under a moss green blazer with straight trousers",
+  "DO_BEP": "a blue cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "a small neighbourhood court painted blue among American houses",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted charcoal-grey hoodie and dark jeans",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
+  "DO_MO_DAU": "a yellow cotton kurti and straight trousers",
+  "DO_CHONG_MD": "new well-fitted burgundy athletic wear",
+  "DO_BAN_MD": "a slate grey short-sleeved hoodie and new athletic shorts",
+  "DO_CHONG_TOI": "a clean well-fitted moss-green t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "bright midday sun",
+  "MD_SANG_BEP": "soft cool daylight inside a modern open kitchen by a glass sliding door",
+  "MD_KHUNG_DAU": "a very wide shot: the young mother stands small on the doorstep at the left edge, the two men playing basketball across the wide frame.",
+  "MD_HAI_ONG_LAM": "shooting a basketball at a hoop",
+  "MD_B_TRAI": "holds an orange basketball",
+  "MD_B_PHAI": "stands ready beside him, hands loose",
+  "MD_DONG_MOT": "he shoots the ball toward the hoop just out of frame while his friend watches",
+  "MD_DONG_HAI": "he holds the ball against his hip and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he bounces the ball once hard and shakes his head while his friend smirks",
+  "DAO_CAM": "two plain clear water bottles without labels",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-05.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-06.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-05.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-05.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-10.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-10.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 06_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a slim woman in her early twenties with light-brown skin and long black hair in a high ponytail",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a man in his early twenties with light skin and short light-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a muscular man about forty with fair skin and short ginger hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a woman about forty with brown skin and black hair in a low ponytail, wearing an elegant moss-green saree with a white border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man in his late thirties with brown skin and short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman in her mid forties with brown skin and black hair in a low bun, wearing an elegant beige saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a teal salwar kameez",
+  "DO_PHONG_VAN": "a cream kurta under a brown blazer with straight trousers",
+  "DO_BEP": "a orange cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "a green American lawn with a patio umbrella, a large blue rectangular inflatable pool and a yellow duck float",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted navy blue t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy home kitchen with a small round wooden table, two wooden chairs, a window and an open doorway",
+  "DO_MO_DAU": "a green cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a burgundy polo shirt and long swim trunks",
+  "DO_BAN_MD": "a nice slate grey t-shirt and long swim trunks",
+  "DO_CHONG_TOI": "a clean well-fitted black t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "a clear blue morning sky",
+  "MD_SANG_BEP": "soft cool daylight inside a modern open kitchen by a glass sliding door",
+  "MD_KHUNG_DAU": "a shot from inside the house through a window, the window frame bordering the whole picture: the young mother inside in the foreground, the two men in the pool outside.",
+  "MD_HAI_ONG_LAM": "relaxing in a backyard pool, both wearing t-shirts and long swim trunks",
+  "MD_B_TRAI": "sits in the pool, arms resting on the rim",
+  "MD_B_PHAI": "sits in the pool beside him",
+  "MD_DONG_MOT": "he wipes water back through his hair while his friend splashes lightly",
+  "MD_DONG_HAI": "he leans on the pool rim and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he slaps the water gently and shakes his head once while his friend smirks",
+  "DAO_CAM": "a stack of folded beach towels",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-06.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-07.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-09.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-06.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-01.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-01.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 07_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a slim woman in her early twenties with brown skin and black hair in a low bun",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his mid twenties with fair skin and short black hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "an athletic man in his late thirties with fair skin and short blond hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a woman in her mid forties with brown skin and black hair in a low bun, wearing an elegant wine-red saree with a white border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man about forty with dark-brown skin and short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a lean woman in her mid forties with brown skin and a long black side braid, wearing an elegant brown saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a grey salwar kameez",
+  "DO_PHONG_VAN": "a white kurta under a cobalt blue blazer with straight trousers",
+  "DO_BEP": "a yellow cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "a dirt road beside a pine forest with a clean pale-blue pickup truck and a few puddles",
+  "NEN_BEP": "a modern white kitchen beside a glass sliding door to the garden",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted white t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
+  "DO_MO_DAU": "a yellow cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a pressed burgundy plaid shirt and dark jeans",
+  "DO_BAN_MD": "a slate grey suede jacket and jeans",
+  "DO_CHONG_TOI": "a clean well-fitted blue flannel shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "an overcast sky just after rain",
+  "MD_SANG_BEP": "soft cool daylight inside a modern open kitchen by a glass sliding door",
+  "MD_KHUNG_DAU": "a low-angle shot near the ground with a large truck wheel in the near foreground, the young mother standing behind it, the two men sitting on the open tailgate.",
+  "MD_HAI_ONG_LAM": "sitting on the open tailgate of a pickup truck, snacking",
+  "MD_B_TRAI": "sits on the tailgate holding a plain clear water bottle",
+  "MD_B_PHAI": "sits beside him with a small snack in his hand",
+  "MD_DONG_MOT": "he twists open the water bottle while his friend eats a snack",
+  "MD_DONG_HAI": "he leans back and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he sets the bottle down on the tailgate and shakes his head once while his friend smirks",
+  "DAO_CAM": "a small wicker basket of snacks without labels",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-07.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-08.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-02.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-07.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-02.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-03.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 08_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a full-figured woman in her early twenties with dark-brown skin and long wavy black hair in a side ponytail",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a lean man about thirty with fair skin and a shaved head, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a slim man in his mid thirties with light skin and short dark-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman about forty with brown skin and wavy black hair tied back, wearing an elegant black saree with a lavender blouse",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man about forty with medium-brown skin and very short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman about forty with brown skin and wavy black hair tied back, wearing an elegant navy blue saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a terracotta salwar kameez",
+  "DO_PHONG_VAN": "a pink kurta under a light grey blazer with straight trousers",
+  "DO_BEP": "a white cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "an empty American room with a plastic drop sheet, the walls being painted brick red",
+  "NEN_BEP": "a modern white kitchen at night beside a glass sliding door, dark outside",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted burgundy t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy home kitchen with a small round wooden table, two wooden chairs, a window and an open doorway",
+  "DO_MO_DAU": "a grey cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a clean burgundy t-shirt, a new canvas apron and jeans",
+  "DO_BAN_MD": "a clean slate grey chambray shirt and chinos",
+  "DO_CHONG_TOI": "a clean well-fitted brown t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "night, warm yellow work lamps",
+  "MD_SANG_BEP": "warm ceiling light in a modern open kitchen at night, dark outside the glass sliding door",
+  "MD_KHUNG_DAU": "the young mother in the centre close to the camera, the two men soft behind a clear plastic drop sheet, painting.",
+  "MD_HAI_ONG_LAM": "painting with clean paint rollers",
+  "MD_B_TRAI": "holds a paint roller with a long handle",
+  "MD_B_PHAI": "stands beside a paint tray",
+  "MD_DONG_MOT": "he rolls one stripe of paint on the wall while his friend watches",
+  "MD_DONG_HAI": "he leans on the roller handle and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he points the roller down at the floor and shakes his head once while his friend smirks",
+  "DAO_CAM": "a glass pitcher of lemonade",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-08.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-10.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-04.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-08.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-03.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-06.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 09_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a woman in her early twenties with brown skin and curly black hair in a top bun",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his mid twenties with fair freckled skin and short ginger hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a man about forty with fair skin and short brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a woman in her early forties with brown skin and black hair tied back, wearing an elegant light-grey saree with a dark-blue border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a slim man in his late thirties with dark-brown skin and very short black hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman in her mid forties with brown skin and a wavy black chin-length bob, wearing an elegant blue saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a purple salwar kameez",
+  "DO_PHONG_VAN": "a cream kurta under a wine red blazer with straight trousers",
+  "DO_BEP": "a mint-green cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "an American guest bedroom with a black sofa",
+  "NEN_BEP": "a modern white kitchen at night beside a glass sliding door, dark outside",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted grey henley shirt and dark jeans",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
+  "DO_MO_DAU": "a white cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a soft navy blue knit sweater and joggers",
+  "DO_BAN_MD": "a premium sand beige t-shirt and tailored shorts",
+  "DO_CHONG_TOI": "a clean well-fitted blue t-shirt and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "a dark room lit by blue and green LED strips",
+  "MD_SANG_BEP": "warm ceiling light in a modern open kitchen at night, dark outside the glass sliding door",
+  "MD_KHUNG_DAU": "a close profile shot with the side of the young mother's face filling half of the frame, the two men playing behind her; no screen in the frame.",
+  "MD_HAI_ONG_LAM": "playing a video game with controllers, the screen out of frame",
+  "MD_B_TRAI": "sits back holding a game controller",
+  "MD_B_PHAI": "sits beside him holding a second controller",
+  "MD_DONG_MOT": "he presses the controller buttons and glances at his friend",
+  "MD_DONG_HAI": "he leans back and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he lowers the controller and shakes his head once while his friend smirks",
+  "DAO_CAM": "a baby bottle",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-09.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-05.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-05.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-09.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-04.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-07.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ },
+ {
+  "name": "0112_Hindi Nói xấu vợ 10_003",
+  "TEN_HOC": "the young mother",
+  "NGUOI_HOC": "a woman in her early twenties with brown skin and black hair in a low ponytail",
+  "GIONG_HOC": "a soft young woman's voice around 200-220 Hz, gentle and a little unsure, speaking Hindi",
+  "VAI_HOC": "young mother",
+  "POS_HOC": "LEFT",
+  "NGHE_HOC": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_HOC": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "NHIN_HOC@2": "looks into the lens, as if talking to the AI tutor on the call",
+  "TEN_CHONG": "the husband",
+  "NGUOI_CHONG": "a slim man in his late twenties with fair skin and short dark-brown hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_CHONG": "a mid-low young man's voice around 130-145 Hz, casual and dismissive, speaking Hindi",
+  "VAI_CHONG": "husband",
+  "POS_CHONG": "CENTER",
+  "NGHE_CHONG": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHONG": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_BAN": "the friend",
+  "NGUOI_BAN": "a muscular man about forty with fair skin and short ginger hair, well-groomed with a neat haircut and healthy skin, looking successful and comfortable",
+  "GIONG_BAN": "a relaxed man's voice",
+  "VAI_BAN": "husband's friend",
+  "POS_BAN": "RIGHT",
+  "NGHE_BAN": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_BAN": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_JEFA": "the interviewer",
+  "NGUOI_JEFA": "a full-figured woman in her mid forties with brown skin and a long black side braid, wearing an elegant navy blue saree with a pink border",
+  "GIONG_JEFA": "a warm, clear, professional woman's voice around 190 Hz, speaking Hindi",
+  "VAI_JEFA": "interviewer",
+  "POS_JEFA": "RIGHT",
+  "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man in his mid forties with light olive skin and short gray hair, wearing a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_CHI": "the older woman",
+  "NGUOI_CHI": "a full-figured woman in her early forties with light-brown skin and a long black side braid, wearing an elegant yellow saree",
+  "GIONG_CHI": "a lower, mature, direct woman's voice around 180 Hz, slightly husky, speaking Hindi",
+  "VAI_CHI": "older relative",
+  "POS_CHI": "RIGHT",
+  "NGHE_CHI": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_CHI": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_DAY": "the AI tutor",
+  "NGUOI_DAY": "a female humanoid robot tutor with a bald white porcelain head and a realistic pale human-like face, exposed black mechanical neck, white robotic shoulders, arms and hands; a coral blouse with ruffled sleeves, dark-blue flared jeans, white sneakers",
+  "GIONG_DAY": "a bright, clear, friendly female AI voice, a bit higher and crisper than the young mother, speaking Hindi",
+  "VAI_DAY": "AI tutor",
+  "NHIN_DAY": "looks straight into the lens",
+  "NEN_DAY": "a black backdrop with soft concentric white rings of light",
+  "NEN_HOC": "a bright home kitchen with white tiles, wooden cabinets and curtains, softly out of focus",
+  "DO_NHA": "a moss-green salwar kameez",
+  "DO_PHONG_VAN": "a light-blue kurta under a black blazer with straight trousers",
+  "DO_BEP": "a red cotton kurti and straight trousers",
+  "DAO_BE": "a baby a few months old with short dark hair in a light-blue striped romper",
+  "DAO_XEDAY": "a grey baby stroller",
+  "NEN_SAN": "a wood-panelled American game room with a blue felt billiard table",
+  "NEN_BEP": "a modern white kitchen at night beside a glass sliding door, dark outside",
+  "NEN_CHO": "a bright office waiting area with tall windows and a row of grey chairs",
+  "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
+  "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
+  "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
+  "nguoi_theo_canh": true,
+  "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
+  "DAO_DIENTHOAI": "a modern smartphone in a slim dark case, held upright, its screen lit and facing the lens",
+  "PHAT_AM": "TAL-ka A-I",
+  "DO_BAN_TOI": "a clean well-fitted moss-green t-shirt and dark jeans",
+  "NEN_CUOI": "a cosy home kitchen with a small round wooden table, two wooden chairs, a window and an open doorway",
+  "DO_MO_DAU": "a white cotton kurti and straight trousers",
+  "DO_CHONG_MD": "a tailored navy blue shirt with rolled sleeves and chinos",
+  "DO_BAN_MD": "a sand beige knit polo shirt and chinos",
+  "DO_CHONG_TOI": "a clean well-fitted charcoal-grey hoodie and dark jeans",
+  "MD_TAY_PV": "the sleeve of her saree blouse",
+  "MD_ANH_SANG": "evening, a plain red neon strip light with no lettering",
+  "MD_SANG_BEP": "warm ceiling light in a modern open kitchen at night, dark outside the glass sliding door",
+  "MD_KHUNG_DAU": "billiard balls and a cue very close to the camera across the table in the foreground, the young mother standing at the far end of the table, the two men beside it.",
+  "MD_HAI_ONG_LAM": "playing billiards at a table with no money on it",
+  "MD_B_TRAI": "stands at the table holding a cue",
+  "MD_B_PHAI": "stands across the corner holding a second cue",
+  "MD_DONG_MOT": "he chalks the tip of his cue while his friend watches",
+  "MD_DONG_HAI": "he leans on the cue and shrugs very slightly while his friend smirks",
+  "MD_DONG_BA": "he taps the end of the cue on the floor and shakes his head once while his friend smirks",
+  "DAO_CAM": "a small basket of folded laundry",
+  "LUOT": [
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "तेईस साल की। बच्चे के लिए पढ़ाई छोड़ दी।",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "अंग्रेज़ी बोलनी नहीं आती... एक पैसा भी नहीं कमाती।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "इससे शादी करके मुझे सच में बहुत पछतावा है।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "चिंता मत कीजिए। आपका रिज़्यूमे बहुत बढ़िया है।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "हमें बिल्कुल आप जैसी ही चाहिए। बच्चा होने से कुछ नहीं बदलता।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "One more thing. Tell me in English, what's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 1,
+    "dich": "एक और बात। अंग्रेज़ी में बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My ताकत... उफ़, मुझे अच्छे से आता है...",
+    "emo": "hesitant, embarrassed",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "घबराइए मत। तैयारी के लिए आपके पास तीन हफ़्ते हैं।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "jefa",
+    "text": "अगले इंटरव्यू में हमारे डायरेक्टर यही सवाल अंग्रेज़ी में पूछेंगे।",
+    "emo": "calm, helpful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "नौकरी नहीं मिली, है ना? मैंने कहा था।",
+    "emo": "skeptical, amused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "तीन हफ़्ते में मेरा एक और इंटरव्यू है।",
+    "emo": "hesitant",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "और तीन हफ़्ते में तुम अंग्रेज़ी बोलने लगोगी?",
+    "emo": "skeptical",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chong",
+    "text": "प्लीज़, तुम बस अच्छे से बर्तन धोने पर ध्यान दो।",
+    "emo": "decisive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और फ़्रिज पर वो कागज़ कैसा है?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "वो मुझे रखना चाहते थे, पर अंग्रेज़ी चाहिए। तीन हफ़्ते।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "और तुमने अभी से हार मान ली?",
+    "emo": "doubtful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "देखो, Talka AI इस्तेमाल करो।",
+    "emo": "persuasive",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "Talka AI?",
+    "emo": "confused",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। असली बातचीत से अंग्रेज़ी की प्रैक्टिस होती है।",
+    "emo": "persuasive, upbeat",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "hoc",
+    "text": "सच में?",
+    "emo": "surprised, hopeful",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "chi",
+    "text": "हाँ। उस दिन इसे साथ ले जाना।",
+    "emo": "encouraging",
+    "fx": "none",
+    "phan": 1
+   },
+   {
+    "who": "day",
+    "text": "क्या आप अंग्रेज़ी बोलती हैं?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "थोड़ी-बहुत।",
+    "emo": "unsure",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "आप कहाँ से हैं? Where are you from?",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "I am India.",
+    "emo": "hopeful",
+    "fx": "wrong",
+    "phan": 2,
+    "icon": "x",
+    "c": "red",
+    "to": "I am India"
+   },
+   {
+    "who": "day",
+    "text": "करीब-करीब। ऐसे कहिए: I am from India.",
+    "emo": "encouraging",
+    "fx": "right",
+    "phan": 2,
+    "icon": "check",
+    "to": "I am from India",
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "मैं हमेशा इसमें गड़बड़ कर देती हूँ।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "इसीलिए तो मैं हूँ, आपको अच्छे से बोलना सिखाने के लिए।",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "पर मेरे पास पैसे नहीं हैं।",
+    "emo": "worried",
+    "fx": "none",
+    "phan": 2,
+    "icon": "dollar"
+   },
+   {
+    "who": "day",
+    "text": "क्या? चिंता मत कीजिए। Talka AI के साथ अंग्रेज़ी सीखने में ज़्यादा पैसे नहीं लगते।",
+    "emo": "warm, reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "ये बाकी ऐप्स या महंगे कोर्स जैसा नहीं है।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "क्या सच में?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बिल्कुल, कोई धोखा नहीं। बस अंग्रेज़ी बातचीत की असली प्रैक्टिस।",
+    "emo": "reassuring",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "day",
+    "text": "आपके AI ट्यूटर के साथ।",
+    "emo": "friendly",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "असली ट्यूटर जैसा?",
+    "emo": "curious",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "हाँ। मैं आपकी ग्रामर और उच्चारण सुधारती हूँ, और भरोसे से बोलने में मदद करती हूँ।",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "ठीक है, तो मैं अभी Talka AI डाउनलोड करती हूँ।",
+    "emo": "excited",
+    "fx": "none",
+    "phan": 2
+   },
+   {
+    "who": "day",
+    "text": "बहुत अच्छा फ़ैसला। चलिए साथ में अंग्रेज़ी बोलते हैं।",
+    "emo": "delighted",
+    "fx": "none",
+    "phan": 2,
+    "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "तो बताइए, आपकी सबसे बड़ी ताकत क्या है?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "मेरी सबसे बड़ी ताकत यह है कि मैं कभी हार नहीं मानती।"
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "और मैं जल्दी सीखती हूँ, बच्चे के साथ भी।"
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत बढ़िया। टीम में आपका स्वागत है।"
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "बहुत-बहुत धन्यवाद।"
+   },
+   {
+    "who": "ban",
+    "text": "अरे, तू तो कहता था कि उसे अंग्रेज़ी नहीं आती?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "जी, सोमवार को नौ बजे। वहाँ मिलते हैं।"
+   },
+   {
+    "who": "chong",
+    "text": "मैं तुम्हारे बारे में गलत था।",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "मैंने Talka AI से प्रैक्टिस शुरू की। और आप?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
+   }
+  ],
+  "refs": {
+   "NGUOI_HOC": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-20-30-IND-10.jpg",
+   "NGUOI_CHONG": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-20-30-AUMY-06.jpg",
+   "NGUOI_BAN": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-09.jpg",
+   "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-10.jpg",
+   "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-IND-05.jpg",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-08.jpg",
+   "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "LOGO_DT": [
+    "SAMPLE/_chung/man-hinh-dt/talka-003.png"
+   ]
+  }
+ }
+]

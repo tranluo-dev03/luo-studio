@@ -1,4 +1,4 @@
 {
   "nhoe": 1.0,
-  "phu_de": {"font": "Arial", "co_chu": 58, "co_chu_dich": 44, "y_theo_phan": {"1": 1180, "2": 1240}, "whisper": "small"}
+  "phu_de": {"font": "Arial", "co_chu": 58, "co_chu_dich": 44, "y_theo_phan": {"1": 1180, "2": 1240, "3": 1180}, "whisper": "small"}
 }

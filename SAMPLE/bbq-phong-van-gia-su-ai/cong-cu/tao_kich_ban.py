@@ -14,6 +14,7 @@ VP = "bright diffuse daylight from floor-to-ceiling office windows"
 PV = "even soft office light in a small plain interview room"
 TOI = "warm ceiling light in a home kitchen in the evening"
 SANG = "soft morning daylight through sheer curtains in a home dining kitchen"
+CUOI = "warm late-afternoon light inside a home"
 CHI_ANH_MAT = "The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here."
 GOC_DT = "R"   # góc máy có điện thoại hiện màn hình app
 PHAT_AM = "pronouncing the app name in this line as {{PHAT_AM}}, exactly once; "
@@ -27,7 +28,7 @@ ANG = {
  "C": ("góc C: cận vợ bế con trong bếp, mắt đỏ", BEP,
    "CAMERA ANGLE C, close medium shot in {{NEN_BEP}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_NHA}}, from the waist up, centred, cradling {{DAO_BE}} against the chest with both arms, eyes wet and red.", ["HOC"]),
  "E": ("góc E: phòng chờ, vợ mặc vest bế con ngồi giữa các ứng viên", VP,
-   "CAMERA ANGLE E, medium-wide shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits on a grey chair in the middle of one row of chairs, torso and knees visible, {{DAO_BE}} sitting on the lap held with both hands. The other job candidates sit in the same row close on both sides of her, partly cut by the frame edges: a young man in a navy blue suit and a woman in a grey blazer on the left, a woman in a light-blue suit on the right, each holding a paper folder with a blank cover. They are the same people as in the reference frame of this waiting area, with the same faces, hair and clothes; the woman in the pink patterned blouse from that frame is not in this shot.", ["HOC"]),
+   "CAMERA ANGLE E, medium-wide shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits on a grey chair in the middle of one row of chairs, torso and knees visible, {{DAO_BE}} sitting on the lap held with both hands. The other job candidates sit in the same row close on both sides of her, partly cut by the frame edges: a young man in a navy blue suit and a woman in a grey blazer on the left, a woman in a light-blue suit on the right, each holding a paper folder with a blank cover.", ["HOC"]),
  "F": ("góc F: hàng ứng viên ngồi nhìn sang, cười mỉm", VP,
    "CAMERA ANGLE F, medium shot along a row of chairs in {{NEN_CHO}}: {{UNG_VIEN}}, sitting side by side, holding paper folders with blank covers, turning their eyes toward the left edge of the frame with small smirks.", []),
  "G": ("góc G: cận vợ ở ghế chờ, bế con, chỉnh vạt áo", VP,
@@ -50,6 +51,19 @@ ANG = {
    "CAMERA ANGLE Q, medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}: {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, both hands near a white mug; at the left edge only the blurred hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head.", ["CHI", "HOC"]),
  "R": ("góc R: góc mới cận vừa qua vai vợ, người phụ nữ lớn tuổi cầm sẵn điện thoại DỌC cạnh mặt, màn hình hiện app Talka AI", SANG,
    "NEW CAMERA ANGLE, much closer than the layout reference: a medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}. {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, head and shoulders in the right half of the frame, the top of the head at about 14% from the top edge, a warm confident look, the face fully visible. Her hand holds {{DAO_DIENTHOAI}} upright near the camera on the left side of the frame, beside her face and not covering it: the phone is about one third of the frame width, its top at about 24% and its bottom no lower than 58% from the top edge, fully visible, the fingers only on its sides. " + DT.MAN_HINH + " At the bottom left corner, out of focus and lower than 70% from the top edge: the hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head. A white mug on the table at the bottom right.", ["CHI", "HOC"]),
+ # ---- phần 3 (kết quả)
+ "V": ("góc V: phòng chờ, vợ mặc vest bế con, cầm điện thoại", VP,
+   "CAMERA ANGLE V, close medium shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, from the waist up, holding {{DAO_BE}} asleep on one arm; in her other hand a smartphone held low in front of her chest with its screen facing her, only the back of the phone visible to the camera.", ["HOC"]),
+ "W": ("góc W: giám đốc sau bàn, nhìn qua vai trái mẹ; mẹ ngồi đối diện quay mặt vào giám đốc, em bé trong tay mẹ", PV,
+   "CAMERA ANGLE W, medium close shot over the applicant's shoulder in {{NEN_PV}}: {{TEN_GD}} ({{NGUOI_GD}}) sits behind a light wooden desk with metal legs facing the camera, a pen in one hand over a clipboard with a blank page; in the left foreground, seen from behind her left shoulder, sits {{TEN_HOC}} in the navy blue jacket of {{DO_PHONG_VAN}}: only the back of her head with the ponytail, her shoulder and her arm are visible, out of focus, and {{DAO_BE}} held against her chest shows past her shoulder. She sits squarely facing the desk and the director, directly opposite him, her chest and knees pointing straight at him, in exactly the same seating pose and chair position as in the reference frame of this room; she is NOT turned sideways and her face is not toward the camera.", ["GD", "HOC"]),
+ "X": ("góc X: vợ bế con qua vai giám đốc, cái bàn gỗ ở giữa", PV,
+   "CAMERA ANGLE X, medium shot over the director's shoulder in {{NEN_PV}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits upright facing the camera on the far side of the desk, holding {{DAO_BE}} against the chest, visible from the waist up. Between her and the camera, across the lower third of the frame, stands the same light wooden desk as in the reference frame of this room; her legs are hidden behind it. At the bottom right edge only the blurred shoulder, charcoal grey suit sleeve and hand of {{TEN_GD}}.", ["HOC", "GD"]),
+ "Y": ("góc Y: cận mặt mẹ, cùng hướng máy và phòng với góc X (cảnh 3, 4), em bé ở mép dưới", PV,
+   "NEW CAMERA ANGLE, much closer than the layout reference but with the same camera direction, the same room and the same light: a close-up in {{NEN_PV}}. {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, head and shoulders filling the frame, facing the camera, the head of {{DAO_BE}} at the bottom edge against her chest, the beige wall behind her. Her eyes shine and glisten with joy and a soft bright smile lifts her cheeks; her face is relaxed and happy, NOT crying, no frown, no wrinkled brow.", ["HOC"]),
+ "S": ("góc S: trong nhà, chồng và bạn chồng ngồi ghế nói chuyện", CUOI,
+   "CAMERA ANGLE S, medium-wide shot in {{NEN_CUOI}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}) sits on a chair at the centre turned three-quarters to the right, a glass of water in his hand; {{TEN_BAN}} ({{NGUOI_BAN}}) sits on another chair on the right turned toward him, a cup in his hand; a small low table between them; behind them a clear walkway along the back wall with an open doorway at its left end.", ["CHONG", "BAN"]),
+ "U": ("góc U: cận vợ bế con trong cùng phòng, nhìn ống kính", CUOI,
+   "NEW CAMERA ANGLE, much closer than the layout reference: a close medium shot in the same room as the reference, same wall and light; the two seated men are NOT in this shot. {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, from the chest up, centred, facing the camera, holding {{DAO_BE}} asleep on the chest, a warm confident smile.", ["HOC"]),
 }
 
 
@@ -75,8 +89,8 @@ SC = [
  S("B", "CHONG", "noi", HUSB, "Chồng buông câu hối hận, bạn cười.", "Chồng nhìn bạn, bạn cười; miệng khép.", "he points the spatula down at the grill and shakes his head once"),
  S("C", None, "moi", "the young mother looks off to the right with a hurt look, then down at the baby", "Cận vợ mắt ngấn nước, cúi hôn con.", "Vợ áp môi lên đầu con, mắt nhắm.", "her eyes fill with tears, her chin trembles, then she lowers her face and presses her lips to the baby's head", keep=3),
  S("C", None, "noi", "the young mother looks down at the baby", "Vợ ngẩng mặt, ôm con quay đi vào trong.", "Vợ quay lưng, đi vào bếp.", "from exactly this pose she lifts her face from the baby's head, turns away from the glass door and takes two slow steps into the kitchen, holding the baby close", keep=2.5),
- S("E", None, "moi", "the young mother looks down and sideways, unsure; the candidates beside her look at her", "Vợ ngồi giữa các ứng viên, mất tự tin; người xung quanh liếc nhìn.", "Vợ cúi mắt bế con, các ứng viên liếc sang.", "two things happen at the same time: the young mother, unsure of herself, shifts the baby gently on her lap, lowers her eyes and glances sideways; the candidates sitting beside her turn only their eyes toward her in quick sideways glances", keep=2.5, trans="chớp đen 0.4", layout=8, who=AI_KE),
- S("F", None, "moi", "the candidates look toward the left edge, never into the lens", "Các ứng viên liếc sang, cười mỉm kín đáo.", "Các ứng viên cười mỉm nhìn sang trái.", "from the very first frame the woman in grey is already smirking scornfully behind one raised finger and leaning toward her neighbour; the man looks across and smirks", keep=3, layout=7),
+ S("E", None, "moi", "the young mother looks down and sideways, unsure; the candidates beside her look at her", "Vợ ngồi giữa các ứng viên, mất tự tin; người xung quanh liếc nhìn.", "Vợ cúi mắt bế con, các ứng viên liếc sang.", "two things happen at the same time: the young mother, unsure of herself, shifts the baby gently on her lap, lowers her eyes and glances sideways; the candidates sitting beside her turn only their eyes toward her in quick sideways glances", keep=2.5, trans="chớp đen 0.4", who=AI_KE),
+ S("E", None, "noi", "the candidates look at the young mother; the young mother looks down; never into the lens", "Cảnh 7 tiếp tục: các ứng viên cười khinh bỉ nhìn mẹ, mẹ cúi mắt ngồi yên.", "Cả hàng nhìn mẹ, mẹ vẫn cúi mắt.", "from exactly this frame, with the camera still: the woman in grey beside the young mother leans toward her neighbour and hides a scornful smirk behind one raised finger, the man in the navy suit looks at the young mother and smirks, while the young mother keeps her eyes lowered, holds the baby and stays still", keep=3, who=AI_KE),
  S("G", None, "moi", "the young mother looks down, then closes her eyes", "Vợ chỉnh áo, nhắm mắt hít thở lấy bình tĩnh.", "Vợ mở mắt nhìn xuống, bế con.", "she straightens the front of her jacket, closes her eyes and takes one slow deep breath", keep=2.5),
  S("H", "JEFA", "moi", TOHOC, "Nhà tuyển dụng trấn an, khen hồ sơ; vợ bế con ngồi yên.", "Nhà tuyển dụng đặt tay trên bàn, cười.", "the interviewer opens one hand over the clipboard and smiles", trans="chớp trắng 0.3", yen=True),
  S("H", "JEFA", "noi", TOHOC, "Nhà tuyển dụng khẳng định đúng người cần tìm; vợ bế con ngồi yên.", "Nhà tuyển dụng cười ấm áp.", "the interviewer gives one warm smile, hands folded over the clipboard", yen=True),
@@ -88,7 +102,7 @@ SC = [
  S("K", None, "moi", "no face in the frame", "Hai tay cọ đĩa dưới vòi nước.", "Hai tay giữ đĩa dưới nước.", "the hands scrub the plate in slow circles under the running water", keep=2, trans="chớp đen 0.4"),
  # Cảnh 18-22 CHUNG MỘT KHUNG HÌNH: 18 vẽ khung góc N, 19-21 chép khung đầu của 18, 22 nối khung cuối 21.
  S("N", "CHONG", "moi", SAU, "Chồng đứng sau lưng vợ hỏi mỉa; em bé nằm xe đẩy.", "Chồng cầm cốc, nhếch mép; vợ cúi rửa bát.", "the husband leans a little toward her from behind with a smirk, the glass in his hand, while she keeps washing the plate, head bowed; the baby rests quietly in the stroller", who=BEP3),
- S("N", "HOC", 18, "the young mother looks down at the plate while speaking, never into the lens", "Vợ vẫn rửa bát, đáp nhỏ.", "Vợ cúi nhìn đĩa, tay cầm đĩa.", "she keeps scrubbing the plate without turning round; the husband stands still behind her; the baby rests quietly in the stroller", who=BEP3),
+ S("N", "HOC", 18, "the young mother looks down at the plate, then while speaking turns her head toward her husband standing behind her on the right, looking at him, never toward the camera and never into the lens", "Vợ vẫn rửa bát, quay đầu nhìn chồng khi đáp nhỏ.", "Vợ cúi nhìn đĩa, tay cầm đĩa.", "she keeps scrubbing the plate and only her head turns toward the husband standing behind her on the right while she speaks; the husband stands still behind her; the baby rests quietly in the stroller", who=BEP3),
  S("N", "CHONG", 18, SAU, "Chồng hỏi vặn đầy chế giễu.", "Chồng nghiêng người tới, cười khẩy.", "the husband leans a little closer behind her with a mocking smile, the glass in his hand, while she keeps washing; the baby rests quietly in the stroller", who=BEP3),
  S("N", "CHONG", 18, SAU, "Chồng bảo vợ lo rửa bát, vợ cúi mặt.", "Chồng đứng sau, vợ cúi rửa bát.", "he waves the glass dismissively toward the sink while she keeps washing, head bowed", who=BEP3),
  S("N", None, "noi", "the young mother looks down at the sink", "Chồng quay lưng đi ra cửa, vợ vẫn rửa bát.", "Cửa trống phía sau, vợ cúi rửa bát, em bé trong xe đẩy.", "the husband turns and walks out through the doorway; the wife keeps washing the same plate slowly", keep=2.5),
@@ -103,12 +117,52 @@ SC = [
  S("R", "CHI", 26, TOWIFE, "Chị dặn mang theo hôm phỏng vấn.", "Chị vẫn cầm điện thoại yên cạnh mặt, màn hình không đổi, cười với vợ.", "she keeps the phone completely still in the same place, only her face moves: an encouraging smile and one small nod toward the young mother"),
 ]
 
+EN = "English (clear American-accented English)"
+EN_MX = "English (clear English with a soft Mexican accent)"
+GD_NHIN = "the director looks at the applicant just past the camera to the left, never into the lens"
+TOGD = "the applicant looks at the director just past the camera to the right, never into the lens"
+BAN_HOI = "the friend looks at the husband on the left; the husband looks at him; never into the lens"
+
+# PHẦN 3 (đề cương duyệt 01/12): số cảnh riêng 1-10 = cảnh chung 48-57.
+SC3 = [
+ S("V", None, "moi", "the young mother looks down at the phone, then straight ahead past the camera", "Vợ nhìn điện thoại, hít sâu, mỉm cười.", "Vợ ngẩng lên, mỉm cười tự tin.", "she looks at the phone in her hand, takes one deep breath, lowers the phone and smiles with new confidence; the screen never faces the camera", keep=2.5),
+ S("W", "GD", "moi", GD_NHIN, "Giám đốc hỏi lại đúng câu cũ; mẹ ngồi đối diện, mặt hướng vào ông.", "Giám đốc nhìn chờ câu trả lời.", "he tilts his head with polite interest and holds the pen still over the clipboard; the young mother stays seated squarely facing him", lang=EN, layout=3),
+ S("X", "HOC", "moi", TOGD, "Vợ trả lời nhiệt huyết, đầy hy vọng bằng tiếng Anh.", "Vợ ngồi thẳng, mắt sáng, sẵn sàng.", "she sits upright facing the director squarely, leans very slightly forward with eager willingness, her eyes bright with hope, and answers with sincere enthusiasm and a genuine confident smile, never exaggerated", lang=EN_MX, layout=2),
+ S("X", "HOC", "noi", TOGD, "Vợ nói tiếp, khẽ chỉnh con trong tay.", "Vợ mỉm cười hy vọng, bế con.", "she gently settles the baby against her chest while speaking with warm enthusiasm, hopeful eyes and a sincere smile, eager to prove herself but natural and never exaggerated", lang=EN_MX),
+ S("W", "GD", 2, GD_NHIN, "Giám đốc vui vẻ chào đón, đặt bút xuống nhận cô.", "Giám đốc cười ấm áp, bút đặt trên bàn.", "he smiles warmly with real pleasure, relieved and glad to have found the right person, and says the line in a warm, welcoming, slightly brighter voice; natural and sincere, not exaggerated, no theatrical grin; he sets the pen down on the desk while the young mother stays seated squarely facing him", lang=EN),
+ S("Y", "HOC", "moi", "the young mother looks at the director just past the camera to the right, never into the lens", "Vợ cảm ơn, mắt long lanh vì vui.", "Vợ mỉm cười, mắt rưng rưng vui, gật đầu nhẹ.", "she says the line in a warm, grateful, slightly trembling voice, her eyes glistening with happy tears and her face bright and relaxed (no crying, no frowning), then a small grateful nod", lang=EN_MX, layout=4),
+ S("S", "BAN", "moi", BAN_HOI, "Hai người ngồi ghế nói chuyện; bạn nghiêng người hỏi chồng.", "Bạn nhướng mày nhìn chồng.", "he leans toward the husband with raised eyebrows, the cup in his hand", trans="chớp trắng 0.3"),
+ S("S", "HOC", 7, "the two men look at the young mother as she walks past behind them, then back at each other; never into the lens", "Vợ đi ngang sau lưng hai người, vừa bế con vừa nghe điện thoại; xong thì rời khung hình.", "Chỉ còn hai người đàn ông ngồi đúng như khung đầu.", "the two men keep the calm neutral faces of the start frame for the whole clip: mouths closed, no nodding, no smiling, no frowning, no change of expression at all; their bodies, shoulders and hands stay still and only their heads and eyes turn to follow {{TEN_HOC}}. From the first second {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}} (the navy blue suit jacket over a pale pink blouse and navy trousers, never a floral blouse or jeans), is heard speaking on the phone and walks into the frame from the left end of the walkway behind them, holding {{DAO_BE}} on one arm and a smartphone to her ear; she keeps walking steadily from left to right behind their seats; when she finishes the line she walks out of the frame at the right edge, then the two men turn their heads and eyes back to exactly the start-frame pose and gaze, and the clip ends on that exact start frame with only the two seated men in the same neutral expression", lang=EN_MX, who="Only {{TEN_CHONG}}, {{TEN_BAN}} and {{TEN_HOC}} are in this clip; nobody else appears.", giu=2.5, neg="the men nodding or shaking the head; the men smiling, frowning or changing expression; the men leaning or moving their bodies"),
+ S("S", "CHONG", 7, "the husband looks toward the doorway on the left; the friend looks at the husband; never into the lens", "Chồng đặt cốc xuống, nói nhỏ nhận mình sai.", "Chồng nhìn về phía vợ, mặt hối lỗi.", "he slowly sets his glass down on the little table, lowers his eyes for a moment and looks back toward the doorway with a regretful face"),
+ S("U", "HOC", "moi", "the young mother looks straight into the lens, warmly", "Vợ nhìn ống kính, mời người xem.", "Vợ mỉm cười nhìn ống kính.", "she smiles at the camera and gives one small nod", layout=7, app=True),
+]
+
+HEAD3 = """
+===== PHAN 3: KET QUA - PHONG VAN LAI - O NHA | vao: chop trang 0.4 =====
+
+[STYLE LOCK]:
+Vertical 9:16 photorealistic video, real people, natural phone-camera realism with a steady camera, realistic skin and fabric detail. No captions, text or logos anywhere in the frame.
+
+[CHAR LOCK]:
+Every person keeps the same face, hair, skin tone and age in every clip. Only the clip's speaker moves the lips, in sync with the words; everyone else keeps the mouth closed. Nobody looks into the lens unless the clip's EYE LINE says so. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written in each clip. {{TEN_HOC}}: VOICE {{GIONG_HOC}}. {{TEN_GD}}: VOICE {{GIONG_GD}}. {{TEN_CHONG}}: VOICE {{GIONG_CHONG}}. {{TEN_BAN}}: VOICE {{GIONG_BAN}}.
+
+[SET LOCK]:
+Each clip keeps the place, light and props of its start frame; the background stays still.
+
+[VIDEO SUFFIX]:
+Natural conversational delivery like real people caught on camera, about 3 words per second (short lines up to 5); the line starts right away. Clean voice, no music. 9:16.
+
+[NEGATIVE]:
+captions, subtitles, text laid over the video, readable signs; camera cuts, zoom or shake; extra people; two voices; face, hair or outfit changing; extra fingers; the baby vanishing or changing; background music; robotic or slow speech.
+"""
+
 HEAD = """[HAU KY]:
 loai: bbq-phong-van-gia-su-ai
 
 [GHI CHU]:
 Thể loại "BBQ nói xấu + phỏng vấn + gia sư AI" theo video mẫu LangLearn 118 s. Người thật, tiếng Tây Ban Nha xen tiếng Anh.
 PHẦN 1 cảnh thường {N} cảnh ({M} không lời); PHẦN 2 ghép 2 lớp: người học toàn khung + robot gia sư AI ô ngang phía trên.
+PHẦN 3 cảnh thường 10 cảnh (kết quả: phỏng vấn lại, được nhận, người chồng nhận mình sai).
 Outro cửa hàng ứng dụng KHÔNG gen (Thương hiệu của dự án). Kịch bản sinh bằng cong-cu/tao_kich_ban.py.
 
 ===== PHAN 1: BBQ - PHONG VAN - BEP - BAN AN =====
@@ -180,10 +234,12 @@ def scene(i, s):
                  + "After the line everyone stays still until the end. VIDEO SUFFIX.")
         L.append("Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.")
         L.append(f"Negative prompt: two voices; a silent character moving the mouth; captions; camera movement; {DT.NEGATIVE}." if phone
-                 else "Negative prompt: two voices; a silent character moving the mouth; text; camera movement"
+                 else "Negative prompt: two voices; a silent character moving the mouth; text; camera movement" + ("; " + s["neg"] if s.get("neg") else "")
                       + ("; the young mother nodding or moving her head" if s.get("yen") else "") + ".")
     if isinstance(s["start"], int):
         L.append(f"Khung đầu từ cảnh: {s['start']}")
+    if s.get("giu"):
+        L.append(f"Giữ sau lời: {s['giu']}")
     if s.get("trans"):
         L.append(f"Chuyển cảnh: {s['trans']}")
     if s.get("keep"):
@@ -226,16 +282,18 @@ text, captions, subtitles, logos, icons, watermark; phone interface; camera cuts
 
 
 def main():
-    for i, s in enumerate(SC):
-        if isinstance(s["start"], int):
-            src = SC[s["start"] - 1]
-            assert src["g"] == s["g"] and src["start"] == "moi", f"cảnh {i + 1}: khung đầu từ cảnh {s['start']} sai góc"
-        if s["start"] == "noi":
-            assert SC[i - 1]["g"] == s["g"], f"cảnh {i + 1}: nối khung cuối nhưng khác góc"
+    for ds in (SC, SC3):
+        for i, s in enumerate(ds):
+            if isinstance(s["start"], int):
+                src = ds[s["start"] - 1]
+                assert src["g"] == s["g"] and src["start"] == "moi", f"cảnh {i + 1}: khung đầu từ cảnh {s['start']} sai góc"
+            if s["start"] == "noi":
+                assert ds[i - 1]["g"] == s["g"], f"cảnh {i + 1}: nối khung cuối nhưng khác góc"
     mute = sum(s["w"] is None for s in SC)
     head = HEAD.replace("{N}", str(len(SC))).replace("{M}", str(mute))
-    open(OUT, "w", encoding="utf-8").write("\n\n".join([head] + [scene(i, s) for i, s in enumerate(SC)]) + "\n" + PART2)
-    print("Đã ghi", os.path.normpath(OUT), len(SC), "cảnh phần 1,", mute, "không lời")
+    open(OUT, "w", encoding="utf-8").write("\n\n".join([head] + [scene(i, s) for i, s in enumerate(SC)]) + "\n" + PART2
+                                    + "\n\n".join([HEAD3] + [scene(i, s) for i, s in enumerate(SC3)]) + "\n")
+    print("Đã ghi", os.path.normpath(OUT), len(SC), "cảnh phần 1,", mute, "không lời;", len(SC3), "cảnh phần 3")
 
 
 if __name__ == "__main__":

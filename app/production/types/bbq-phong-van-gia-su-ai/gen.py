@@ -10,6 +10,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "_chung"))
 import nhieu_phan as NP  # noqa: E402
+import bbq_kiem_nghe as KN  # noqa: E402
 
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 MARKER = "[KHONG LOI]"
@@ -41,4 +42,9 @@ def _gan_khong_loi():
 
 def run(vdata, template, out_dir, opts, emit, cancel):
     _gan_khong_loi()
-    return NP.run(vdata, template, out_dir, opts, emit, cancel, blur_strength=float(CFG.get("nhoe", 1.0)))
+    KN.cai_dat(NP.SP)   # kiểm tra thêm clip nghe của người thật (trôi máy, hé môi): góp ý 01/12/2026
+    KN.bat()
+    try:
+        return NP.run(vdata, template, out_dir, opts, emit, cancel, blur_strength=float(CFG.get("nhoe", 1.0)))
+    finally:
+        KN.tat()

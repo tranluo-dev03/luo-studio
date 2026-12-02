@@ -1,0 +1,579 @@
+[HAU KY]:
+loai: bbq-mo-dau-gia-su-ai-hindi
+
+[GHI CHU]:
+30 biến thể mở đầu của thể loại BBQ nói xấu vợ, bản Hindi. Sinh bằng cong-cu/tao_30.py.
+PHẦN 1 cảnh thường 30 cảnh (9 không lời); PHẦN 2 ghép 2 lớp: người học toàn khung + robot gia sư AI ô ngang phía trên.
+PHẦN 3 cảnh thường 10 cảnh (kết quả: phỏng vấn lại, được nhận, người chồng nhận mình sai).
+Outro cửa hàng ứng dụng KHÔNG gen (Thương hiệu của dự án). Kịch bản sinh bằng cong-cu/tao_kich_ban.py.
+
+===== PHAN 1: MO DAU - PHONG VAN - BEP - BAN AN =====
+
+[STYLE LOCK]:
+Vertical 9:16 photorealistic video, real people, natural phone-camera realism with a steady camera, realistic skin and fabric detail. No captions, text or logos anywhere in the frame; the only app name is on the phone screen in the clip that describes it.
+
+[CHAR LOCK]:
+Every person keeps the same face, hair, skin tone and age in every clip. Only the clip's speaker moves the lips, in sync with the words; everyone else keeps the mouth closed. Nobody looks into the lens. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written in each clip. {{TEN_HOC}}: VOICE {{GIONG_HOC}}. {{TEN_CHONG}}: VOICE {{GIONG_CHONG}}. {{TEN_JEFA}}: VOICE {{GIONG_JEFA}}. {{TEN_CHI}}: VOICE {{GIONG_CHI}}.
+
+[SET LOCK]:
+Each clip keeps the place, light and props of its start frame; the background stays still.
+
+[VIDEO SUFFIX]:
+Natural conversational delivery like real people caught on camera, about 3 words per second (short lines up to 5); the line starts right away. Clean voice, no music. 9:16.
+
+[NEGATIVE]:
+captions, subtitles, text laid over the video, readable signs; camera cuts, zoom or shake; extra people; two voices; face, hair or outfit changing; extra fingers; the baby vanishing or changing; background music; robotic or slow speech.
+
+
+CẢNH 1 (0:00–0:05): Lượt 1 (không lời)
+Bối cảnh: góc A: mẹ bế con nhìn hai người đàn ông (bố cục theo việc đang làm); không có chữ.
+Voice: {{LUOT_1}}
+Khung đầu: ảnh theo góc A; miệng mọi người khép.
+Khung cuối: Mẹ hôn đầu con.
+Hướng nhìn: the young mother looks toward the two men with a hurt look, then down at the baby.
+Diễn biến: Mẹ bế con nhìn hai người đàn ông, hôn đầu con.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, {{MD_ANH_SANG}}. CAMERA ANGLE A, vertical shot: {{MD_KHUNG_DAU}} {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_MO_DAU}}, holds {{DAO_BE}} against the chest with one arm and {{DAO_CAM}} in the other hand. The two men are {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_MD}}, and {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_MD}}; they are {{MD_HAI_ONG_LAM}}. The place: {{NEN_SAN}}. EYE LINE: the young mother looks toward the two men with a hurt look, then down at the baby. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_1}} EYE LINE: the young mother looks toward the two men with a hurt look, then down at the baby. ACTION, from the first frame to the last: she bends her head and kisses the baby's head while the two men keep {{MD_HAI_ONG_LAM}}. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 1.5
+
+CẢNH 2 (0:04–0:09): Lượt 2
+Bối cảnh: góc B: hai người đàn ông đang làm, chồng trái, bạn phải; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_2}}
+Khung đầu: ảnh theo góc B; miệng mọi người khép.
+Khung cuối: Chồng và bạn giữ nguyên chỗ, miệng khép.
+Hướng nhìn: the husband looks at his friend on the right; the friend looks back at him; never into the lens.
+Diễn biến: Chồng vừa làm vừa kể xấu vợ với bạn.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, {{MD_ANH_SANG}}. CAMERA ANGLE B, medium shot in {{NEN_SAN}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_MD}}, on the left {{MD_B_TRAI}}; {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_MD}}, on the right {{MD_B_PHAI}}. The two men are turned slightly toward each other, three-quarters to the camera. EYE LINE: the husband looks at his friend on the right; the friend looks back at him; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_2}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his friend on the right; the friend looks back at him; never into the lens. ACTION, done WHILE the line is spoken: {{MD_DONG_MOT}}. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 3 (0:08–0:13): Lượt 3
+Bối cảnh: góc B: hai người đàn ông đang làm, chồng trái, bạn phải; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_3}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Chồng và bạn giữ nguyên chỗ, miệng khép.
+Hướng nhìn: the husband looks at his friend on the right; the friend looks back at him; never into the lens.
+Diễn biến: Chồng tiếp tục chê, bạn cười mỉm.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_3}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his friend on the right; the friend looks back at him; never into the lens. ACTION, done WHILE the line is spoken: {{MD_DONG_HAI}}. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 4 (0:12–0:17): Lượt 4
+Bối cảnh: góc B: hai người đàn ông đang làm, chồng trái, bạn phải; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_4}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Chồng và bạn giữ nguyên chỗ, miệng khép.
+Hướng nhìn: the husband looks at his friend on the right; the friend looks back at him; never into the lens.
+Diễn biến: Chồng buông câu hối hận, bạn cười.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_4}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his friend on the right; the friend looks back at him; never into the lens. ACTION, done WHILE the line is spoken: {{MD_DONG_BA}}. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 5 (0:16–0:21): Lượt 5 (không lời)
+Bối cảnh: góc C: cận vợ bế con trong bếp, mắt đỏ; không có chữ.
+Voice: {{LUOT_5}}
+Khung đầu: ảnh theo góc C; miệng mọi người khép.
+Khung cuối: Vợ áp môi lên đầu con, mắt nhắm.
+Hướng nhìn: the young mother looks off to the right with a hurt look, then down at the baby.
+Diễn biến: Cận vợ mắt ngấn nước, cúi hôn con.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, {{MD_SANG_BEP}}. CAMERA ANGLE C, close medium shot in {{NEN_BEP}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_MO_DAU}}, from the waist up, centred, cradling {{DAO_BE}} against the chest with both arms, eyes wet and red. EYE LINE: the young mother looks off to the right with a hurt look, then down at the baby. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_5}} EYE LINE: the young mother looks off to the right with a hurt look, then down at the baby. ACTION, from the first frame to the last: her eyes fill with tears, her chin trembles, then she lowers her face and presses her lips to the baby's head. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 3
+
+CẢNH 6 (0:20–0:25): Lượt 6 (không lời)
+Bối cảnh: góc C: cận vợ bế con trong bếp, mắt đỏ; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: {{LUOT_6}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Vợ quay lưng, đi vào bếp.
+Hướng nhìn: the young mother looks down at the baby.
+Diễn biến: Vợ ngẩng mặt, ôm con quay đi vào trong.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_6}} EYE LINE: the young mother looks down at the baby. ACTION, from the first frame to the last: from exactly this pose she lifts her face from the baby's head, turns away from the glass door and takes two slow steps into the kitchen, holding the baby close. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 2.5
+
+CẢNH 7 (0:24–0:29): Lượt 7 (không lời)
+Bối cảnh: góc E: phòng chờ, vợ mặc vest bế con ngồi giữa các ứng viên; không có chữ.
+Voice: {{LUOT_7}}
+Khung đầu: ảnh theo góc E; miệng mọi người khép.
+Khung cuối: Vợ cúi mắt bế con, các ứng viên liếc sang.
+Hướng nhìn: the young mother looks down and sideways, unsure; the candidates beside her look at her.
+Diễn biến: Vợ ngồi giữa các ứng viên, mất tự tin; người xung quanh liếc nhìn.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, bright diffuse daylight from floor-to-ceiling office windows. CAMERA ANGLE E, medium-wide shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits on a grey chair in the middle of one row of chairs, torso and knees visible, {{DAO_BE}} sitting on the lap held with both hands. The other job candidates sit in the same row close on both sides of her, partly cut by the frame edges: a young man in a navy blue suit and a woman in a grey blazer on the left, a woman in a light-blue suit on the right, each holding a paper folder with a blank cover. EYE LINE: the young mother looks down and sideways, unsure; the candidates beside her look at her. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} with the baby and the seated job candidates beside her are in this clip. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_7}} EYE LINE: the young mother looks down and sideways, unsure; the candidates beside her look at her. ACTION, from the first frame to the last: two things happen at the same time: the young mother, unsure of herself, shifts the baby gently on her lap, lowers her eyes and glances sideways; the candidates sitting beside her turn only their eyes toward her in quick sideways glances. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Chuyển cảnh: chớp đen 0.4
+Cắt còn: 2.5
+
+CẢNH 8 (0:28–0:33): Lượt 8 (không lời)
+Bối cảnh: góc E: phòng chờ, vợ mặc vest bế con ngồi giữa các ứng viên; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: {{LUOT_8}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Cả hàng nhìn mẹ, mẹ vẫn cúi mắt.
+Hướng nhìn: the candidates look at the young mother; the young mother looks down; never into the lens.
+Diễn biến: Cảnh 7 tiếp tục: các ứng viên cười khinh bỉ nhìn mẹ, mẹ cúi mắt ngồi yên.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} with the baby and the seated job candidates beside her are in this clip. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_8}} EYE LINE: the candidates look at the young mother; the young mother looks down; never into the lens. ACTION, from the first frame to the last: from exactly this frame, with the camera still: the woman in grey beside the young mother leans toward her neighbour and hides a scornful smirk behind one raised finger, the man in the navy suit looks at the young mother and smirks, while the young mother keeps her eyes lowered, holds the baby and stays still. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 3
+
+CẢNH 9 (0:32–0:37): Lượt 9 (không lời)
+Bối cảnh: góc G: cận vợ ở ghế chờ, bế con, chỉnh vạt áo; không có chữ.
+Voice: {{LUOT_9}}
+Khung đầu: ảnh theo góc G; miệng mọi người khép.
+Khung cuối: Vợ mở mắt nhìn xuống, bế con.
+Hướng nhìn: the young mother looks down, then closes her eyes.
+Diễn biến: Vợ chỉnh áo, nhắm mắt hít thở lấy bình tĩnh.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, bright diffuse daylight from floor-to-ceiling office windows. CAMERA ANGLE G, close medium shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, from the waist up, holding {{DAO_BE}} on one arm, the free hand on the front edge of the jacket. EYE LINE: the young mother looks down, then closes her eyes. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_9}} EYE LINE: the young mother looks down, then closes her eyes. ACTION, from the first frame to the last: she straightens the front of her jacket, closes her eyes and takes one slow deep breath. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 2.5
+
+CẢNH 10 (0:36–0:41): Lượt 10
+Bối cảnh: góc H: phòng phỏng vấn nhìn ngang: vợ bế con ngồi trái quay lưng, nhà tuyển dụng ngồi sau bàn bên phải; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_10}}
+Khung đầu: ảnh theo góc H; miệng mọi người khép.
+Khung cuối: Nhà tuyển dụng đặt tay trên bàn, cười.
+Hướng nhìn: the interviewer looks at the applicant, never into the lens.
+Diễn biến: Nhà tuyển dụng trấn an, khen hồ sơ; vợ bế con ngồi yên.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE H, wide shot in {{NEN_PV}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits on a chair on the left seen from behind and slightly to the side, holding {{DAO_BE}} asleep against her chest, the baby's head, back and legs clearly visible past her arm and shoulder; {{TEN_JEFA}} ({{NGUOI_JEFA}}) sits behind a light wooden desk with metal legs on the right facing the applicant, a clipboard with a blank page and a closed dark laptop on the desk. EYE LINE: the interviewer looks at the applicant, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_JEFA}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_10}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the interviewer looks at the applicant, never into the lens. ACTION, done WHILE the line is spoken: the interviewer opens one hand over the clipboard and smiles. IMPORTANT, this overrides any listening note above: {{TEN_HOC}} sits completely still holding the sleeping baby, her head never moves and she never nods; only natural blinks. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement; the young mother nodding or moving her head.
+Chuyển cảnh: chớp trắng 0.3
+
+CẢNH 11 (0:40–0:45): Lượt 11
+Bối cảnh: góc H: phòng phỏng vấn nhìn ngang: vợ bế con ngồi trái quay lưng, nhà tuyển dụng ngồi sau bàn bên phải; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_11}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Nhà tuyển dụng cười ấm áp.
+Hướng nhìn: the interviewer looks at the applicant, never into the lens.
+Diễn biến: Nhà tuyển dụng khẳng định đúng người cần tìm; vợ bế con ngồi yên.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} and {{TEN_JEFA}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_11}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the interviewer looks at the applicant, never into the lens. ACTION, done WHILE the line is spoken: the interviewer gives one warm smile, hands folded over the clipboard. IMPORTANT, this overrides any listening note above: {{TEN_HOC}} sits completely still holding the sleeping baby, her head never moves and she never nods; only natural blinks. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement; the young mother nodding or moving her head.
+
+CẢNH 12 (0:44–0:49): Lượt 12
+Bối cảnh: góc H: phòng phỏng vấn nhìn ngang: vợ bế con ngồi trái quay lưng, nhà tuyển dụng ngồi sau bàn bên phải; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_12}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Nhà tuyển dụng nhìn vợ chờ trả lời.
+Hướng nhìn: the interviewer looks at the applicant, never into the lens.
+Diễn biến: Nhà tuyển dụng đổi sang tiếng Anh hỏi điểm mạnh.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} and {{TEN_JEFA}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_12}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear American-accented English). EYE LINE for the whole clip: the interviewer looks at the applicant, never into the lens. ACTION, done WHILE the line is spoken: the interviewer picks up the pen over the clipboard and looks up expectantly. IMPORTANT, this overrides any listening note above: {{TEN_HOC}} sits completely still holding the sleeping baby, her head never moves and she never nods; only natural blinks. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement; the young mother nodding or moving her head.
+
+CẢNH 13 (0:48–0:53): Lượt 13
+Bối cảnh: góc I: vợ bế con qua vai nhà tuyển dụng, cái bàn gỗ ở giữa; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_13}}
+Khung đầu: ảnh theo góc I; miệng mọi người khép.
+Khung cuối: Vợ tay đặt trên lưng con, mặt bối rối.
+Hướng nhìn: the applicant looks at the interviewer just past the camera to the right, never into the lens.
+Diễn biến: Vợ ấp úng, đặt tay lên lưng con, tắc giữa câu.
+Ảnh bố cục: 10
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE I, medium shot over the interviewer's shoulder in {{NEN_PV}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits facing the camera on the far side of the desk, holding {{DAO_BE}} against the chest, visible from the waist up. Between her and the camera, across the whole lower third of the frame, stands the same light wooden desk as in the reference frame of this room, its flat top clearly visible with a closed dark laptop and a clipboard on it; her legs are hidden behind the desk. At the bottom right edge only the blurred shoulder, {{MD_TAY_PV}} and hand of {{TEN_JEFA}}, sitting on the near side of the desk with the hand resting on the desktop. EYE LINE: the applicant looks at the interviewer just past the camera to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_JEFA}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_13}} Only that character speaks, with lip-sync. LANGUAGE of this line: halting Hindi, starting with the English word 'My'. EYE LINE for the whole clip: the applicant looks at the interviewer just past the camera to the right, never into the lens. ACTION, done WHILE the line is spoken: she lays her free hand on the baby's back, hesitates, her eyes drop, and she breaks off mid-sentence. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 14 (0:52–0:57): Lượt 14
+Bối cảnh: góc J: cận nhà tuyển dụng qua vai vợ; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_14}}
+Khung đầu: ảnh theo góc J; miệng mọi người khép.
+Khung cuối: Tay trên bảng kẹp, mặt thân thiện.
+Hướng nhìn: the interviewer looks at the applicant just past the camera to the left, never into the lens.
+Diễn biến: Nhà tuyển dụng giơ tay trấn an.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE J, medium close shot over the applicant's shoulder in {{NEN_PV}}: {{TEN_JEFA}} ({{NGUOI_JEFA}}) sits behind the desk facing the camera, a clipboard under her hands; at the left edge only the blurred shoulder of {{TEN_HOC}} wearing {{DO_PHONG_VAN}}. EYE LINE: the interviewer looks at the applicant just past the camera to the left, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_JEFA}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_14}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the interviewer looks at the applicant just past the camera to the left, never into the lens. ACTION, done WHILE the line is spoken: she raises one open palm calmingly, then rests it on the clipboard. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 15 (0:56–1:01): Lượt 15
+Bối cảnh: góc J: cận nhà tuyển dụng qua vai vợ; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_15}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Nhà tuyển dụng mỉm cười, tay trên bàn.
+Hướng nhìn: the interviewer looks at the applicant just past the camera to the left, never into the lens.
+Diễn biến: Nhà tuyển dụng hẹn vòng sau với tổng giám đốc.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_JEFA}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_15}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the interviewer looks at the applicant just past the camera to the left, never into the lens. ACTION, done WHILE the line is spoken: she makes one small explaining gesture with her hand, then rests it. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 16 (1:00–1:05): Lượt 16 (không lời)
+Bối cảnh: góc I: vợ bế con qua vai nhà tuyển dụng, cái bàn gỗ ở giữa; không có chữ.
+Voice: {{LUOT_16}}
+Khung đầu: ảnh theo góc I; miệng mọi người khép.
+Khung cuối: Vợ cười gượng, bế con.
+Hướng nhìn: the applicant looks at the interviewer just past the camera to the right.
+Diễn biến: Vợ mỉm cười gượng, mắt ngấn nước.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE I, medium shot over the interviewer's shoulder in {{NEN_PV}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits facing the camera on the far side of the desk, holding {{DAO_BE}} against the chest, visible from the waist up. Between her and the camera, across the whole lower third of the frame, stands the same light wooden desk as in the reference frame of this room, its flat top clearly visible with a closed dark laptop and a clipboard on it; her legs are hidden behind the desk. At the bottom right edge only the blurred shoulder, {{MD_TAY_PV}} and hand of {{TEN_JEFA}}, sitting on the near side of the desk with the hand resting on the desktop. EYE LINE: the applicant looks at the interviewer just past the camera to the right. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_JEFA}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_16}} EYE LINE: the applicant looks at the interviewer just past the camera to the right. ACTION, from the first frame to the last: she presses her lips into a shaky hopeful smile while her eyes glisten. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Khung đầu từ cảnh: 13
+Cắt còn: 2
+
+CẢNH 17 (1:04–1:09): Lượt 17 (không lời)
+Bối cảnh: góc K: cận hai tay rửa đĩa dưới vòi nước; không có chữ.
+Voice: {{LUOT_17}}
+Khung đầu: ảnh theo góc K; miệng mọi người khép.
+Khung cuối: Hai tay giữ đĩa dưới nước.
+Hướng nhìn: no face in the frame.
+Diễn biến: Hai tay cọ đĩa dưới vòi nước.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm ceiling light in a home kitchen in the evening. CAMERA ANGLE K, close-up looking down into a steel kitchen sink in {{NEN_BEP_TOI}}: the two hands of {{TEN_HOC}}, in {{DO_BEP}} sleeves, hold a white plate and a yellow-green sponge under running water, a stack of plates below. No face in the frame. EYE LINE: no face in the frame. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_17}} EYE LINE: no face in the frame. ACTION, from the first frame to the last: the hands scrub the plate in slow circles under the running water. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Chuyển cảnh: chớp đen 0.4
+Cắt còn: 2
+
+CẢNH 18 (1:08–1:13): Lượt 18
+Bối cảnh: góc N: vợ rửa bát bên trái, chồng đứng sau ở khung cửa, em bé nằm xe đẩy tiền cảnh; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_18}}
+Khung đầu: ảnh theo góc N; miệng mọi người khép.
+Khung cuối: Chồng cầm cốc, nhếch mép; vợ cúi rửa bát.
+Hướng nhìn: the husband looks at his wife; the wife looks down at the sink; never into the lens.
+Diễn biến: Chồng đứng sau lưng vợ hỏi mỉa; em bé nằm xe đẩy.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm ceiling light in a home kitchen in the evening. CAMERA ANGLE N, medium-wide shot in {{NEN_BEP_TOI}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_BEP}}, stands at the sink in the left half in side view facing left, washing a soapy white plate, eyes down; {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, stands just behind her to the right, in the open doorway, holding a clear glass of water; in the bottom right foreground {{DAO_XEDAY}} with {{DAO_BE}} lying in it, drowsy with heavy sleepy eyes. EYE LINE: the husband looks at his wife; the wife looks down at the sink; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}}, {{TEN_CHONG}} and the baby in the stroller are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_18}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his wife; the wife looks down at the sink; never into the lens. ACTION, done WHILE the line is spoken: the husband leans a little toward her from behind with a smirk, the glass in his hand, while she keeps washing the plate, head bowed; the baby rests quietly in the stroller. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 19 (1:12–1:17): Lượt 19
+Bối cảnh: góc N: vợ rửa bát bên trái, chồng đứng sau ở khung cửa, em bé nằm xe đẩy tiền cảnh; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_19}}
+Khung đầu: ảnh theo góc N; miệng mọi người khép.
+Khung cuối: Vợ cúi nhìn đĩa, tay cầm đĩa.
+Hướng nhìn: the young mother looks down at the plate, then while speaking turns her head toward her husband standing behind her on the right, looking at him, never toward the camera and never into the lens.
+Diễn biến: Vợ vẫn rửa bát, quay đầu nhìn chồng khi đáp nhỏ.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm ceiling light in a home kitchen in the evening. CAMERA ANGLE N, medium-wide shot in {{NEN_BEP_TOI}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_BEP}}, stands at the sink in the left half in side view facing left, washing a soapy white plate, eyes down; {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, stands just behind her to the right, in the open doorway, holding a clear glass of water; in the bottom right foreground {{DAO_XEDAY}} with {{DAO_BE}} lying in it, drowsy with heavy sleepy eyes. EYE LINE: the young mother looks down at the plate, then while speaking turns her head toward her husband standing behind her on the right, looking at him, never toward the camera and never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}}, {{TEN_CHONG}} and the baby in the stroller are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_19}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the young mother looks down at the plate, then while speaking turns her head toward her husband standing behind her on the right, looking at him, never toward the camera and never into the lens. ACTION, done WHILE the line is spoken: she keeps scrubbing the plate and only her head turns toward the husband standing behind her on the right while she speaks; the husband stands still behind her; the baby rests quietly in the stroller. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 18
+
+CẢNH 20 (1:16–1:21): Lượt 20
+Bối cảnh: góc N: vợ rửa bát bên trái, chồng đứng sau ở khung cửa, em bé nằm xe đẩy tiền cảnh; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_20}}
+Khung đầu: ảnh theo góc N; miệng mọi người khép.
+Khung cuối: Chồng nghiêng người tới, cười khẩy.
+Hướng nhìn: the husband looks at his wife; the wife looks down at the sink; never into the lens.
+Diễn biến: Chồng hỏi vặn đầy chế giễu.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm ceiling light in a home kitchen in the evening. CAMERA ANGLE N, medium-wide shot in {{NEN_BEP_TOI}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_BEP}}, stands at the sink in the left half in side view facing left, washing a soapy white plate, eyes down; {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, stands just behind her to the right, in the open doorway, holding a clear glass of water; in the bottom right foreground {{DAO_XEDAY}} with {{DAO_BE}} lying in it, drowsy with heavy sleepy eyes. EYE LINE: the husband looks at his wife; the wife looks down at the sink; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}}, {{TEN_CHONG}} and the baby in the stroller are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_20}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his wife; the wife looks down at the sink; never into the lens. ACTION, done WHILE the line is spoken: the husband leans a little closer behind her with a mocking smile, the glass in his hand, while she keeps washing; the baby rests quietly in the stroller. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 18
+
+CẢNH 21 (1:20–1:25): Lượt 21
+Bối cảnh: góc N: vợ rửa bát bên trái, chồng đứng sau ở khung cửa, em bé nằm xe đẩy tiền cảnh; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_21}}
+Khung đầu: ảnh theo góc N; miệng mọi người khép.
+Khung cuối: Chồng đứng sau, vợ cúi rửa bát.
+Hướng nhìn: the husband looks at his wife; the wife looks down at the sink; never into the lens.
+Diễn biến: Chồng bảo vợ lo rửa bát, vợ cúi mặt.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm ceiling light in a home kitchen in the evening. CAMERA ANGLE N, medium-wide shot in {{NEN_BEP_TOI}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_BEP}}, stands at the sink in the left half in side view facing left, washing a soapy white plate, eyes down; {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, stands just behind her to the right, in the open doorway, holding a clear glass of water; in the bottom right foreground {{DAO_XEDAY}} with {{DAO_BE}} lying in it, drowsy with heavy sleepy eyes. EYE LINE: the husband looks at his wife; the wife looks down at the sink; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}}, {{TEN_CHONG}} and the baby in the stroller are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_21}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks at his wife; the wife looks down at the sink; never into the lens. ACTION, done WHILE the line is spoken: he waves the glass dismissively toward the sink while she keeps washing, head bowed. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 18
+
+CẢNH 22 (1:24–1:29): Lượt 22 (không lời)
+Bối cảnh: góc N: vợ rửa bát bên trái, chồng đứng sau ở khung cửa, em bé nằm xe đẩy tiền cảnh; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: {{LUOT_22}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Cửa trống phía sau, vợ cúi rửa bát, em bé trong xe đẩy.
+Hướng nhìn: the young mother looks down at the sink.
+Diễn biến: Chồng quay lưng đi ra cửa, vợ vẫn rửa bát.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} and {{TEN_CHONG}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_22}} EYE LINE: the young mother looks down at the sink. ACTION, from the first frame to the last: the husband turns and walks out through the doorway; the wife keeps washing the same plate slowly. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 2.5
+
+CẢNH 23 (1:28–1:33): Lượt 23
+Bối cảnh: góc O: bàn ăn tròn: vợ bế con bên trái, người phụ nữ lớn tuổi bên phải cầm cốc; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_23}}
+Khung đầu: ảnh theo góc O; miệng mọi người khép.
+Khung cuối: Hai người ngồi ở bàn, chị cầm cốc.
+Hướng nhìn: the older woman looks at the young mother toward the left edge, never into the lens.
+Diễn biến: Người phụ nữ hỏi tờ giấy trên tủ lạnh, hất cằm về phía tủ.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. CAMERA ANGLE O, medium-wide shot in {{NEN_BAN_AN}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_NHA}}, sits on the left of a round table holding {{DAO_BE}}; {{TEN_CHI}} ({{NGUOI_CHI}}) sits on the right holding a white mug; a blank sheet of paper held by a magnet on the fridge behind them. EYE LINE: the older woman looks at the young mother toward the left edge, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_CHI}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_23}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the older woman looks at the young mother toward the left edge, never into the lens. ACTION, done WHILE the line is spoken: she tips her chin toward the fridge behind them, both hands on the mug. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Chuyển cảnh: chớp trắng 0.3
+
+CẢNH 24 (1:32–1:37): Lượt 24
+Bối cảnh: góc P: cận vợ bế con ở bàn, tay người kia mép phải; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_24}}
+Khung đầu: ảnh theo góc P; miệng mọi người khép.
+Khung cuối: Vợ bế con, mắt buồn.
+Hướng nhìn: the young mother looks at the older woman off to the right, never into the lens.
+Diễn biến: Vợ buồn bã giải thích.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. CAMERA ANGLE P, medium close shot over the older woman's shoulder in {{NEN_BAN_AN}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_NHA}}, sits facing the camera holding {{DAO_BE}} on the chest; a white mug and the blurred hand of {{TEN_CHI}} in the bottom right corner. EYE LINE: the young mother looks at the older woman off to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_CHI}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_24}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the young mother looks at the older woman off to the right, never into the lens. ACTION, done WHILE the line is spoken: her eyebrows pull together and she gives a small helpless shake of the head. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 25 (1:36–1:41): Lượt 25
+Bối cảnh: góc Q: cận người phụ nữ lớn tuổi qua vai vợ; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_25}}
+Khung đầu: ảnh theo góc Q; miệng mọi người khép.
+Khung cuối: Chị nhìn vợ, nhướng mày.
+Hướng nhìn: the older woman looks at the young mother toward the left edge, never into the lens.
+Diễn biến: Chị hỏi thẳng: bỏ cuộc rồi sao.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. CAMERA ANGLE Q, medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}: {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, both hands near a white mug; at the left edge only the blurred hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head. EYE LINE: the older woman looks at the young mother toward the left edge, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHI}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_25}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the older woman looks at the young mother toward the left edge, never into the lens. ACTION, done WHILE the line is spoken: she tilts her head and raises her eyebrows. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 26 (1:40–1:45): Lượt 26
+Bối cảnh: góc R: góc mới cận vừa qua vai vợ, người phụ nữ lớn tuổi cầm sẵn điện thoại DỌC cạnh mặt, màn hình hiện app Talka AI; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_26}}
+Khung đầu: ảnh theo góc R; miệng mọi người khép.
+Khung cuối: Điện thoại gần hơn một chút, màn hình vẫn rõ; chị nhìn vợ, miệng khép.
+Hướng nhìn: the older woman looks at the young mother toward the left edge, never into the lens.
+Diễn biến: Chị cầm sẵn điện thoại hiện app, đưa nhẹ về trước và giới thiệu.
+Ảnh bố cục: 25
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. NEW CAMERA ANGLE, much closer than the layout reference: a medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}. {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, head and shoulders in the right half of the frame, the top of the head at about 14% from the top edge, a warm confident look, the face fully visible. Her hand holds {{DAO_DIENTHOAI}} upright near the camera on the left side of the frame, beside her face and not covering it: the phone is about one third of the frame width, its top at about 24% and its bottom no lower than 58% from the top edge, fully visible, the fingers only on its sides. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. At the bottom left corner, out of focus and lower than 70% from the top edge: the hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head. A white mug on the table at the bottom right. EYE LINE: the older woman looks at the young mother toward the left edge, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No other text, no logos or lettering anywhere except on the phone screen. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHI}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_26}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the older woman looks at the young mother toward the left edge, never into the lens. ACTION, done WHILE the line is spoken: she brings the phone a little closer to the camera, keeping it upright with the screen facing the lens, and holds it there. DELIVERY: pronouncing the app name in this line as {{PHAT_AM}}, exactly once; the line starts right away. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. The picture on the screen stays exactly as in the start frame: still and flat, it never moves, blinks, talks or changes. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; captions; camera movement; the phone screen turned away; the picture on the phone screen moving, blinking, talking or changing; garbled or misspelled letters on the phone screen; a different logo or picture on the phone screen; a second phone; a robot standing in the room; the phone covering the face; the phone held sideways.
+
+CẢNH 27 (1:44–1:49): Lượt 27
+Bối cảnh: góc P: cận vợ bế con ở bàn, tay người kia mép phải; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_27}}
+Khung đầu: ảnh theo góc P; miệng mọi người khép.
+Khung cuối: Vợ nhíu mày nhìn sang phải.
+Hướng nhìn: the young mother looks at the older woman off to the right, never into the lens.
+Diễn biến: Vợ ngơ ngác hỏi lại tên app.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. CAMERA ANGLE P, medium close shot over the older woman's shoulder in {{NEN_BAN_AN}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_NHA}}, sits facing the camera holding {{DAO_BE}} on the chest; a white mug and the blurred hand of {{TEN_CHI}} in the bottom right corner. EYE LINE: the young mother looks at the older woman off to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_CHI}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_27}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the young mother looks at the older woman off to the right, never into the lens. ACTION, done WHILE the line is spoken: she frowns, puzzled. DELIVERY: pronouncing the app name in this line as {{PHAT_AM}}, exactly once; the line starts right away. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 24
+
+CẢNH 28 (1:48–1:53): Lượt 28
+Bối cảnh: góc R: góc mới cận vừa qua vai vợ, người phụ nữ lớn tuổi cầm sẵn điện thoại DỌC cạnh mặt, màn hình hiện app Talka AI; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_28}}
+Khung đầu: ảnh theo góc R; miệng mọi người khép.
+Khung cuối: Chị cầm điện thoại, cười.
+Hướng nhìn: the older woman looks at the young mother toward the left edge, never into the lens.
+Diễn biến: Chị giải thích: luyện bằng hội thoại thật.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. NEW CAMERA ANGLE, much closer than the layout reference: a medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}. {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, head and shoulders in the right half of the frame, the top of the head at about 14% from the top edge, a warm confident look, the face fully visible. Her hand holds {{DAO_DIENTHOAI}} upright near the camera on the left side of the frame, beside her face and not covering it: the phone is about one third of the frame width, its top at about 24% and its bottom no lower than 58% from the top edge, fully visible, the fingers only on its sides. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. At the bottom left corner, out of focus and lower than 70% from the top edge: the hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head. A white mug on the table at the bottom right. EYE LINE: the older woman looks at the young mother toward the left edge, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No other text, no logos or lettering anywhere except on the phone screen. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHI}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_28}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the older woman looks at the young mother toward the left edge, never into the lens. ACTION, done WHILE the line is spoken: she keeps the phone steady and upright beside her face and nods once with a warm smile. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. The picture on the screen stays exactly as in the start frame: still and flat, it never moves, blinks, talks or changes. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; captions; camera movement; the phone screen turned away; the picture on the phone screen moving, blinking, talking or changing; garbled or misspelled letters on the phone screen; a different logo or picture on the phone screen; a second phone; a robot standing in the room; the phone covering the face; the phone held sideways.
+Khung đầu từ cảnh: 26
+
+CẢNH 29 (1:52–1:57): Lượt 29
+Bối cảnh: góc P: cận vợ bế con ở bàn, tay người kia mép phải; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_29}}
+Khung đầu: ảnh theo góc P; miệng mọi người khép.
+Khung cuối: Vợ mở to mắt hi vọng.
+Hướng nhìn: the young mother looks at the older woman off to the right, never into the lens.
+Diễn biến: Vợ hỏi lại, bắt đầu hi vọng.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. CAMERA ANGLE P, medium close shot over the older woman's shoulder in {{NEN_BAN_AN}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_NHA}}, sits facing the camera holding {{DAO_BE}} on the chest; a white mug and the blurred hand of {{TEN_CHI}} in the bottom right corner. EYE LINE: the young mother looks at the older woman off to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_CHI}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_29}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the young mother looks at the older woman off to the right, never into the lens. ACTION, done WHILE the line is spoken: her eyes widen a little with hope. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 24
+
+CẢNH 30 (1:56–2:01): Lượt 30
+Bối cảnh: góc R: góc mới cận vừa qua vai vợ, người phụ nữ lớn tuổi cầm sẵn điện thoại DỌC cạnh mặt, màn hình hiện app Talka AI; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_30}}
+Khung đầu: ảnh theo góc R; miệng mọi người khép.
+Khung cuối: Chị vẫn cầm điện thoại yên cạnh mặt, màn hình không đổi, cười với vợ.
+Hướng nhìn: the older woman looks at the young mother toward the left edge, never into the lens.
+Diễn biến: Chị dặn mang theo hôm phỏng vấn.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, soft morning daylight through sheer curtains in a home dining kitchen. NEW CAMERA ANGLE, much closer than the layout reference: a medium close shot over the young mother's shoulder in {{NEN_BAN_AN}}. {{TEN_CHI}} ({{NGUOI_CHI}}) sits at the table facing the camera, head and shoulders in the right half of the frame, the top of the head at about 14% from the top edge, a warm confident look, the face fully visible. Her hand holds {{DAO_DIENTHOAI}} upright near the camera on the left side of the frame, beside her face and not covering it: the phone is about one third of the frame width, its top at about 24% and its bottom no lower than 58% from the top edge, fully visible, the fingers only on its sides. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. At the bottom left corner, out of focus and lower than 70% from the top edge: the hair and shoulder of {{TEN_HOC}}, wearing {{DO_NHA}}, and the baby's head. A white mug on the table at the bottom right. EYE LINE: the older woman looks at the young mother toward the left edge, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No other text, no logos or lettering anywhere except on the phone screen. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHI}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_30}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the older woman looks at the young mother toward the left edge, never into the lens. ACTION, done WHILE the line is spoken: she keeps the phone completely still in the same place, only her face moves: an encouraging smile and one small nod toward the young mother. PHONE SCREEN: the screen shows ONLY {{LOGO_DT}}, filling the screen edge to edge, sharp and readable; it is only a flat picture on the phone screen. The picture on the screen stays exactly as in the start frame: still and flat, it never moves, blinks, talks or changes. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; captions; camera movement; the phone screen turned away; the picture on the phone screen moving, blinking, talking or changing; garbled or misspelled letters on the phone screen; a different logo or picture on the phone screen; a second phone; a robot standing in the room; the phone covering the face; the phone held sideways.
+Khung đầu từ cảnh: 26
+
+===== PHAN 2: GOI GIA SU AI (GHEP 2 LOP) | vao: nhoe 0.5 =====
+
+[GHEP HAI LOP]:
+nen: HOC
+khung DAY: 0.056, 0.033, 0.888, 0.277
+bo goc: 0.03
+vien: #FFFFFF
+noi: lien
+nghe: moi canh
+
+[STYLE LOCK]:
+Vertical short-form social video look, soft bright indoor daylight, crisp focus on the face, realistic skin and fabric detail. No text, captions, logos, icons or watermarks anywhere.
+
+[NHAN VAT HOC]:
+{{TEN_HOC}}: {{NGUOI_HOC}}, wearing {{DO_NHA}}. The reference photo gives only her face, hair, skin tone and build; the clothes are exactly as written here. She sits alone at a light stone kitchen table, facing the camera straight on, framed from the waist up, forearms resting on the table, one hand around a white mug. Her head is centred; the top of her hair is about 35% down from the top edge; the upper third shows only calm background. Behind her: {{NEN_HOC}}. The camera is fixed and never moves. She looks into the lens while speaking. VOICE: {{GIONG_HOC}}, the same in every clip.
+
+[NGHE HOC]:
+{{TEN_HOC}} listens: friendly attentive face with a soft closed smile, eyes on the lens, slow blinks, forearms resting on the table. The lips stay gently pressed together the whole clip; the head stays mostly still.
+
+[NHAN VAT DAY]:
+{{TEN_DAY}}: {{NGUOI_DAY}}. Wide landscape frame: head and shoulders centred, facing the camera. Behind it: {{NEN_DAY}}. The camera is locked. While speaking its lips open and move naturally with every word. VOICE: {{GIONG_DAY}}, the same in every clip.
+
+[NGHE DAY]:
+{{TEN_DAY}} listens calmly with a gentle closed smile, slow blinks, the head still. The lips stay gently pressed together the whole clip.
+
+[VIDEO SUFFIX]:
+Natural conversational Hindi (English phrases in clear English), about 3 words per second, short lines up to 5; the line starts right away. Clean voice only, no music.
+
+[NEGATIVE]:
+text, captions, subtitles, logos, icons, watermark; phone interface; camera cuts, zoom, shake; a second person in the frame; face or outfit change; extra fingers; background music; robotic or slow speech
+
+===== PHAN 3: KET QUA - PHONG VAN LAI - O NHA | vao: chop trang 0.4 =====
+
+[STYLE LOCK]:
+Vertical 9:16 photorealistic video, real people, natural phone-camera realism with a steady camera, realistic skin and fabric detail. No captions, text or logos anywhere in the frame.
+
+[CHAR LOCK]:
+Every person keeps the same face, hair, skin tone and age in every clip. Only the clip's speaker moves the lips, in sync with the words; everyone else keeps the mouth closed. Nobody looks into the lens unless the clip's EYE LINE says so. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written in each clip. {{TEN_HOC}}: VOICE {{GIONG_HOC}}. {{TEN_GD}}: VOICE {{GIONG_GD}}. {{TEN_CHONG}}: VOICE {{GIONG_CHONG}}. {{TEN_BAN}}: VOICE {{GIONG_BAN}}.
+
+[SET LOCK]:
+Each clip keeps the place, light and props of its start frame; the background stays still.
+
+[VIDEO SUFFIX]:
+Natural conversational delivery like real people caught on camera, about 3 words per second (short lines up to 5); the line starts right away. Clean voice, no music. 9:16.
+
+[NEGATIVE]:
+captions, subtitles, text laid over the video, readable signs; camera cuts, zoom or shake; extra people; two voices; face, hair or outfit changing; extra fingers; the baby vanishing or changing; background music; robotic or slow speech.
+
+
+CẢNH 1 (0:00–0:05): Lượt 1 (không lời)
+Bối cảnh: góc V: phòng chờ, vợ mặc vest bế con, cầm điện thoại; không có chữ.
+Voice: {{LUOT_1}}
+Khung đầu: ảnh theo góc V; miệng mọi người khép.
+Khung cuối: Vợ ngẩng lên, mỉm cười tự tin.
+Hướng nhìn: the young mother looks down at the phone, then straight ahead past the camera.
+Diễn biến: Vợ nhìn điện thoại, hít sâu, mỉm cười.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, bright diffuse daylight from floor-to-ceiling office windows. CAMERA ANGLE V, close medium shot in {{NEN_CHO}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, from the waist up, holding {{DAO_BE}} asleep on one arm; in her other hand a smartphone held low in front of her chest with its screen facing her, only the back of the phone visible to the camera. EYE LINE: the young mother looks down at the phone, then straight ahead past the camera. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. {{LUOT_1}} EYE LINE: the young mother looks down at the phone, then straight ahead past the camera. ACTION, from the first frame to the last: she looks at the phone in her hand, takes one deep breath, lowers the phone and smiles with new confidence; the screen never faces the camera. Mouths closed. Only quiet natural sound of the place, no music. VIDEO SUFFIX.
+Audio: Không lời. Chỉ tiếng động tự nhiên; không nhạc.
+Negative prompt: text; camera movement; anyone moving the lips as if forming words; music.
+Cắt còn: 2.5
+
+CẢNH 2 (0:04–0:09): Lượt 2
+Bối cảnh: góc W: giám đốc sau bàn, nhìn qua vai trái mẹ; mẹ ngồi đối diện quay mặt vào giám đốc, em bé trong tay mẹ; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_2}}
+Khung đầu: ảnh theo góc W; miệng mọi người khép.
+Khung cuối: Giám đốc nhìn chờ câu trả lời.
+Hướng nhìn: the director looks at the applicant just past the camera to the left, never into the lens.
+Diễn biến: Giám đốc hỏi lại đúng câu cũ; mẹ ngồi đối diện, mặt hướng vào ông.
+Ảnh bố cục: 3
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE W, medium close shot over the applicant's shoulder in {{NEN_PV}}: {{TEN_GD}} ({{NGUOI_GD}}) sits behind a light wooden desk with metal legs facing the camera, a pen in one hand over a clipboard with a blank page; in the left foreground, seen from behind her left shoulder, sits {{TEN_HOC}} in the navy blue jacket of {{DO_PHONG_VAN}}: only the back of her head with the ponytail, her shoulder and her arm are visible, out of focus, and {{DAO_BE}} held against her chest shows past her shoulder. She sits squarely facing the desk and the director, directly opposite him, her chest and knees pointing straight at him, in exactly the same seating pose and chair position as in the reference frame of this room; she is NOT turned sideways and her face is not toward the camera. EYE LINE: the director looks at the applicant just past the camera to the left, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_GD}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_2}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear American-accented English). EYE LINE for the whole clip: the director looks at the applicant just past the camera to the left, never into the lens. ACTION, done WHILE the line is spoken: he tilts his head with polite interest and holds the pen still over the clipboard; the young mother stays seated squarely facing him. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 3 (0:08–0:13): Lượt 3
+Bối cảnh: góc X: vợ bế con qua vai giám đốc, cái bàn gỗ ở giữa; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_3}}
+Khung đầu: ảnh theo góc X; miệng mọi người khép.
+Khung cuối: Vợ ngồi thẳng, mắt sáng, sẵn sàng.
+Hướng nhìn: the applicant looks at the director just past the camera to the right, never into the lens.
+Diễn biến: Vợ trả lời nhiệt huyết, đầy hy vọng bằng tiếng Anh.
+Ảnh bố cục: 2
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE X, medium shot over the director's shoulder in {{NEN_PV}}: {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, sits upright facing the camera on the far side of the desk, holding {{DAO_BE}} against the chest, visible from the waist up. Between her and the camera, across the lower third of the frame, stands the same light wooden desk as in the reference frame of this room; her legs are hidden behind it. At the bottom right edge only the blurred shoulder, charcoal grey suit sleeve and hand of {{TEN_GD}}. EYE LINE: the applicant looks at the director just past the camera to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} and {{TEN_GD}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_3}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear English with a soft Indian accent). EYE LINE for the whole clip: the applicant looks at the director just past the camera to the right, never into the lens. ACTION, done WHILE the line is spoken: she sits upright facing the director squarely, leans very slightly forward with eager willingness, her eyes bright with hope, and answers with sincere enthusiasm and a genuine confident smile, never exaggerated. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 4 (0:12–0:17): Lượt 4
+Bối cảnh: góc X: vợ bế con qua vai giám đốc, cái bàn gỗ ở giữa; không có chữ. Nối từ khung cuối cảnh trước.
+Voice: (chỉ một người trong clip này) {{LUOT_4}}
+Khung đầu: Chính là khung cuối của cảnh trước.
+Khung cuối: Vợ mỉm cười hy vọng, bế con.
+Hướng nhìn: the applicant looks at the director just past the camera to the right, never into the lens.
+Diễn biến: Vợ nói tiếp, khẽ chỉnh con trong tay.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the provided start frame (the last frame of the previous clip) and continue with no cut or reset. Only {{TEN_HOC}} and {{TEN_GD}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_4}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear English with a soft Indian accent). EYE LINE for the whole clip: the applicant looks at the director just past the camera to the right, never into the lens. ACTION, done WHILE the line is spoken: she gently settles the baby against her chest while speaking with warm enthusiasm, hopeful eyes and a sincere smile, eager to prove herself but natural and never exaggerated. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 5 (0:16–0:21): Lượt 5
+Bối cảnh: góc W: giám đốc sau bàn, nhìn qua vai trái mẹ; mẹ ngồi đối diện quay mặt vào giám đốc, em bé trong tay mẹ; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_5}}
+Khung đầu: ảnh theo góc W; miệng mọi người khép.
+Khung cuối: Giám đốc cười ấm áp, bút đặt trên bàn.
+Hướng nhìn: the director looks at the applicant just past the camera to the left, never into the lens.
+Diễn biến: Giám đốc vui vẻ chào đón, đặt bút xuống nhận cô.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. CAMERA ANGLE W, medium close shot over the applicant's shoulder in {{NEN_PV}}: {{TEN_GD}} ({{NGUOI_GD}}) sits behind a light wooden desk with metal legs facing the camera, a pen in one hand over a clipboard with a blank page; in the left foreground, seen from behind her left shoulder, sits {{TEN_HOC}} in the navy blue jacket of {{DO_PHONG_VAN}}: only the back of her head with the ponytail, her shoulder and her arm are visible, out of focus, and {{DAO_BE}} held against her chest shows past her shoulder. She sits squarely facing the desk and the director, directly opposite him, her chest and knees pointing straight at him, in exactly the same seating pose and chair position as in the reference frame of this room; she is NOT turned sideways and her face is not toward the camera. EYE LINE: the director looks at the applicant just past the camera to the left, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_GD}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_5}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear American-accented English). EYE LINE for the whole clip: the director looks at the applicant just past the camera to the left, never into the lens. ACTION, done WHILE the line is spoken: he smiles warmly with real pleasure, relieved and glad to have found the right person, and says the line in a warm, welcoming, slightly brighter voice; natural and sincere, not exaggerated, no theatrical grin; he sets the pen down on the desk while the young mother stays seated squarely facing him. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 2
+
+CẢNH 6 (0:20–0:25): Lượt 6
+Bối cảnh: góc Y: cận mặt mẹ, cùng hướng máy và phòng với góc X (cảnh 3, 4), em bé ở mép dưới; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_6}}
+Khung đầu: ảnh theo góc Y; miệng mọi người khép.
+Khung cuối: Vợ mỉm cười, mắt rưng rưng vui, gật đầu nhẹ.
+Hướng nhìn: the young mother looks at the director just past the camera to the right, never into the lens.
+Diễn biến: Vợ cảm ơn, mắt long lanh vì vui.
+Ảnh bố cục: 4
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, even soft office light in a small plain interview room. NEW CAMERA ANGLE, much closer than the layout reference but with the same camera direction, the same room and the same light: a close-up in {{NEN_PV}}. {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, head and shoulders filling the frame, facing the camera, the head of {{DAO_BE}} at the bottom edge against her chest, the beige wall behind her. Her eyes shine and glisten with joy and a soft bright smile lifts her cheeks; her face is relaxed and happy, NOT crying, no frown, no wrinkled brow. EYE LINE: the young mother looks at the director just past the camera to the right, never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_6}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear English with a soft Indian accent). EYE LINE for the whole clip: the young mother looks at the director just past the camera to the right, never into the lens. ACTION, done WHILE the line is spoken: she says the line in a warm, grateful, slightly trembling voice, her eyes glistening with happy tears and her face bright and relaxed (no crying, no frowning), then a small grateful nod. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+
+CẢNH 7 (0:24–0:29): Lượt 7
+Bối cảnh: góc S: trong nhà, chồng và bạn chồng ngồi ghế nói chuyện; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_7}}
+Khung đầu: ảnh theo góc S; miệng mọi người khép.
+Khung cuối: Bạn nhướng mày nhìn chồng.
+Hướng nhìn: the friend looks at the husband on the left; the husband looks at him; never into the lens.
+Diễn biến: Hai người ngồi ghế nói chuyện; bạn nghiêng người hỏi chồng.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm late-afternoon light inside a home. CAMERA ANGLE S, medium-wide shot in {{NEN_CUOI}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, sits on a chair at the centre turned three-quarters to the right, a glass of water in his hand; {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_TOI}}, sits on another chair on the right turned toward him, a cup in his hand; a small low table between them; behind them a clear walkway along the back wall with an open doorway at its left end. EYE LINE: the friend looks at the husband on the left; the husband looks at him; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_7}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the friend looks at the husband on the left; the husband looks at him; never into the lens. ACTION, done WHILE the line is spoken: he leans toward the husband with raised eyebrows, the cup in his hand. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Chuyển cảnh: chớp trắng 0.3
+
+CẢNH 8 (0:28–0:33): Lượt 8
+Bối cảnh: góc S: trong nhà, chồng và bạn chồng ngồi ghế nói chuyện; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_8}}
+Khung đầu: ảnh theo góc S; miệng mọi người khép.
+Khung cuối: Chỉ còn hai người đàn ông ngồi đúng như khung đầu.
+Hướng nhìn: the two men look at the young mother as she walks past behind them, then back at each other; never into the lens.
+Diễn biến: Vợ đi ngang sau lưng hai người, vừa bế con vừa nghe điện thoại; xong thì rời khung hình.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm late-afternoon light inside a home. CAMERA ANGLE S, medium-wide shot in {{NEN_CUOI}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, sits on a chair at the centre turned three-quarters to the right, a glass of water in his hand; {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_TOI}}, sits on another chair on the right turned toward him, a cup in his hand; a small low table between them; behind them a clear walkway along the back wall with an open doorway at its left end. EYE LINE: the two men look at the young mother as she walks past behind them, then back at each other; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHONG}}, {{TEN_BAN}} and {{TEN_HOC}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_8}} Only that character speaks, with lip-sync. LANGUAGE of this line: English (clear English with a soft Indian accent). EYE LINE for the whole clip: the two men look at the young mother as she walks past behind them, then back at each other; never into the lens. ACTION, done WHILE the line is spoken: the two men keep the calm neutral faces of the start frame for the whole clip: mouths closed, no nodding, no smiling, no frowning, no change of expression at all; their bodies, shoulders and hands stay still and only their heads and eyes turn to follow {{TEN_HOC}}. From the first second {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}} (the navy blue suit jacket over a pale pink blouse and navy trousers, never a floral blouse or jeans), is heard speaking on the phone and walks into the frame from the left end of the walkway behind them, holding {{DAO_BE}} on one arm and a smartphone to her ear; she keeps walking steadily from left to right behind their seats; when she finishes the line she walks out of the frame at the right edge, then the two men turn their heads and eyes back to exactly the start-frame pose and gaze, and the clip ends on that exact start frame with only the two seated men in the same neutral expression. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement; the men nodding or shaking the head; the men smiling, frowning or changing expression; the men leaning or moving their bodies.
+Khung đầu từ cảnh: 7
+Giữ sau lời: 2.5
+
+CẢNH 9 (0:32–0:37): Lượt 9
+Bối cảnh: góc S: trong nhà, chồng và bạn chồng ngồi ghế nói chuyện; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_9}}
+Khung đầu: ảnh theo góc S; miệng mọi người khép.
+Khung cuối: Chồng nhìn về phía vợ, mặt hối lỗi.
+Hướng nhìn: the husband looks toward the doorway on the left; the friend looks at the husband; never into the lens.
+Diễn biến: Chồng đặt cốc xuống, nói nhỏ nhận mình sai.
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm late-afternoon light inside a home. CAMERA ANGLE S, medium-wide shot in {{NEN_CUOI}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, sits on a chair at the centre turned three-quarters to the right, a glass of water in his hand; {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_TOI}}, sits on another chair on the right turned toward him, a cup in his hand; a small low table between them; behind them a clear walkway along the back wall with an open doorway at its left end. EYE LINE: the husband looks toward the doorway on the left; the friend looks at the husband; never into the lens. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_CHONG}} and {{TEN_BAN}} are in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_9}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the husband looks toward the doorway on the left; the friend looks at the husband; never into the lens. ACTION, done WHILE the line is spoken: he slowly sets his glass down on the little table, lowers his eyes for a moment and looks back toward the doorway with a regretful face. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.
+Khung đầu từ cảnh: 7
+
+CẢNH 10 (0:36–0:41): Lượt 10
+Bối cảnh: góc U: cận vợ bế con trong cùng phòng, nhìn ống kính; không có chữ.
+Voice: (chỉ một người trong clip này) {{LUOT_10}}
+Khung đầu: ảnh theo góc U; miệng mọi người khép.
+Khung cuối: Vợ mỉm cười nhìn ống kính.
+Hướng nhìn: the young mother looks straight into the lens, warmly.
+Diễn biến: Vợ nhìn ống kính, mời người xem.
+Ảnh bố cục: 7
+Prompt ảnh: Generate exactly one still image now, vertical 9:16, photorealistic, warm late-afternoon light inside a home. NEW CAMERA ANGLE, much closer than the layout reference: a close medium shot in the same room as the reference, same wall and light; the two seated men are NOT in this shot. {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_PHONG_VAN}}, from the chest up, centred, facing the camera, holding {{DAO_BE}} asleep on the chest, a warm confident smile. EYE LINE: the young mother looks straight into the lens, warmly. Mouths closed. The reference photos give only the face, hair, skin tone and build; the clothes are exactly as written here. No text, no logos, no lettering anywhere. Output only the image.
+Prompt video: STYLE LOCK, SET LOCK. Start exactly from the start-frame image and keep its camera angle. Only {{TEN_HOC}} is in this clip; nobody else appears. CAMERA LOCK: locked-off camera for the whole clip: no pan, no zoom, no reframing. CHAR LOCK. In this clip: {{LUOT_10}} Only that character speaks, with lip-sync. LANGUAGE of this line: Hindi (natural conversational Hindi; any English words in clear English). EYE LINE for the whole clip: the young mother looks straight into the lens, warmly. ACTION, done WHILE the line is spoken: she smiles at the camera and gives one small nod. DELIVERY: pronouncing the app name in this line as {{PHAT_AM}}, exactly once; the line starts right away. After the line everyone stays still until the end. VIDEO SUFFIX.
+Audio: Chỉ giọng của một nhân vật, rõ, gần. Không nhạc.
+Negative prompt: two voices; a silent character moving the mouth; text; camera movement.

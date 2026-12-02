@@ -24,4 +24,4 @@ Tốc độ nói trung vị 3,04 từ/giây; 24 cảnh cắt; hai cụm giọng 
 - Giọng ngoài khung không làm: chuyển câu sang cảnh có người nói.
 - Cận điện thoại (1:03) và các cận phản ứng ngắn khi người khác nói đã bỏ/gộp.
 - Chuyển cảnh chồng mờ thay bằng chớp đen/trắng; hiệu ứng nắng, nhạc nền chưa làm.
-- Lời "Me querían, pero necesitan inglés. Tres semanas." giữ như video gốc (mâu thuẫn "una semana").
+- Video gốc mâu thuẫn "una semana" / "Tres semanas"; 01/12 người dùng chốt thống nhất BA TUẦN (lượt 14, 19, 20, 24).

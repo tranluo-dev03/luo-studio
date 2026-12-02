@@ -14,7 +14,8 @@ import man_hinh_dt as DT  # noqa: E402
 OUT = os.path.join(HERE, "..", "BIEN-THE-BBQ-PHONG-VAN.json")
 APP = "003"
 MA = {"HOC": "NU-20-30-LAT-06", "CHONG": "NAM-20-30-LAT-08", "BAN": "NAM-20-30-LAT-02",
-      "JEFA": "NU-30-45-AUMY-02", "CHI": "NU-30-45-LAT-08", "DAY": "BOT-TALKA-DEF-LATIN-02"}
+      "JEFA": "NU-30-45-AUMY-02", "CHI": "NU-30-45-LAT-08", "DAY": "BOT-TALKA-DEF-LATIN-02",
+      "GD": "NAM-30-45-AUMY-08"}   # GD = giám đốc phần 3 (Claude chọn, người dùng chưa chỉ định)
 KHO = {r["ma"]: r for r in KC.tat_ca()}
 GIU_CA_NGUOI = {"DAY"}   # robot giữ trang phục trong ảnh; người thật chỉ gửi ảnh MẶT (cong-cu/cat_mat.py)
 
@@ -43,8 +44,8 @@ def L(who, text, emo, phan=1, **kw):
     return dict({"who": who.lower(), "text": text, "emo": emo, "fx": "none", "phan": phan}, **kw)
 
 
-def K():
-    return L("HOC", M, "")
+def K(phan=1):
+    return L("HOC", M, "", phan)
 
 
 def AI(text, emo, **kw):
@@ -66,6 +67,8 @@ v.update(char("BAN", "the friend", ngoai("BAN", "a light grey polo shirt, blue d
               "a relaxed man's voice", "husband's friend", "RIGHT"))
 v.update(char("JEFA", "the interviewer", ngoai("JEFA", "a black blazer over a pale pink blouse"),
               "a warm, clear, professional woman's voice around 190 Hz", "interviewer", "RIGHT"))
+v.update(char("GD", "the director", ngoai("GD", "a charcoal grey suit over a white shirt and a dark blue tie"),
+              "a calm, deep, professional man's voice around 115-125 Hz", "company director", "RIGHT"))
 v.update(char("CHI", "the older woman", ngoai("CHI", "a dark purple zip jacket over a grey t-shirt"),
               "a lower, mature, direct Mexican woman's voice around 180 Hz, slightly husky", "older relative", "RIGHT"))
 v.update({
@@ -88,6 +91,8 @@ v.update({
     "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
     "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
     "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+    # Phần cuối (cảnh 54-57) ở trong nhà, cả 30 video: bối cảnh mở đầu số lẻ -> phòng khách, số chẵn -> bếp (đề cương 01/12)
+    "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
     "UNG_VIEN": "four young Mexican job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
     "nguoi_theo_canh": True,
 })
@@ -106,12 +111,12 @@ v["LUOT"] = [
     L("JEFA", "One more thing. Tell me in English, what's your greatest strength?", "friendly, interested",
       dich="Una cosa más. Dime en inglés: ¿cuál es tu mayor fortaleza?"),
     L("HOC", "My fortaleza... ay, soy buena para...", "hesitant, embarrassed"),
-    L("JEFA", "Tranquila. Tienes una semana para prepararte.", "reassuring"),
+    L("JEFA", "Tranquila. Tienes tres semanas para prepararte.", "reassuring"),
     L("JEFA", "En la próxima entrevista, nuestro director general te va a hacer esa pregunta en inglés.", "calm, helpful"),
     K(), K(),
     L("CHONG", "No te contrataron, ¿verdad? Te lo dije.", "skeptical, amused"),
-    L("HOC", "Tengo otra entrevista en una semana.", "hesitant"),
-    L("CHONG", "¿Y en una semana sí vas a hablar inglés?", "skeptical"),
+    L("HOC", "Tengo otra entrevista en tres semanas.", "hesitant"),
+    L("CHONG", "¿Y en tres semanas sí vas a hablar inglés?", "skeptical"),
     L("CHONG", "Por favor, mejor dedícate a lavar bien los platos.", "decisive"),
     K(),
     L("CHI", "¿Y ese papel del refri?", "curious"),
@@ -139,6 +144,17 @@ v["LUOT"] = [
     AI("Sí. Corrijo tu gramática, pronunciación y te ayudo a hablar con confianza.", "confident"),
     ME("Ok, entonces voy a descargar Talka AI ahorita mismo.", "excited"),
     AI("Muy buena decisión. Vamos a hablar inglés juntos.", "delighted"),
+    # PHẦN 3: kết quả
+    K(3),
+    L("GD", "So, tell me. What's your greatest strength?", "friendly, interested", 3, dich="Cuéntame, ¿cuál es tu mayor fortaleza?"),
+    L("HOC", "My greatest strength is that I never give up.", "hopeful, enthusiastic", 3, dich="Mi mayor fortaleza es que nunca me rindo."),
+    L("HOC", "And I learn fast, even with a baby.", "enthusiastic, hopeful", 3, dich="Y aprendo rápido, incluso con un bebé."),
+    L("GD", "Excellent. Welcome to the team.", "warm, relieved", 3, dich="Excelente. Bienvenida al equipo."),
+    L("HOC", "Thank you so much.", "relieved", 3, dich="Muchas gracias."),
+    L("BAN", "Oye, ¿no decías que ella no hablaba inglés?", "surprised", 3),
+    L("HOC", "Yes, Monday at nine. See you there.", "confident", 3, dich="Sí, el lunes a las nueve. Nos vemos allí."),
+    L("CHONG", "Me equivoqué contigo.", "embarrassed", 3),
+    L("HOC", "Yo empecé a practicar con Talka AI. ¿Y tú?", "warm", 3),
 ]
 v["refs"] = {**{f"NGUOI_{k}": anh(k) for k in MA}, **ref_dt}
 json.dump([v], open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

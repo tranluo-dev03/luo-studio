@@ -1,7 +1,20 @@
-Thể loại bbq-phong-van-gia-su-ai. Chỉ thêm biến thể: sửa bảng trong cong-cu/tao_bien_the.py, giữ đúng tập token và thứ tự 47 lượt.
-- Cảnh không lời: text = "[KHONG LOI]" (lượt 1, 5-9, 16, 17, 22).
-- Phần 1 lượt "phan": 1, phần 2 "phan": 2. Cặp sai/đúng ở lượt 34-35, đổi thì đổi cả "to".
-- Tên token không được kết thúc bằng _HOC/_CHONG/_BAN/_JEFA/_CHI/_DAY nếu không thuộc nhân vật đó (bị lọc theo phần).
+Thể loại bbq-phong-van-gia-su-ai. Chỉ thêm biến thể: sửa bảng trong cong-cu/tao_bien_the.py, giữ đúng tập token và thứ tự 57 lượt.
+- Cảnh không lời: text = "[KHONG LOI]" (lượt 1, 5-9, 16, 17, 22, 48).
+- Phần 1 lượt "phan": 1, phần 2 "phan": 2, phần 3 (kết quả, lượt 48-57) "phan": 3. Cặp sai/đúng ở lượt 34-35, đổi thì đổi cả "to".
+- Phần 3 trong nhà (cảnh 54-57): NEN_CUOI = phòng khách khi bối cảnh mở đầu số lẻ, bếp khi số chẵn; hai người đàn ông ngồi ghế.
+- Tên token không được kết thúc bằng _HOC/_CHONG/_BAN/_JEFA/_CHI/_GD/_DAY nếu không thuộc nhân vật đó (bị lọc theo phần).
 - refs: mã kho trong `MA` của cong-cu/tao_bien_the.py (hoặc ảnh AI người dùng cung cấp); mô tả NGUOI_* phải khớp ảnh của mã.
 - Cảnh điện thoại 26, 28, 30 (góc R): theo SAMPLE/_chung/man_hinh_dt.py (app 003 Talka AI); không tự viết lại đoạn PHONE SCREEN, không đặt token NGUOI_DT / TEN_DT.
 Tự kiểm: runtime hoặc .venv\Scripts\python.exe SAMPLE\_chung\video-moi.py kiem-tra <kịch bản> <biến thể>
+
+QUY TẮC TỪ GÓP Ý CỦA NGƯỜI DÙNG (01/12/2026; các lỗi này đã sửa trong tao_kich_ban.py / tao_bien_the.py / tao_30.py, đừng làm lại):
+1. Mẹ bế con thì MỌI góc có mẹ đều phải thấy em bé (cả góc qua vai: em bé ở mép khung). Phỏng vấn, phòng chờ, cận mặt đều vậy.
+2. Phòng phỏng vấn luôn có cái bàn gỗ sáng giữa hai người (mọi góc, kể cả góc qua vai). Cảnh dùng lại khung phải kèm `Prompt ảnh` làm dự phòng.
+3. Góc qua vai: người ngồi phải ngồi ĐỐI DIỆN, thân quay thẳng vào người kia, giống hệt tư thế ở góc chính (dùng `Ảnh bố cục` trỏ cảnh góc chính); không để quay ngang.
+4. Các cảnh cùng một khung (vd. bếp tối 18-22): cảnh đầu vẽ khung, các cảnh sau `Khung đầu từ cảnh`; khung phải có đủ người và đồ vật (xe đẩy em bé).
+5. Người ngồi nghe: không gật đầu ("yen=True" trong tao_kich_ban.py thêm câu cấm gật + negative). Người đàn ông nhìn theo người đi qua: chỉ quay đầu và mắt, mặt trung tính, KHÔNG gật, KHÔNG đổi biểu cảm, cuối cảnh về đúng tư thế khung đầu.
+6. Người đi ngang rồi rời khung (cảnh 8 phần cuối): dùng `Khung đầu từ cảnh` của cảnh có hai người, ghi áo của người đi ngang trong CHÍNH cảnh đó (token DO_*), thêm `Giữ sau lời` để có đoạn rời khung.
+7. Cảm xúc: giám đốc chào đón vui vừa phải ("warm, relieved"); mẹ trả lời nhiệt huyết, hy vọng ("hopeful, enthusiastic"); luôn thêm câu "không quá lố, không giả trân". Mặt rưng rưng vì vui: ghi rõ "NOT crying, no frown".
+8. Không viết câu quảng cáo hứa hẹn ("gratis", "hoàn toàn miễn phí"); một mốc thời gian duy nhất (ba tuần) xuyên suốt.
+9. Phần 2 (ghép 2 lớp): clip nghe của người thật bị trôi máy hoặc hé môi đã được bắt tự động bằng `_chung/bbq_kiem_nghe.py` (gen.py của ba thể loại BBQ bật). Muốn đổi ngưỡng thì sửa hằng số trong file đó, đừng sửa split.py.
+10. Mỗi lần sửa kịch bản chạy lại `cong-cu/tao_30.py` (bộ 30 biến thể) và `cong-cu/phan3_rieng.py tao` (phần cuối gen riêng).

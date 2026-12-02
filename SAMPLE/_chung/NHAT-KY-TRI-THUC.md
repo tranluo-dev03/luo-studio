@@ -1207,4 +1207,747 @@ Người dùng báo 6 lỗi; nguyên nhân đã chứng minh bằng số đo tr�
 - Cách làm / sửa: đổi tên thành DAO_XEDAY; kiem-tra 0 lỗi.
 - Kết quả: ĐẠT (kiểm tra), CHỜ KIỂM CHỨNG khi gen.
 - Áp dụng chung?: CÓ (mọi dự án nhiều phần)
+
+## 21/11/2026 · 761c6e30-diego-rua-bat (video mới, chạy ngầm: Diego phụ bếp rửa chén, hoạt hình 3D)
+- Hiện tượng: video 69,5 s, 25 cảnh cắt, 4 người + AI trên điện thoại, TBN xen Anh. Whisper `--lang es` bỏ trống 17-32 s (đoạn tiếng ANH: giọng AI + quản lý) và mô tả người dùng ghi nhầm đoạn đó là TBN → lời lấy từ phụ đề trên hình. Mô tả người dùng còn chứa đoạn của video khác (cảnh sát, sân bay, "I have 25") → chỉ dùng khối Diego, ghi lệch vào PHAN-TICH.
+- Khuôn: cảnh thường nhiều góc, một phần, 18 cảnh (12 góc), chép cách làm của `tiem-thit-tieng-anh` (bỏ cảnh không lời). Hai kịch bản sinh từ MỘT script `cong-cu/tao_kich_ban.py` (A hook cứng; B hook = cảnh 1-2 với token HOOK_VAT/HOOK_MOZO/HOOK_DIEGO, cảnh 3 là `Prompt ảnh` mới nên không phụ thuộc hook).
+- Bẫy khi viết script: `str.format` trên mẫu `IMG` làm `{{PHONG_CACH}}` thành `{PHONG_CACH}` (token mất) → dùng `.replace("<<light>>", ...)`. Mô tả NGUOI_* phải khớp ẢNH kho (mở ảnh: tóc/mắt của mã NU-30-45-LAT-10 khác mô tả video gốc) chứ không khớp video gốc.
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo cả hai; nhập Studio (A chạy thử, B chưa gen). Gen: CHỜ KIỂM CHỨNG. Riêng thể loại; chưa chưng cất.
+
+## 20/11/2026 · check-hanh-ly-cong-quet (video mới 7fb07902, chạy ngầm: cổng quét kim loại + gia sư AI, 53 s)
+- Hiện tượng: Mô tả người dùng chứa nội dung của cả loạt 40 video ("I have 25" ❌/✅, "Do you speak English?", "Thank you, but I dont have money") nhưng video thật chỉ có cảnh cổng quét -> "Let me show you how it works", không có phần app. Giữ cấu trúc người dùng, bám lời video, ghi lệch vào PHAN-TICH.
+- Khuôn: cảnh thường một phần, 14 lượt (21 câu Whisper gộp câu liền cùng người), 4-5 góc video gốc đơn giản hoá thành MỘT góc cận trung hai người. Hai kịch bản sinh từ MỘT script `cong-cu/tao_kich_ban.py` (A hook cứng 5 cảnh đầu; B token HK_*).
+- Bẫy: token đánh số liên tiếp (HK_ACT_1..5, HK_DB_1..5) bị Studio coi là CHUỗI, `kiem-tra` báo "khoá không có trong kịch bản" -> đặt HK_ACT_A..E, HK_DB_A..E. `emo` "firm"/"happy" không thuộc EMO_CUES (dùng confident/cheerful). Bash heredoc có dấu nháy đơn trong tiếng Việt/Anh làm lỗi EOF -> viết file bằng công cụ Write.
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo cả hai; nhập Studio, A xếp hàng chạy thử (hàng đợi đang bận, trạng thái waiting khi báo cáo), B chưa gen. Gen: CHỜ KIỂM CHỨNG. Riêng thể loại (riêng bẫy token đánh số: áp dụng chung, chưa chưng cất).
+
+## 20/11/2026 · 6b2aafa3-michel-xay-dung (video mới, chạy ngầm: công trường, nữ đồng nghiệp hỏi thợ xây học tiếng Anh, 26,5 s TBN)
+- Hiện tượng: mô tả người dùng lại là tập hợp nhiều video khác (sân bay "I have 25", Diego, cảnh sát "loaded or empty", "Format chung"), không khối nào khớp video thật (công trường, 2 người, không có lỗi ngữ pháp ❌✅, không end card). Cấu trúc hook/tình huống lấy từ chính video (hook = lượt 1-3 ngoài trời; tình huống = lượt 4-10 trong nhà); ghi lệch ở PHAN-TICH + README. Whisper `--lang es` nghe đủ 14 câu; "LangLearn AI" → Talka AI.
+- Khuôn: cảnh thường một phần, 10 cảnh/10 lượt, 2 khung cố định (ngoài/trong), chép cách làm `check-hanh-ly-cong-quet` (hai script cong-cu sinh cả A và B; B = token HK_*). Lượt 2 "Sí." (1 từ) mở rộng thành câu 4 từ để clip đủ dài. Ảnh kho: NAM-30-45-LAT-01 + NU-20-30-LAT-09 (mô tả sửa theo ảnh: tóc vuốt ngược, tóc buộc thấp).
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo cả hai; nhập Studio (A chạy thử nhưng hàng đợi đang bận, trạng thái waiting lúc báo cáo; B chưa gen). Gen: CHỜ KIỂM CHỨNG (xem scene1_start, scene4_start). Riêng thể loại; chưa chưng cất.
+
+## 20/11/2026 · e0a5907c-maria-benh-vien (video mới, chạy ngầm: Maria bệnh viện, mẹ bồng con học tiếng Anh, 39,9 s)
+- Hiện tượng: mô tả người dùng KHÔNG khớp video (sân bay, Diego, cảnh sát, chia đôi) → cấu trúc lấy từ video thật, ghi lệch vào PHAN-TICH. Whisper `--lang es` nghe sai các câu tiếng ANH ("Your English is terrible" → "El idioma es terrible"; 20-25 s "Hello, how are you today?" thành TBN) → chạy thêm `phan-tich-video.py --lang en` (video để trong thư mục tạm, không đè báo cáo cũ) rồi đối chiếu phụ đề trên hình; người bạn nói TBN, còn lại Anh.
+- Khuôn: cảnh thường nhiều góc, một phần, 14 cảnh (13 góc), chép cách làm thể loại Diego; hook = cảnh 1-4 (token HOOK_*), câu sửa lỗi ở lượt 5-6 phụ thuộc từ sai của hook nên biến thể B phải đổi cả lượt 5-6 (mô tả cảnh không đổi). Ảnh kho: NU-30-45-LAT-03 có bím tóc dài khớp Maria trong video.
+- `kiem-tra` 0 lỗi 0 cảnh báo cả hai; nhập Studio, A xếp hàng chạy thử nhưng hàng đợi đang kẹt hàng chục biến thể khác (trạng thái waiting), B chưa gen. Gen: CHỜ KIỂM CHỨNG. Riêng thể loại.
+
+## 20/11/2026 · f367a5ff-canh-sat-chan-xe-tai (video mới, chạy ngầm: cảnh sát nữ chặn xe tải ban đêm, tài xế khoe Talka AI, 24 s EN)
+- Hiện tượng: mô tả người dùng lại gộp nhiều video khác (sân bay, phụ bếp, "format chung"); chỉ khối "A. Hook … F. CTA" khớp video thật. Video chỉ 24 s nên không có phần demo app/CTA (27–68 s). `phan-tich-video.py` lỗi ffmpeg ở ảnh ghép cuối khi phần lẻ cuối chỉ 0,1 s (video 24,1 s) → phải phân tích trên bản cắt 23,95 s.
+- Khuôn: cảnh thường một phần, 11 cảnh, một góc máy (bỏ 12 cảnh cắt/≥4 góc), chép `2e3fa1bf-canh-sat-xe-tai`, thêm đạo cụ DAO_DEN/DAO_GIAY/DAO_DT; cặp khác giới (tài xế nam Latin NAM-30-45-LAT-01 + cảnh sát nữ NU-30-45-AUMY-01) dù video gốc hai nam. Định dạng tiêu đề cảnh phải là "CẢNH n (m:ss–m:ss): Lượt n" (thiếu khoảng giờ thì kiem-tra báo 0 cảnh). emo phải thuộc EMO_CUES ("stern/firm/routine" không có).
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo cả hai; nhập Studio (A chạy thử, hàng đợi 209 mục nên trạng thái waiting lúc báo cáo; B chưa gen). Gen: CHỜ KIỂM CHỨNG (xem scene1_start, scene8/11: giấy tờ và điện thoại). Lỗi `phan-tich-video.py` là mã dùng chung, chưa sửa. Riêng thể loại; chưa chưng cất.
+
+## 23/11/2026 · check-hanh-ly-cong-quet-arab (biến thể của check-hanh-ly-cong-quet: 10 hành khách kho IND, phụ đề song ngữ Anh/Ả Rập ≤ 7 từ)
+- Yêu cầu: giữ 14 lượt tiếng Anh của kịch bản A (người dùng đưa lại y hệt, không có phần thêm), hành khách = 10 mã kho (NAM/NU × 5-10t, 20-30t, 30-45t, IND), "Ma'am/Sir" theo giới, hậu kỳ phụ đề Anh trên + Ả Rập dưới, mỗi câu sub ≤ 6-7 chữ.
+- Làm: thư mục `SAMPLE/check-hanh-ly-cong-quet-arab/` (kịch bản sinh từ bản sao `tao_kich_ban.py` đã thay mọi chữ chỉ giới viết cứng bằng token: TEN_HOC/HIS_HOC/HIM_HOC/SHE_HOC/NG_VN/CO_VN/TAM_HOC/TAM_CANBO; `tao_bien_the.py` bảng NV 10 người + dich Ả Rập có bản nữ/nam cho câu nhân viên nói với hành khách) + `app/production/types/check-hanh-ly-cong-quet-arab/` (post.py = hau_ky.main, config font Arial + shaping complex).
+- Code chung (additive, mặc định tắt): `phu_de.py` thêm `units_from_variant(..., max_words)` + `_plan_en`/`_cut_words`/`split_max_words`/`_chia_toi_da`; `hau_ky.py` đọc `phu_de.toi_da_tu`. Chia TRƯỚC khi căn giờ để giờ từng cụm lấy từ Whisper; `chia_cum` cũ bỏ qua dòng có dịch nên không dùng được cho song ngữ.
+- Bài học: (1) chia cụm Anh theo dấu câu rồi chia dịch THÀNH CÙNG SỐ CỤM; nhích điểm cắt 1 từ tới dấu phẩy, 2 từ chỉ tới chấm câu (nhích 2 tới dấu phẩy làm "سيدتي،" và "وهو" đứng lẻ một từ). (2) Cụm ghép theo thứ tự nên câu Ả Rập phải viết cùng thứ tự ý ("by the way" đặt cuối). (3) mệnh đề ≤ 2 từ ("Ma'am,") dính mệnh đề sau, không đứng lẻ. (4) libass `shaping=complex` + Arial cho chữ Ả Rập nối nét/phải-sang-trái đúng; "Talka AI" Latin trong dòng Ả Rập ổn. (5) ffmpeg ở `bin/ffmpeg.exe`, không có trong PATH khi chạy test tay.
+- Kết quả: `kiem-tra` 0 lỗi (0 cảnh báo sau khi bỏ token thừa); 14 lượt → 23 cụm, mọi biến thể ≤ 7 từ mỗi bên; đốt thử lên video giả đúng; `post.py` chạy đủ vòng. Gen Muse + Whisper giọng thật: CHỜ KIỂM CHỨNG. Rủi ro: 4 biến thể trẻ em 5-10t (tỉ lệ khung với nhân viên, cử chỉ chỉ về cổ/ngực).
+
+## 23/11/2026 · check-hanh-ly-cong-quet-arab (sửa theo kết quả gen video đầu: cảnh 1/3/6, dây chuyền, tên biến thể, nhân vật; đặt tên dự án "2311_X0115A Arabic hành lý dây chuyền_003")
+- Hiện tượng (người dùng xem video đầu, bé trai NAM-5-10-IND-01): (1) cảnh 1 sai trình tự: nhân vật phải vừa bước MỘT chân ra khỏi cổng, còi báo động đỏ THẬT kêu to gấp 3 hồi (~1,3 s) + đèn đỏ rực lan sáng, nhân vật quay đầu nhìn cổng rồi mới nhìn nhân viên, nhân viên giơ bàn tay STOP ngay khi hồi đầu dứt (song song), còi tắt rồi mới nói "step back for a moment"; (2) cảnh 3 nhân viên chỉ ngón vào mặt/sát người → phải chỉ bằng cả bàn tay, giữ xa; (3) cảnh 6 tháo dây chuyền nhưng dây vẫn trên cổ; (4) các cảnh sau cổ không được có dây.
+- Làm: sửa `cong-cu/tao_kich_ban.py` (KD/POSE/DB/ACT cảnh 1, AUDIO1, ACT cảnh 3, cảnh 5 kéo dây HẲN khỏi cổ, cảnh 6 đặt dây vào khay, khối `NO_CHAIN` "NECKLACE OVERRIDE" thêm vào prompt video từ cảnh 6, NEGATIVE thêm ngón chỉ/tay sát người/dây còn trên cổ). Chi tiết cách sửa đã vào `SO-TAY-KY-THUAT.md` mục 6 (5 dòng mới).
+- Nhân vật/tên: 4 bé 5-10 tuổi thay bằng người lớn: có NAM/NU-30-45-IND-01/02/03 + NAM/NU-20-30-IND-01/02 = 10 biến thể (IND-01 trùng nên chỉ thêm 02, 03). Tên biến thể `Arabic_<mã>_<BOT>`, BOT nữ `BOT-TALKA-DEF-INDIA-02`, nam `BOT-TALKA-DEF-INDIA-03` (theo file "Thoại Ả rập.txt"; Hindi: nữ -02, nam -01). Nhân vật 30-45-IND-02/03 mô tả lấy từ kho (`tra-ma.py`), giọng tự đặt.
+- Bẫy: (a) đổi tên biến thể sau khi nhập = nhập lại dự án mới (thư mục chạy/hàng đợi khoá theo tên), mỗi lần nhập tạo thêm dự án cũ phải xoá tay; (b) hộp "Ghép thêm video" khớp TRÙNG TÊN trước rồi mới theo thứ tự: tên file ghép phải đúng tên biến thể, nếu không nam ghép cho nữ; đã đổi 40 file ở `D:/Video call de ghep/40 biến thể - phần 1 (pq92tq)` cho dự án Hindi X0106; (c) "tăng luồng" là cài đặt chung `parallel` của Studio, không theo dự án; (d) cổng Studio đổi khi khởi động lại (59919 → 61358), lấy cổng từ lệnh `nhap`; (e) lệnh thêm 9 biến thể vào hàng đợi từng bị chặn khi chưa được người dùng cho phép rõ.
+- Kết quả: `kiem-tra` 0 lỗi (cảnh báo tên không chữ thường là chủ ý); nhập Studio tên dự án "2311_X0115A Arabic hành lý dây chuyền_003". Gen cảnh 1 mới (còi 3 hồi, quay đầu, STOP), cảnh 3, 5, 6 và cổ trống: CHỜ KIỂM CHỨNG (video đầu NAM-5-10 chạy dở rồi dừng, chưa xem được bản có kịch bản mới). Phụ đề Ả Rập với giọng thật: chưa kiểm.
+
+## 23/11/2026 · check-hanh-ly-cong-quet-spanish (bản Tây Ban Nha của dự án Ả Rập; Studio: "2311_X0115b Spanish Check hành lý dây chuyền")
+- Yêu cầu: cùng kịch bản 14 lượt, 10 nhân vật LAT (NAM/NU × 5-10t gồm 2 bé mỗi giới, 20-30t, 30-45t), tên biến thể `Spanish_<mã>_<BOT>` theo file "Thoại Spanish.txt" (BOT chia theo giới + số thứ tự mã: 01-05 → AVA, 06-10 → DEF; nam AVA-LATIN-03 / DEF-LATIN-02, nữ AVA-LATIN-02 / DEF-LATIN-03), phụ đề Anh trên + Tây Ban Nha dưới.
+- Làm: nhân bản thư mục Ả Rập → `SAMPLE/check-hanh-ly-cong-quet-spanish/` (tao_kich_ban.py giữ nguyên mọi sửa cảnh 1/3/5/6 và NECKLACE OVERRIDE; tao_bien_the.py bảng NV LAT, hàm `bot_of(code)` suy mã BOT từ giới + số, `dich` Tây Ban Nha trang trọng) + type hậu kỳ `app/production/types/check-hanh-ly-cong-quet-spanish/` (config bỏ `shaping`). Không đụng code chung: `split_max_words` chia đúng cụm Tây Ban Nha (thử 4 câu, "¿" dính đầu cụm không sao).
+- Bẫy: (a) heredoc bash có dấu nháy đơn trong tiếng Anh (Ma'am, I've) làm lệnh lỗi "unexpected EOF" → ghi file Python bằng công cụ Write; (b) "Ma'am/Sir" → "Señora/Señor" là chỗ DUY NHẤT tiếng Tây Ban Nha khác theo giới (dùng "usted" nên các câu còn lại trung tính); (c) tên dự án Studio bị làm thành slug (`2311_X0115b-Spanish-Check-hanh-ly-day-chuyen-8586`), tên hiển thị giữ nguyên.
+- Kết quả: `kiem-tra` 0 lỗi (10 cảnh báo tên không chữ thường là chủ ý); nhập Studio (loại `check-hanh-ly-cong-quet-spanish-0244`, 14 cảnh, 28 trường, 10 biến thể). Gen: CHƯA; kịch bản cảnh 1/3/5/6 và cổ trống vẫn CHỜ KIỂM CHỨNG như bản Ả Rập. Câu Tây Ban Nha chưa có người bản ngữ soát.
+
+## 23/11/2026 · check-hanh-ly-cong-quet-spanish (bản đổi hook 10 hook: đổi cảnh 1)
+- Yêu cầu: 10 hook để so (H0 đối chứng, thử thách, câu hỏi, shock, số liệu, storytelling, POV, nỗi sợ, đếm ngược, tò mò), mỗi hook có cảnh, chữ trên hình, âm thanh riêng.
+- Cách dựng: hook khác góc máy (cận mặt, POV, hình mờ) mà cảnh 2 nối từ khung cuối cảnh 1 → KHÔNG thay clip có lời; mỗi hook là `Mở đầu ảnh/video/dài` qua token (`HK_ANH`, `HK_VIDEO`, `HK_DAI`), clip có lời của cảnh 1 giữ một khung chung (nhân viên đang giơ tay STOP). Cảnh 2-14 giống bản thường từng chữ (đã diff).
+- Quyết định: giữ MỘT nhân vật nữ `NU-20-30-LAT-01` cho cả 10 hook để so hook sạch và vì chữ hook viết "she". Chữ, đóng băng, mờ, đếm ngược, còi/bíp/bước chân/thở đều do code (`hook_fx.py`), vì đoạn Mở đầu của engine vốn ép "only quiet ambience" và Muse không làm đúng số hồi còi.
+- Bẫy: (a) phủ đỏ cả khung trông như filter và nhuộm mặt → đổi thành viền đỏ từ mép vào, giữa khung trong suốt; (b) `freezeframes` cần 2 đầu vào (split trước) và phải đặt SAU lớp đỏ, nếu không đèn vẫn nháy trên hình đã đóng băng; (c) Studio chạy `python -I` nên `post.py` phải tự thêm thư mục của nó vào `sys.path` để import file cạnh nó; (d) `[NEGATIVE]` chung cấm nhìn ống kính làm hỏng hook nhìn thẳng ống kính → bản hook bỏ khỏi khối chung, cảnh 2-14 vẫn cấm ở dòng Negative của từng cảnh.
+- Kết quả: `kiem-tra` 0 lỗi (10 cảnh báo tên không chữ thường là chủ ý); thử `hook_fx` đủ 10 hook và `post.py` đủ vòng với Whisper trên video có sẵn (giữ nguyên độ dài, phụ đề bắt đầu sau đoạn mở đầu, H1 đóng băng đúng). CHƯA nhập Studio, CHƯA gen Muse: hình từng hook CHỜ KIỂM CHỨNG.
+- Sửa cùng ngày: người dùng đưa 10 mã nam + 10 mã nữ → 20 biến thể, mỗi nhân vật một hook theo thứ tự danh sách (thay quyết định một nhân vật ở trên). Tên về đúng form `Spanish_<mã>_<BOT>` nên "Ghép thêm video" khớp được theo tên; hook lưu ở `HK_MA`. Token hook đổi đại từ theo giới/tuổi, chữ H3/H9 đổi she/he; 14 nhân vật mới mô tả theo `tra-ma.py`, giọng tự đặt. `tao_bien_the.py` thêm `if __name__ == "__main__"` để `tao_hook.py` import lại `make()` mà không ghi đè JSON (đã so md5, bản thường không đổi). `kiem-tra --tai-anh` 0 lỗi, tải được mọi ảnh kho. Bẫy đọc số liệu: hook gắn cứng với nhóm tuổi/BOT nên so hook bị lẫn yếu tố nhân vật. CHƯA nhập Studio, CHƯA gen.
+- Nhập Studio 23/11/2026: dự án "2311_X0115b Spanish Hook" (`2311_X0115b-Spanish-Hook-2d9b`), loại `check-hanh-ly-cong-quet-spanish-hook-f5c3`, 14 cảnh, 33 trường, 20 biến thể đủ H0..H9. CHƯA gen: hình từng hook CHỜ KIỂM CHỨNG.
+
+## 23/11/2026 · e0a5907c-maria-benh-vien (sửa cảnh 1, 3, 6, 7, 9)
+- Yêu cầu: cảnh 1 y tá đầu thẳng nhìn ra trước quầy (Maria đứng sau màn hình máy tính); cảnh 3 đổi lời "Boring? Your English is terrible! Go home! Your child's vaccination isn't today!" giọng arrogant, contemptuous, harsh, dismissive; cảnh 6 giữ khung cảnh 5; cảnh 7 vừa nói vừa đưa điện thoại ra trước; cảnh 9 Maria vừa đi vừa nhìn màn hình, nền chuyển động hợp lý.
+- Làm (`cong-cu/tao_kich_ban.py`, `tao_bien_the.py`, sinh lại 2 kịch bản + 2 JSON): N1 đầu thẳng (cả goc và hook); lượt 3 goc đổi lời/emo/dịch TBN; cảnh 6 thành F2 nối khung cuối cảnh 5 (bạn một tay trên vai, tay kia giơ điện thoại), cảnh 7 F1 ảnh mới (nối bị bỏ vì cảnh 6 đã đổi góc); cảnh 9 thêm cờ `walk`: khoá camera "lùi theo" + khối "WALKING OVERRIDE" cuối prompt video (thay luật máy tĩnh/nền đứng yên) + NEGATIVE nền đóng băng, mắt rời màn hình.
+- Bẫy: cảnh đi bộ mâu thuẫn với STYLE LOCK/SET LOCK/VIDEO SUFFIX/NEGATIVE chung (máy tĩnh, nền không chuyển động) nên phải có khối override ghi rõ "thay thế" như NECKLACE OVERRIDE; heredoc bash có nháy đơn → ghi script sửa bằng Write; python hệ thống thiếu numpy, kiểm tra dùng `.venv/Scripts/python.exe`.
+- Kết quả: `kiem-tra` 0 lỗi (goc 1 cảnh báo, hook 0). CHƯA nhập lại Studio, CHƯA gen: ánh nhìn thẳng cảnh 1, khung F2 cảnh 6 và cảnh đi bộ cảnh 9 CHỜ KIỂM CHỨNG. Cảnh 2-4 y tá vẫn quay sang phải (chưa đồng bộ với cảnh 1 đầu thẳng).
+- Đồng bộ cùng ngày: cảnh 2 (M1, Maria) và cảnh 3 (N2, y tá) cũng đầu thẳng nhìn thẳng ra trước như cảnh 1 (cả goc và hook; cảnh 4 vốn nhìn xuống). Cảnh 12-14 (N3, M3, N4) vẫn quay sang phải/trái. Chưa gen, CHỜ KIỂM CHỨNG.
+- Nhập Studio 23/11/2026 (bản sửa cảnh 1-3-6-7-9 + đầu thẳng cảnh 2-3): loại `Maria-benh-vien-sua-canh-1-3-6-7-9-637f` (14 cảnh, 28 trường), dự án `Maria-benh-vien-v2-d6df`, biến thể `maria-goc-01` đang gen thử (hàng đợi 75813cba). Dự án cũ `Maria-benh-vien-b989` giữ nguyên. Kết quả hình cảnh 1/6/7/9: CHỜ KIỂM CHỨNG.
+- Sửa cùng ngày (Maria bệnh viện): cập nhật TẠI CHỖ dự án gốc `Maria-benh-vien-b989` thay vì tạo dự án mới: `PUT /api/types/<loại>` {script} + `PUT /api/projects/<id>` {variants} (chỉ đổi LUOT) rồi gen lại; đã xoá dự án/loại v2 do chính mình tạo. BẪY NẶNG: `POST /api/queue/redo {from:1}` XOÁ file mọi cảnh (scene*_ , raw, final) của biến thể; muốn giữ cảnh không sửa phải redo từng cảnh bằng `{from:N, only:true}` (chỉ cảnh sửa: 1,2,3,6,7,9), KHÔNG redo from 1. Lần này đã lỡ redo from 1 nên mất 14 clip cũ, phải gen lại hết. Cảnh 7 và cảnh sau cảnh sửa nối khung cuối nhau thì kiểm `redo_chain_note`.
+
+## 23/11/2026 · maria-10-hoan-canh (10 biến thể từ brief docx)
+- Yêu cầu: file `10_bien_the_Maria_Aiva_AI_production_brief_v2.docx` (13 lượt, 10 hoàn cảnh); chọn khung 14 lượt hiện tại + tên app Talka AI.
+- Làm: thể loại mới `SAMPLE/maria-10-hoan-canh/` (một `tao_kich_ban.py`, token người đối thoại X và 5 token địa điểm NEN_X/NEN_M/NEN_B/NEN_C/GOC_D, `NGUOI_MARIA_D` cho cảnh D), 10 biến thể, post.py/config chép từ e0a5907c; lượt 5 của brief tách ra lượt 5-7, lượt 10-11 = lời gốc video mẫu.
+- Bẫy: docx không có python-docx → đọc thẳng `word/document.xml`; dài > 30k ký tự phải đọc tới hết (BT10 nằm cuối); brief ghi "Aiva AI" nhưng người dùng chọn Talka AI; brief 13 lượt ≠ khung 14 lượt nên phải ghi rõ cách tách trong README.
+- Kết quả: `kiem-tra --tai-anh` 0 lỗi, 0 cảnh báo (tải được mọi ảnh kho); nhập Studio loại "Maria 10 hoan canh (Talka AI)", dự án "Maria 10 hoan canh". CHƯA gen: CHỜ KIỂM CHỨNG.
+- Phân vai 23/11/2026: chính = Latin, phụ = Âu Mỹ da trắng; đổi X của bt01/02/06/07/10 sang mã kho 'fair skin', xoá dự án+loại cũ (chưa gen) và nhập lại.
+
+## 23/11/2026 · maria-10-hoan-canh-india + maria-10-hoan-canh-latin (20 biến thể nam/nữ) · loai: bien-the
+- Yêu cầu: từ 10 hoàn cảnh của maria-10-hoan-canh làm bộ India (5 nam + 5 nữ, một tên nam, một tên nữ, mọi câu Tây Ban Nha → Hindi) và bộ Latin (5 nam + 5 nữ, tên nam Mexico); tất cả địu bé như video gốc, nhân vật lấy từ kho, đổi trang phục theo insight.
+- Làm: hai thể loại anh em `SAMPLE/maria-10-hoan-canh-india/` (Arjun/Priya, Hindi) và `-latin/` (Miguel/Maria); lõi chung `maria-10-hoan-canh/cong-cu/nam_nu_chung.py` import bảng góc + 10 biến thể gốc, đổi "Maria"/her/she thành token TEN_MARIA + HE/HIS/HIM, mặt từ kho, trang phục theo hoàn cảnh, bạn cùng giới. 5 hoàn cảnh nam: tamales, hiệu thuốc, xe buýt, chủ nhà, xe kem; 5 nữ: dọn nhà, siêu thị, cổng trường, phòng khám, nhà thờ. India: loại hậu kỳ mới `maria-10-hoan-canh-india` (Nirmala UI + shaping complex); Latin dùng lại `maria-10-hoan-canh`.
+- Bẫy: heredoc python viết "" trong chuỗi thường thành ký tự backspace () → regex sai, địu bé còn "her baby" ở biến thể nam: phải ghi file bằng Write/raw string; "behind her" phải thành "behind him" (đại từ tân ngữ), không chỉ his; python hệ thống thiếu numpy → kiểm tra bằng venv tạm (numpy pillow requests opencv-python-headless pydantic fastapi).
+- Kết quả: `kiem-tra` cả hai 0 lỗi, 0 cảnh báo; 36 mã kho đều có ảnh. CHƯA nhập Studio, CHƯA gen: mặt nam địu bé, Muse nói Hindi, phụ đề Devanagari CHỜ KIỂM CHỨNG. Áp dụng chung?: CÓ cho việc đổi giới tính nhân vật chính qua token HE/HIS/HIM (nam_nu_chung.py).
+- Chạy cả 10 biến thể maria-10-hoan-canh (dự án Maria-10-hoan-canh-c0ed) 23/11/2026: đã thêm hàng đợi + bắt đầu; kết quả CHỜ KIỂM CHỨNG.
+- Nhập Studio 23/11/2026: dự án `Maria-10-hoan-canh-INDIA-nam-nu-7373` (loại `...-INDIA-nam-nu-Talka-AI-2497`) và `Maria-10-hoan-canh-LATIN-nam-nu-ef56` (loại `...-LATIN-...-0b1d`), 10 biến thể mỗi dự án, 14 cảnh. Chạy thử `bt01-sap-tamales-in-nam-arjun` (hàng đợi b79efc81); Latin chưa gen. Kết quả hình/giọng Hindi: CHỜ KIỂM CHỨNG.
+
+## 23/11/2026 · f367a5ff-canh-sat-chan-xe-tai (sửa tại chỗ sau góp ý xem thử bien-the-01-goc)
+- Hiện tượng (người dùng): cảnh 7 thừa tiếng "license" ở đầu clip; cảnh 9 cảnh sát phải xem giấy ~1 s rồi mới nói; cảnh 10 hai người cười thành tiếng, lời thoại không bắt đầu ngay, tài xế nói ngắt quãng; cảnh 11 cảnh sát nhìn điện thoại thay vì nhìn tài xế.
+- Nguyên nhân/giả thiết: cảnh 7 hành động gắn "đúng chữ license" khiến Muse đọc thêm chữ đó trước câu; cảnh 9 chưa có đoạn không lời; cảnh 10 DELIVERY ghi "a modest laugh"; cảnh 11 EYE LINE ghi cảnh sát nhìn điện thoại.
+- Cách sửa (tao_kich_ban.py, cập nhật cả hai loại dự án qua PUT /api/types): cảnh 7 bỏ mốc theo chữ, "first sound is the first word, license spoken exactly once"; cảnh 9 thêm `Mở đầu video` im lặng (cảnh sát xem giấy) + `Mở đầu dài: 1.0`; cảnh 10 "speech starts at the very first frame, one continuous flow, closed-lip smile, no laughing out loud"; cảnh 11 cảnh sát nhìn mặt tài xế cả clip, không nhìn điện thoại. Biến thể không đổi.
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo; gen lại: CHỜ KIỂM CHỨNG. Riêng thể loại; mẹo "đừng gắn hành động vào chữ cụ thể trong câu, dễ bị đọc thừa" chờ xác nhận mới chưng cất.
+
+- 23/11/2026 (X0130): người dùng sửa hướng: biến thể nam/nữ India + Latin phải GIỮ ĐÚNG kịch bản bệnh viện gốc (e0a5907c-maria-benh-vien, khoá goc), chỉ thay nhân vật (không dùng 10 hoàn cảnh). Dựng lại: SAMPLE/e0a5907c-maria-benh-vien-{india,latin} (lõi nam_nu_benh_vien.py, đại từ qua token HE/HIS/HIM/NOUN). Nhập Studio tên chứa X0130; chạy thử bv01-in-nam-arjun. CHỜ KIỂM CHỨNG. Đính chính: maria-10-hoan-canh-{india,latin} KHÔNG sai, là dự án độc lập (đổi 10 bối cảnh, cùng cốt truyện); e0a5907c-maria-benh-vien-{india,latin} là dự án riêng (giữ cốt truyện bệnh viện, đổi nhân vật).
+
+## 23/11/2026 · maria-10-hoan-canh · cảnh 12-14 đổi quần áo (gặp lại sau này)
+- Yêu cầu (người dùng): cảnh 12, 13, 14 phải ĐỔI quần áo của mọi nhân vật có mặt vì là lần gặp lại sau này (trước đó chỉ bt04 thêm cardigan, còn lại giữ nguyên áo).
+- Làm: `tao_bien_the.py` thêm bảng `X_D` (áo X ngày sau) và `MARIA_D` (áo Maria + áo bé), ghi token mới `NGUOI_X_D`, đè `NGUOI_MARIA_D`; `tao_kich_ban.py`: góc X3/X4 dùng `NGUOI_X_D`, CHAR LOCK thêm khối "OUTFIT CHANGE" (cảnh 12-14 là ngày sau, không mặc lại đồ cảnh 1-11), NEGATIVE đổi "outfit changing" -> "outfit changing inside a clip", cụm "same place and time" -> "same place, on a later day"; bỏ "same uniform/same morning" ở GOC_D bt07, bt09, bt04. Bạn và robot không có mặt ở cảnh 12-14 nên giữ nguyên.
+- Cập nhật Studio tại chỗ (PUT loại + dự án, token mới), `queue/redo {from:12}` cho cả 10 biến thể: giữ nguyên cảnh 1-11 (file scene1-11 còn), chỉ gen lại 12-14.
+- Kết quả: `kiem-tra` 0 lỗi 0 cảnh báo; gen lại CHỜ KIỂM CHỨNG (xem mặt có giữ nguyên khi đổi áo, bé có đổi áo không). Hai thể loại anh em india/latin (nam_nu_chung.py) CHƯA cập nhật theo: vẫn dùng áo cũ ở cảnh 12-14 và thiếu token NGUOI_X_D, cần sửa trước khi nhập/gen.
+- 24/11/2026 · maria-10-hoan-canh · áo cảnh 12-14 đợt 2: người dùng muốn khác hẳn về màu/kiểu (đợt 1 còn vài chỗ gần áo cũ: blouse trắng bt06, áo vest bt07, khăn kem bt09). Đổi bảng X_D/MARIA_D sang màu tương phản mạnh (đỏ, đen, xanh lá đậm, vàng, cam, burgundy...), chạy trên dự án có sẵn Maria-10-hoan-canh-c0ed, chỉ `redo from:12` (giữ cảnh 1-11). Kết quả: CHỜ KIỂM CHỨNG.
+- 24/11/2026: theo yêu cầu người dùng, đưa cả 20 biến thể `2311_X0115b-Spanish-Hook-2d9b` vào lượt chạy (giữ 8 luồng, xếp sau 22 video đang chờ của Maria 10 hoàn cảnh và X0130). Lúc ghi chưa có video hook nào bắt đầu, hình từng hook vẫn CHỜ KIỂM CHỨNG.
+
+## 24/11/2026 · 2311_X0115A Arabic hành lý dây chuyền_003 (sai người nói cảnh 3, cảnh 4)
+- Người dùng báo: cảnh 3 câu "Are you wearing any jewelry?" bị gen thành của hành khách; cảnh 4 hành khách thiếu câu "I forgot to take it off".
+- Đo cả 10 video: Whisper nghe ĐỦ cả hai câu ở mọi clip và trong final, cao độ câu hỏi khớp giọng nhân viên → lỗi là KHẨU HÌNH (tiếng đúng, miệng sai người), không phải mất tiếng. Đo mở môi bằng FaceMesh (cắt nửa khung, phóng to 2,5 lần): cảnh 3 hành khách mấp máy ở NU-30-45-IND-01 (rõ), NAM-20-30-IND-02, NU-20-30-IND-02, NAM-30-45-IND-01, NAM-30-45-IND-03 (nghi); cảnh 4 nhân viên mấp máy câu 2 ở NAM-20-30-IND-02, NAM-30-45-IND-01, NAM-30-45-IND-03, lúc hành khách đang cúi nhìn dây chuyền. Số đo nhiễu (nhân viên im vẫn ~3-6), nên ca biên được tính là nghi và gen lại.
+- Nguyên nhân trong prompt: cảnh 4 bảo hành khách "looks down at it" ngay trước câu 2 (môi khuất); lượt 2 câu không nói rõ CẢ HAI câu của ai.
+- Sửa `cong-cu/tao_kich_ban.py` (Arab và Spanish): SPEAKER CHECK cảnh 3, 4 + Negative riêng (`NEG_EXTRA`); cảnh 4 chỉ liếc dây rồi ngẩng lên trước câu 2. Chép kịch bản mới vào thể loại Studio `check-hanh-ly-cong-quet-arab-aaa4`, `check-hanh-ly-cong-quet-spanish-0244`, `check-hanh-ly-cong-quet-spanish-hook-f5c3` (diff: chỉ cảnh 3, 4 đổi).
+- Gen lại (redo "chỉ cảnh 3", tự xoá thêm cảnh 4 để cảnh 4 nối từ cảnh 3 mới): cảnh 3+4 cho NAM-20-30-IND-02, NAM-30-45-IND-01, NAM-30-45-IND-03; chỉ cảnh 3 cho NU-20-30-IND-02, NU-30-45-IND-01 (chỗ nối 3→4 có thể khựng). Clip cũ sao lưu ở scratchpad. Đang chờ luồng sau ~40 video khác; CHƯA kiểm kết quả mới.
+- Spanish Check (8586) đã gen xong 10 video bằng prompt cũ: có thể cùng lỗi, chưa đo.- Đo tiếp Spanish Check (8586, 10 video gen bằng prompt cũ): Whisper nghe đủ hai câu ở 10/10; cao độ khớp đúng người ở bản nữ/trẻ em. Khẩu hình: cảnh 3 hành khách mấp máy ở NAM-20-30-LAT-01, NAM-30-45-LAT-01, NAM-5-10-LAT-01, NU-5-10-LAT-01, NU-5-10-LAT-02; cảnh 4 nhân viên mấp máy câu 2 ở NAM-20-30-LAT-01, NAM-30-45-LAT-01, NAM-5-10-LAT-01; NU-20-30-LAT-01 cúi nhìn dây chuyền suốt câu 2 (xem ảnh, đúng lỗi "thiếu câu"); NU-20-30-LAT-02 mặt hành khách gần như quay lưng, miệng nhân viên hé lúc câu 2 (nghi). Bình thường: NAM-20-30-LAT-02, NAM-5-10-LAT-02, NU-30-45-LAT-01. CHƯA gen lại, chờ người dùng đồng ý.
+
+
+## 24/11/2026 · 2311_X0115b Spanish Hook (2d9b): soát hook cảnh 1-2, chưa sửa
+- Xem 10 khung/video (hook + cảnh 1 + cảnh 2) từ final.mp4 cả 20 video. Cảnh 1 (phần thoại) và cảnh 2 đều đúng bố cục: nhân viên nam TRÁI, hành khách PHẢI, cổng giữa.
+- Lỗi nặng tập trung ở đoạn hook gen riêng (HK_ANH/HK_VIDEO): prompt "chỉ một người trong khung" (H2 cận mặt, H5 nhìn ống kính) bị Muse tự thêm NỮ hải quan đồng phục xanh đen đứng bên PHẢI (4/4 video H2, H5) → sai người, sai phía so với cảnh 1-2. H4 (cổng mờ, không người) ra hai người mờ đứng ngược phía, không có đèn đỏ. H6 (POV) lẫn người lạ hoặc thấy lưng hành khách như người lớn + nhân viên khác mặt.
+- Lỗi phụ: túi trong hook khác cảnh 1 (ba lô / túi đen thay túi nâu đeo chéo), hook H1 nhân viên đứng TRONG lối cổng, H3 né người quá đà. H7, H8, H9 ổn.
+- Bài học: hook "một mình" vẫn cần câu cấm thẳng "no second person, no other officer, no female officer" và nói rõ phía của từng người khi có hai người; nên mô tả lại túi (DAO_TUI) trong HK_ANH.
+- 25/11/2026 · sửa 8 hook lỗi nặng (người dùng duyệt): `cong-cu/tao_hook.py` thêm KHONG_AI_KHAC (H2, H5: cấm người thứ hai / nữ hải quan, nói rõ ảnh nhân viên không dùng trong khung này), KHONG_NGUOI (H4: khung không người, đèn đỏ rõ, bỏ câu "giữ mặt theo ảnh tham chiếu" vốn kéo người vào khung), H6 cấm người trong POV + tầm mắt/tay trẻ em; bỏ câu "trẻ thấp hơn nhân viên" ở hook một người. Kịch bản .txt không đổi, chỉ HK_ANH/HK_VIDEO của 8 biến thể (ghi thẳng vào project json, sao lưu ở scratchpad).
+- Cách gen lại CHỈ đoạn hook mà giữ clip thoại: xoá `scene1_pre_*`, `scene1_cut.mp4`, `scene1_cut.mp4.pre` (giữ `scene1_clip.mp4`, `scene1_start.png`), rồi `queue/redo {from: 99, only: true}` (chỉ xoá raw/final/scenes.json). Engine cắt lại cảnh 1 từ clip cũ và ghép hook mới; khung cuối cảnh 1 không đổi nên cảnh 2 nối như cũ. Kết quả: CHỜ KIỂM CHỨNG.
+- 25/11/2026 · kết quả lần 1 sửa hook: ĐẠT 5/8 (NAM-30-45-LAT-05, NU-30-45-LAT-05 cổng trống; NAM-5-10-LAT-06, NU-5-10-LAT-06 chỉ còn bé, nhưng bé nhắm mắt thay vì nhìn ống kính; NAM-5-10-LAT-07 POV đúng). CHƯA ĐẠT 3/8 (NAM-20-30-LAT-02, NU-20-30-LAT-02, NU-5-10-LAT-07): ẢNH khung đầu sạch nhưng ở bước VIDEO Muse vẫn cho nữ nhân viên áo xanh đen đi vào giữa clip và kéo máy ra. Bài học: câu cấm phải có cả trong prompt VIDEO, đặt ĐẦU phần hành động, cấm kéo máy ra; hook POV cần câu riêng ("chỉ thấy tay và tay áo, không bao giờ nhìn từ ngoài vào"), không dùng câu "chỉ có <người>" vì dễ kéo sang góc nhìn ngoài. Đã thêm CAM_DAU / CAM_DAU_POV vào tao_hook.py và gen lại clip hook của 3 video (giữ ảnh khung đầu). Kết quả lần 2: CHỜ KIỂM CHỨNG.
+- 25/11/2026 · kết quả lần 2 (CAM_DAU / CAM_DAU_POV trong prompt video): ĐẠT cả 3 (NAM-20-30-LAT-02, NU-20-30-LAT-02 chỉ còn cận mặt, không người vào, máy không kéo ra; NU-5-10-LAT-07 POV giữ nguyên, chỉ thấy tay và tay áo). Tổng: 8/8 hook lỗi nặng đã sạch. Còn lại: bé ở hook H5 (NAM-5-10-LAT-06, NU-5-10-LAT-06) nhắm mắt thay vì nhìn ống kính; 8 lỗi nhẹ (túi/ba lô khác cảnh 1, nhân viên đứng trong lối cổng, né quá đà) chưa sửa.
+
+## 25/11/2026 · X0141 A/B/C (diễn giả nữ Ấn Độ, lời Hindi, 18 biến thể từ CSV) · loai: bien-the
+- Yêu cầu: CSV "X0141 ABC_Speaker_Biến thể 25_11" (3 nhóm × 6: A giữ nhân vật đổi trang phục, B đổi diễn giả, C diễn giả cực xinh), tải ảnh Drive, 3 file biến thể tên nhóm X0141A/B/C, gắn logo Learning 003 (ni003 logo.png + logo bay.mov + Tutorial 003 EN + outtro), app Talka AI, nhập Studio và chạy luôn.
+- Làm: dùng lại đúng loại X0105 Hindi (`San-khau-the-tu-vung-...-X0105-Hindi-83a7`, lời CSV trùng từng chữ với bản nữ của X0105, đã gồm sửa dính người cảnh 3-6 + cân màu). `cong-cu/tai_anh_x0141.py` + `tao_bien_the_x0141.py` → `BIEN-THE-X0141{A,B,C}-HINDI-6.json`; tên biến thể `X0141A_Speaker HINDI Nữ_01…06`; ảnh phông xanh toàn thân → refs.NGUOI_HOC; điện thoại cảnh 6 = robot Talka AI (NGUOI_DT). Mô tả CSV chỉ dùng lấy tuổi + vật cầm (sách mỏng bt7/13, bút bt17); phần mặt/tóc/áo để ảnh quyết định.
+- Studio: 3 dự án `X0141A-c4e0`, `X0141B-0b59`, `X0141C-1a5f` (6 biến thể mỗi dự án, branding Learning 003, logo_text Talka AI), cả 18 đã vào hàng đợi và đang chạy (song song 8). Kết quả hình/giọng: CHỜ KIỂM CHỨNG.
+- Bẫy: CSV mới đặt cột nhóm ở cột 0 nên STT ở cột 1 (khác các CSV cũ); tên file CSV nói "20 biến thể" nhưng chỉ có 18 dòng. Không phải mọi mô tả "tay trên ngực / chắp tay" đều đưa vào được vì khung cảnh thường cố định tay phải cầm vật.
+
+## 25/11/2026 · X0141 TEST bài học (P1 hook / P2 thẻ), bản win = X0071 (2)
+- Bản win (Facebook reel, cần đăng nhập nên không tải được) = `NHIPTY/1711/X0057+X0071/X0071 Split screen HINDI_003 (2).mp4` (81,9 s; (1) 84 s, (3) 75,6 s). Nhân vật = `anh/hindi/bien-the-17.webp` (nữ 49, bob bạc, vest xám váy chữ A). Cuối video ~22 s là robot + màn hình app + thẻ Google Play = clip outro/tutorial CÓ SẴN, không đổi được → không dùng làm biến test.
+- Yêu cầu: 2 bản × 6 biến thể, giữ nhân vật win; P1 đổi bài học ở phần 1, P2 đổi ở phần 2. `cong-cu/tao_bien_the_x0141_test.py` → `BIEN-THE-X0141-TEST-P1-HOOK-6.json` (6 hook: Thank you/Welcome, How's it going, What do you do, What's your name, Where are you from, Congratulations; mỗi hook kèm 3 câu đáp sai kiểu Ấn-Anh bị gạch) và `BIEN-THE-X0141-TEST-P2-THE-6.json` (6 bộ 5 thẻ: Visa, Work, Health, Shopping, Food-Drink, Airport). Cùng khung X0105 Hindi (loại `...X0105-Hindi-83a7`), điện thoại cảnh 6 = robot Talka AI.
+- Bẫy: lượt DAY = ~8 từ khung + Hindi + 2 × English, nên Hindi + 2×English ≤ 12 mới ≤ 20 từ/lượt; đã rút thẻ cho khớp. `kiem-tra --tai-anh`: 0 lỗi (chỉ cảnh báo tên biến thể có chữ hoa). CHƯA nhập Studio, CHƯA gen: các câu đáp sai kiểu "Mention not", "Myself Priya" và bộ thẻ CHỜ NGƯỜI DÙNG DUYỆT.
+
+## 25/11/2026 · san-khau (mọi biến thể tiệc): mic đeo tai + cái bấm slide còn trong cảnh tiệc
+- Hiện tượng (người dùng hỏi, đo trên X0141A): cảnh tiệc (cảnh 2) vẫn đeo mic tai, tay phải cầm cái bấm slide; ly rượu đã sạch từ cảnh 3 (đã fix trước đó: cảnh 3 lấy khung đầu từ cảnh 1 + negative ly/khách).
+- Nguyên nhân: CHAR LOCK chèn {{DAO_HOC}} (mic + clicker của sân khấu) vào MỌI cảnh kể cả tiệc; lời "RECEPTION CLIP ONLY" mới chỉ miễn EYE LINE, không miễn đồ cầm.
+- Sửa: câu override ngay sau "RECEPTION CLIP ONLY:" (không mic/tai nghe/clicker, tay phải trống, chỉ ly flute tay trái) + câu "no microphone" trong Prompt ảnh cảnh 2 + negative cảnh 2; vá 15 kịch bản (SAMPLE san-khau/x0071/X0104/X0105 + userdata types); 4 file 8eecbce1 (khung khác) KHÔNG vá. PUT /api/types cho loại X0105-83a7, redo cảnh 2 (from 2, only) cho 8 video X0141 đã xong (cảnh 3 độc lập vì lấy khung từ cảnh 1). Kết quả: CHỜ KIỂM CHỨNG.
+- Chưa làm: video X0141 đang chạy (có thể đã qua cảnh 2), 40 video X0104/X0105 đã xong trước đó, loại X0104 trong Studio chưa PUT.
+
+## 2025-11-25 — X0142A/B (test bài học dựa video win X0071) + X0030 phân tích + X0154 A/B/C
+- X0142A/B: dự án Studio đã đổi tên từ "X0141-TEST-P1/P2" (id giữ nguyên), 12 video xếp hàng. A = đổi bài học ở phần 1 (6 hook), B = đổi ở phần 2 (6 bộ thẻ), giữ nhân vật win (bien-the-17), outro/tutorial không đổi được.
+- X0030 (check hành lý dây chuyền): bản win `_04` = mẹ địu bé, "visiting my husband". Thiết kế A/B song song 3 camp, mỗi lần đổi 1 yếu tố.
+- X0154 (loại `QUET-AN-NINH-CO-THE---DAY-CHUYEN-c421`, logo Learning 003, 18 video, 6 mẹ/nhóm): A = có bé + husband (đối chứng); B = cùng 6 mẹ KHÔNG bé + husband (chỉ bỏ bé); C = có bé + "brother" (chỉ đổi husband→brother). Ảnh do người dùng tự gen bằng Muse theo prompt ngắn chung chung (tuổi "20s/30s"), tải từ CSV bằng `tai_anh_x0154.py` -> `anh-x0154/me-NN-co-be|khong-be.webp` (A và C dùng chung ảnh có bé). Tuổi trong lời thoại (25,32,28,38,35,26) chỉ để câu "I have N" khớp, ảnh không cần đúng tuổi cụ thể. Builder `tao_bien_the_x0154.py`; kiểm tra 0 lỗi. Dự án X0154A-5ed8 / B-29f1 / C-24a6. Kết quả: CHỜ CHẠY XONG.
+- Bài học kỹ thuật: Muse gen ảnh cần API key trong môi trường của Claude (không có) -> để người dùng gen; prompt nhóm 6 người nên liệt kê từng người 1 dòng, ngắn.
+
+## 26/11/2026 — Speaker: KHOÁ GÓC CAM phần 2 + LOGO/TÊN APP trên điện thoại diễn giả (áp dụng MỌI dự án speaker)
+- Công cụ chung: `SAMPLE/_chung/speaker-chung.py` (`kich-ban --ap-dung` vá kịch bản; `du-an --ap-dung` vá biến thể theo thương hiệu từng dự án). Chạy thử = bỏ `--ap-dung`.
+- LỖI 1 (người xem/learner bên phải lúc xa lúc gần ở call chia đôi): phần 2 dùng `noi: cat` -> engine (`split.py`) KHÔNG khoá camera, KHÔNG đo phóng/đổi cỡ, KHÔNG căn khung cho clip nói/nghe (chỉ nhánh `chain` mới có `align_to_tail`, `_zoom_of`, `size_dev`); prompt chỉ khoá cỡ cho robot, không khoá cho người học. Sửa 2 tầng: (a) engine: khoá `khoa cam: co` trong [GHEP HAI LOP] (mặc định TẮT, chỉ speaker bật) = mọi clip nói + clip nghe được căn về ảnh gốc `base_<K>`, khoá camera trong clip, gen lại clip Muse phóng/đổi cỡ (biến `cam` = chain hoặc khoa cam); (b) kịch bản: câu FIXED CAMERA ANGLE cho người học + câu giữ cỡ ở khối NGHE HOC + negative (pull-back, đổi góc/độ cao/khoảng cách, nghiêng vào ống kính). ĐÃ vá 23 kịch bản (13 loại dự án + KICH-BAN trong SAMPLE). Engine chỉ có hiệu lực SAU KHI KHỞI ĐỘNG LẠI Studio (kịch bản thì có hiệu lực ngay cho cảnh chưa gen). CHƯA kiểm chứng bằng video chạy thật.
+- LỖI/YÊU CẦU 2: màn hình điện thoại cảnh 6 hiện logo thương hiệu + tên app. Kịch bản dùng `{{TEN_DT}}` (mô tả đầy đủ "logo <app> + chữ <app> dưới logo") + ảnh `refs.NGUOI_DT` = logo của dự án (branding.logo), tên app = branding.logo_text; `DAO_DIENTHOAI` = điện thoại trơn. Dự án chưa bật thương hiệu: TEN_DT = chân dung robot cũ. Dự án MỚI: nhập Studio + gắn thương hiệu rồi `speaker-chung.py du-an --ap-dung`.
+- Lưu ý: khi đổi kịch bản sang dùng token mới ({{TEN_DT}}), mọi biến thể phải có token đó, nếu không prompt bị trống ở chỗ đó. Biến thể trong file BIEN-THE-*.json cũ KHÔNG có TEN_DT: nhập xong phải chạy `du-an`.
+- Dọn: 11 dự án trùng tên do mình tạo lặp khi nhập lại (2611_X0141A/B/C, bản X0142A/B/C và X0143 cũ, Fix policy cũ) đã xoá khỏi Studio (`DELETE /api/projects/<id>` xoá file; `GET /api/projects` ở bản này trả danh sách rỗng -> liệt kê bằng thư mục userdata/studio/projects).
+
+## 26/11/2026 — X0155 A/B/C/D × 2 app (speaker nữ già/trẻ, ES/PT/EN/AR) — 7 dự án
+- Nguồn: `LuoTool/Sheet biến thể/X0155 ABCD_2 app.xlsx`, 2 sheet: X0155_003 (nhóm A Mexico/Spanish, B Brazil/Portuguese, C Mỹ-Anh-Canada/English, D Ả Rập trẻ 10 người/Arabic) và X0155_005 (A,B,C). Mỗi sheet có nhân vật + kịch bản từng nhóm (cuối sheet, "Kịch bản <ngôn ngữ> (<nhóm>_<app>)"). Kịch bản lấy NGUYÊN VĂN từ sheet (không dùng lời dựng sẵn trong tao_bien_the_csv.py): hook, 3 câu sai (gạch), "trước đây… / nhưng rồi… <app>" (tách 2 lượt; Ả Rập tách ở "، لكن"), "3 tuần", "quên khoá học đắt… mới thấy" (lượt 6, chữ làm mốc giơ điện thoại: Mira / Olha só / Take a look / شاهد بنفسك), 5 vòng thẻ. Dòng "Voice-over: Baixe o Talka AI…" (chỉ có ở PT) là outro, KHÔNG gen.
+- Builder `cong-cu/tao_bien_the_x0155.py` (`--tai-anh` tải 46 ảnh vào `anh/x0155/<app>-<nhóm>-NN`); ghi `BIEN-THE-X0155<nhóm>-<NN>-<app>-<n>.json`. Kịch bản loại dự án đa ngôn ngữ `KICH-BAN-SAN-KHAU-DA-NGON-NGU.txt` = X0105 (đã có khoá cam + điện thoại logo) nhưng câu "mời lặp theo" dùng {{NGON_NGU}} thay vì cứng chữ Hindi. Studio: loại `…da-ngon-ngu-X0155-3200`.
+- 003 = Talka AI (Learning 003, robot gia sư cũ, giọng nam trầm); 005 = Aiva AI (Learning 005, robot Aiva + giọng nữ trầm như dự án Aiva trước). Cả hai: không ghép Tutorial (ô `intro` để trống), có logo cố định, logo bay, outro; điện thoại hiện logo đúng app; `ignoring any book/folder/pen held in the reference photo` vì ảnh tham chiếu cầm sách/tài liệu.
+- Tên dự án: `<mã>_Speaker <AR|ES|PT|EN> nữ già|nữ trẻ_<app>` (chỉ X0155D_003 là "nữ trẻ"); tên video thêm `_<STT>`.
+- Kết quả: kiem-tra 0 lỗi (chỉ cảnh báo kiểu đặt tên); 46 video đã bấm chạy. Kết quả: CHỜ CHẠY XONG, chưa kiểm khoá cam part 2.
+
+## 27/11/2026 · X0172 A/B × 2 app (check hành lý dây chuyền 2 phần, khung X0154) · 4 dự án, 24 video
+- Nguồn: CSV `NHIPTY/X0172AB_003 - Sheet1.csv`: 4 nhóm × 6 (X0172A_003 bt1-6, X0172A_005 bt7-12 = Ả Rập nam/nữ 24-70; X0172B_003/005 = Mỹ/Anh/Canada) + lời 2 phần (A: phụ đề Ả Rập, phần 2 nói tiếng Ả Rập; B: toàn tiếng Anh).
+- Làm: kịch bản `KICH-BAN-X0172.txt` = kịch bản loại c421 của X0154 (đã token giới) chỉ đổi `loai: quet-an-ninh-day-chuyen-x0172` + câu giọng phần 2 (câu Ả Rập nói bản ngữ, câu Anh nói chậm như người học) (`cong-cu/tao_kich_ban_x0172.py`, KHÔNG sửa loại c421). Hậu kỳ mới `app/production/types/quet-an-ninh-day-chuyen-x0172/` (shaping complex, dòng dịch, Whisper `small`, ≤ 7 từ/dòng). Biến thể `cong-cu/tao_bien_the_x0172.py` (`--tai-anh` tải 24 ảnh vào `anh-x0172/`).
+- Lời nguyên văn sheet; phần 1 khung cố định 13 cảnh nên gộp lượt 5+6 ("Please take it off. Is this your first time in America?") như X0154; câu robot B "Money? … completely free." 21 từ tách 2 lượt. Câu sai "I am Saudi Arab." / "I am Mexico." = fx wrong (không có lượt nói lại đúng).
+- Nam: đại từ HER/SHE… đổi he/his (như tao_bien_the_40), "Sir"/"سيدي"; dây chuyền mô tả đeo ngoài áo/khăn (ảnh tham chiếu không có dây). Ảnh nền xanh toàn thân, nhiều người cầm sách → NGUOI_HOC dặn bỏ qua đồ cầm, nền và tư thế ảnh.
+- App: 003 Talka AI (robot `ai-robot-mu-kinh.png`, giọng nam trầm), 005 Aiva AI (`robot-aiva.webp`, giọng nữ trầm); nhóm A robot nói tiếng Ả Rập chuẩn. Thương hiệu: logo + logo bay + outro Learning 003/005, intro (Tutorial) để trống.
+- Studio: loại `QUET-AN-NINH-DAY-CHUYEN---X0172-ba40`; dự án `X0172A_003-c010`, `X0172A_005-b545`, `X0172B_003-66f0`, `X0172B_005-54bb`; kiem-tra --tai-anh 0 lỗi; 24 video đã vào hàng đợi. Kết quả hình/giọng/phụ đề Ả Rập: CHỜ KIỂM CHỨNG (chưa thử hậu kỳ trên video thật; nam mặc thawb/hijab đeo dây chuyền, robot nói Ả Rập chưa thấy).
+
+### 2026-11-27 · speaker-tang-4 · phân tích + viết hồ sơ + nhập Studio · loai: phan-tich
+- Hiện tượng: video `Speaker Tầng 4_Mẫu_cắt_21s.mp4` 21,8 s, một diễn giả, 4,41 từ/giây, cắt 4,33 / 8,93 / 14,23 / 19,90 s (5 cỡ cảnh); `danh-gia` chỉ bắt được 2 cú cắt, `ffmpeg select=gt(scene,0.12)` bắt đủ 4. Không tiệc, không chia đôi, không điện thoại.
+- Cách làm: thể loại riêng, cảnh thường 6 cảnh, đổi cỡ cảnh bằng `Prompt ảnh` + `Ảnh bố cục`; hậu kỳ `types/speaker-tang-4/post.py` gói `_chung/hau_ky.py` rồi đổi in hoa sau khi căn giờ (không sửa code chung). Kịch bản một phần KHÔNG được có dòng `===== PHAN` (kiem-tra đòi gen.py + "phan").
+- Kết quả: CHỜ KIỂM CHỨNG (kiem-tra 0 lỗi; post.py chạy trên video mẫu với mốc cảnh đặt tay; chưa gen cảnh nào). Dự án `Speaker-Tang-4---EN-ba73`.
+- Áp dụng chung?: CÓ một phần (đếm cú cắt bằng ffmpeg khi `danh-gia` sót)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · cong-cu · ổ C: đầy làm công cụ phân tích hỏng · loai: studio
+- Hiện tượng: C: còn 0 GB; `settings.json` → `export_dir` trỏ `C:\Users\LuongTD\Downloads\Final Luotool` (15,2 GB).
+- Cách sửa: chuyển sang `D:\Final Luotool` (319 tệp khớp MD5), để junction ở đường dẫn cũ; không đổi cài đặt Studio.
+- Kết quả: ĐẠT (C: trống > 15 GB, đường dẫn cũ vẫn đọc được 319 tệp)
+- Áp dụng chung?: KHÔNG (máy này)
+- Đã chưng cất vào: chưa
+
+## 27/11/2026 — Studio: hậu kỳ lỗi "No space left on device" (ổ C: đầy) · X0172
+- Hiện tượng: branding.py chết ở `Image.open(logo)` với OSError 28; video đã đủ cảnh nhưng lỗi hậu kỳ. Logo nằm trên Google Drive (G:), đọc file cần chỗ cache trên C:.
+- Nguyên nhân chiếm chỗ: cài đặt `export_dir` của Studio đang là Downloads/Final Luotool trên C: (16,3 GB, 319 file); Studio ở D: nên mỗi video xuất là một bản COPY (cùng ổ thì hard link, không tốn thêm).
+- Đã làm (người dùng đồng ý): chuyển thư mục đó sang `D:/Final Luotool (chuyen tu C 27-11)`; `D:/Final Luotool` có sẵn đủ 319 file trùng tên + cỡ nên không gộp. C: trống ~18 GB, video X0172 chạy lại hậu kỳ được.
+- Chưa làm: chưa đổi `export_dir` sang D: (chờ người dùng) -> C: sẽ đầy lại nếu không đổi.
+- Khi lỗi tương tự: kiểm tra dung lượng C: và `GET /api/settings` (export_dir) trước khi nghi kịch bản/logo.
+
+### 2026-11-27 · speaker-tang-4 · chạy thử lần 1 + sửa đổi cỡ cảnh · loai: muse
+- Hiện tượng: lần 1, `scene2_start.png` ra y đại cảnh cảnh 1, clip dán người phóng to đè lên khán giả; cảnh 3 ra toàn thân thay vì ngang đùi. Ba tài khoản Muse hết hạn mức tuần trước khi xong cảnh 1.
+- Nguyên nhân: cảnh có `Prompt ảnh` mới vẫn được gửi kèm `Ảnh bố cục` + khung cuối cảnh trước (cùng nhân vật, cùng token NEN_) → 2/3 ảnh tham chiếu là khung xa; SET LOCK tả cả khán giả nên mọi ảnh bị kéo về đại cảnh.
+- Cách sửa: bỏ `Ảnh bố cục`; mỗi cỡ cảnh một token nền riêng (NEN_XA / NEN_TOAN / NEN_DUI / NEN_NGUC) để engine coi là đổi nền và không gửi khung cũ; SET LOCK chỉ tả vật liệu sân khấu; Prompt ảnh mở đầu bằng khối FRAMING ghi tỉ lệ đầu/vai.
+- Kết quả: ĐẠT (lần 2: cả 5 cỡ cảnh đúng, lời đúng từng chữ). Còn: video 26,5 s so với gốc 21,8 s; mặt trôi nhẹ; sọc áo khác nhau giữa các góc.
+- Áp dụng chung?: CÓ (mọi video đổi cỡ cảnh với một nhân vật)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · speaker-tang-4 · phụ đề cụm <= 3 từ · loai: hau-ky
+- Hiện tượng: `toi_da_tu: 3` (chia trước khi căn giờ) cho cụm 0,05 s và lệch gần 1 s ở cảnh 4.
+- Cách sửa: dùng `cum_tu_theo_phan: {"1": 3}` (căn theo câu rồi chia theo số ký tự).
+- Kết quả: ĐẠT (6/6 câu khớp, cụm đều)
+- Áp dụng chung?: CÓ (phụ đề cụm ngắn)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · speaker-tang-4 · cảnh 5 giơ điện thoại logo Talka AI, cảnh 6 nối khung + chỉ tay · loai: muse
+- Cách làm: khung đầu cảnh 5 đã cầm điện thoại thấp (ảnh logo gửi qua token LOGO_DT, chỉ tới bước vẽ ảnh; không dùng TEN_DT/NGUOI_DT để engine không coi logo là nhân vật), clip giơ lên ngang vai; cảnh 6 không `Prompt ảnh`, `Giữ sau lời: 1`.
+- Kết quả: ĐẠT một phần: chữ "Talka AI" đúng, giữ qua hai cảnh; chỗ nối 5→6 lệch 0 px; chỉ sang phải giữ hơn 1 s sau khi cắt lại từ clip cũ. CHƯA ĐẠT: Muse VẼ LẠI logo (mặt robot, giáp, nền khác ảnh gốc, càng mờ trong video); nền cảnh 5 đổi ở khoảng 0,4-0,5 s đầu (engine không bắt được).
+- Áp dụng chung?: CÓ (`Giữ sau lời` khi có cử chỉ ở từ cuối)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · speaker-tang-4 · giữ màn hình điện thoại giống bản đã duyệt · loai: anh-tham-chieu
+- Hiện tượng: người dùng duyệt màn hình Muse vẽ ở lần chạy 27/11 và muốn các video sau giống như vậy.
+- Cách sửa: cắt đúng vùng màn hình từ `scene5_start.png` làm ảnh tham chiếu `LOGO_DT` (`anh/man-hinh-talka-chuan.png`); mô tả `LOGO_DT` và đoạn PHONE SCREEN dặn chép y ảnh tham chiếu. Chỉ áp dụng dự án này.
+- Kết quả: CHỜ KIỂM CHỨNG (kiem-tra 0 lỗi, chưa gen lượt nào với ảnh mới; Muse vẫn vẽ lại nên không trùng từng điểm ảnh)
+- Áp dụng chung?: chưa rõ (chờ lượt gen xác nhận)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · speaker-tang-4 · gen thử cảnh 5-6 với ảnh màn hình chuẩn · loai: muse
+- Hiện tượng: `scene5_start.png` màn hình giống ảnh chuẩn; nhưng trong video cảnh 5 Muse tự cắt cảnh ở 0,42 s (nền, mặt khác khung đầu; 0,4 s đầu là khung đứng, điện thoại nhoè), máy đẩy mạnh cả 2 lần gen, màn hình sáng gắt và mặt robot khác đi. Cảnh 6 nối khớp, chỉ sang phải đúng.
+- Nguyên nhân (giả thuyết, khớp sổ tay mục 6 dòng 213): SET LOCK tả "stacks of glowing red cubes" còn NEN_NGUC tả một khối đỏ mờ → Muse vẽ lại nền theo chữ ngay đầu clip.
+- Cách sửa đề xuất: cho NEN_NGUC khớp SET LOCK (chồng khối đỏ, đèn chéo). Chưa áp dụng.
+- Kết quả: khung đầu ĐẠT; video CHƯA ĐẠT (kém bản đã duyệt, lưu `userdata/speaker-tang-4-ban-duyet-27-11/`; bản thử lưu `userdata/speaker-tang-4-ban-thu-moi/`)
+- Áp dụng chung?: CÓ (nền từng cỡ cảnh phải khớp SET LOCK)
+- Đã chưng cất vào: chưa
+
+### 2026-11-27 · speaker-tang-4 · 40 biến thể nhân vật 4 ngôn ngữ · loai: kich-ban
+- Cách làm: kịch bản bỏ câu tiếng Anh viết cứng (token TU_NHIN, TOC_DO); sinh `BIEN-THE-SPEAKER-TANG-4-NHAN-VAT.json`; `post.py` ghi đè whisper/font/shaping theo `HAU_KY.ngon_ngu`; phụ đề Ả Rập chèn RLM sau dấu câu (libass mặc định hướng trái-sang-phải nên "!" nằm sai bên).
+- Kết quả: CHỜ KIỂM CHỨNG (kiem-tra --tai-anh 0 lỗi; đốt thử phụ đề 4 ngôn ngữ lên video tiếng Anh: chữ Hindi, Ả Rập nối và đúng hướng; chưa gen biến thể nào, chưa thử căn giờ với tiếng thật)
+- Áp dụng chung?: CÓ (RLM cho phụ đề Ả Rập)
+- Đã chưng cất vào: chưa
+
+### 2026-11-28 · speaker-tang-4 · chạy thử 4 ngôn ngữ + sửa kiểm lời theo ngôn ngữ · loai: studio
+- Hiện tượng: engine đoán ngôn ngữ kiểm lời theo chữ (câu Bồ có dấu → Whisper Tây Ban Nha, câu Tây Ban Nha không dấu → tiếng Anh, Ả Rập → tiếng Anh); tên app "Talka" bị nghe thành "tolke / talcai / toolkit" → mỗi video gen lại cảnh 5 thêm 2 lần; câu Hindi / Ả Rập đếm âm tiết 0-4 → clip 5 s bị cụt; "máy trôi" báo nhầm 9-27% khi nền đo được đứng yên (< 1%).
+- Cách sửa: `types/speaker-tang-4/gen.py` bọc `speech_lang`, `speech_issues`, `spoken_syllables` và `interruptible` (voice_span chạy ở luồng phụ, phải chép cờ), có hiệu lực theo luồng của video thuộc thể loại; tắt `check_camera`; `speed_max` 1,3. Không sửa engine, không khởi động lại Studio. Hàm bọc chỉ cài một lần trong tiến trình Studio: logic muốn sửa nóng phải nằm trong hàm được gán lại mỗi lần chạy.
+- Kết quả: ĐẠT (40 video; lời kiểm lại bằng Whisper small/medium đạt)
+- Áp dụng chung?: CÓ (mọi thể loại đa ngôn ngữ: nên đưa chọn ngôn ngữ theo biến thể vào engine)
+- Đã chưng cất vào: chưa
+
+### 2026-11-28 · speaker-tang-4 · phụ đề Hindi / Ả Rập · loai: hau-ky
+- Hiện tượng: `PP.align` chỉ đọc chữ Latin → câu Hindi / Ả Rập bám mốc vào "AI", phụ đề hiện chớp nhoáng hoặc mất.
+- Cách sửa: post.py rải câu theo độ dài chữ trên khoảng có tiếng của từng cảnh; cỡ chữ 72 / 76; tăng tốc cả video 1,1 lần trước khi đốt chữ.
+- Kết quả: ĐẠT
+- Áp dụng chung?: CÓ (nên thay trong `_chung`)
+- Đã chưng cất vào: chưa
+
+### 2026-11-28 · speaker-tang-4 · 40 video: lỗi Muse và cách viết prompt đã đỡ · loai: muse
+- Hiện tượng (soát hình từng video): khoảng 18/39 video lượt đầu lỗi một hai cảnh: điện thoại biến mất / khuất khi tay kia chỉ; tay chỉ quay vào điện thoại; chữ "TED" trên thảm, chữ trên khối đỏ và màn chiếu; thêm dòng chữ / nút dưới "Talka AI"; Hindi đọc thêm tên app sau câu cuối (câu dặn phát âm tên app nằm trong GIONG nên có ở mọi cảnh).
+- Cách sửa: dặn phát âm chỉ ở cảnh có tên app; tả hai tay theo phía khung hình, mỗi tay một việc, thân giữ giữa khung; thảm "plain ... without any marking", màn chiếu "completely blank"; câu KHẲNG ĐỊNH "under that single name the band continues completely empty" hết dòng chữ thừa ở hầu hết clip, trong khi câu cấm ("no second line, no button") không đỡ; gen lại đúng cảnh lỗi (redo `only` cho cảnh có khung đầu riêng).
+- Kết quả: ĐẠT phần lớn sau 3 lượt gen lại cảnh; lỗi chỉ tay và dòng chữ thừa vẫn ngẫu nhiên, phải soát hình.
+- Áp dụng chung?: CÓ (cảnh cầm đồ + chỉ tay; chữ trên màn hình điện thoại)
+- Đã chưng cất vào: chưa
+
+### 2026-11-28 · speaker-tang-4 · ghép phần 2 (video call) cho 29/40 video · loai: studio
+- Hiện tượng: "Video ghép thêm" khớp trùng tên trước, **phần còn lại ghép theo thứ tự** (`server.py: extra_pairs`) → trỏ thẳng vào thư mục clip tổng sẽ gắn nhầm ngôn ngữ cho biến thể không có clip; tên clip Arabic / Spanish thiếu tiền tố `BOT-`. `/api/extra-run` chạy mọi biến thể cùng lúc, không giới hạn luồng (đọc code, chưa chạy thử).
+- Cách làm: chép clip khớp (mã nhân vật + mã BOT) vào thư mục riêng, đổi tên trùng biến thể; kiểm bằng `/api/extra-preview` (mọi dòng "tên", không file thừa); tạo `body.mp4` = bản hậu kỳ hiện tại để Studio chỉ nối, không chạy lại phụ đề; gọi `/api/post {rebrand}` từng nhóm 2 video. Soát trước khi ghép: ảnh đối chiếu nhân vật phần 1 / phần 2.
+- Kết quả: ĐẠT 29/29 (độ dài = tổng hai phần, khung khớp nguồn, tiếng phần 2 lệch ≤ 42 ms, chênh độ to hai phần -2,6..+2,9 dB; 26 phút). Chưa nghe bằng tai.
+- Lỗi nguồn: clip `Spanish_NAM-30-45-LAT-05` mặt người học đổi sang người khác từ khoảng giây 9 (khung đầu đúng người, nên soát một khung đầu không đủ: phải lấy nhiều khung rải đều).
+- Áp dụng chung?: CÓ (mọi dự án dùng Video ghép thêm)
+- Đã chưng cất vào: chưa
+
+
+### 2026-11-28 · speaker-tang-4 + 6fbf4a4b-ref-noi-chuyen · gen lại clip video call bị đổi mặt, gắn logo/outro · loai: muse
+- Hiện tượng: clip nguồn `Spanish_NAM-30-45-LAT-05` (gen trên máy khác) đúng người ở đầu, từ khoảng giây 9 thành người khác. Biến thể tả "Latino light-skinned man" trong khi ảnh kho là người da sáng nét Âu.
+- Cách sửa: lấy biến thể từ `origin/main` (`git show`), tả đúng ảnh tham chiếu bằng câu khẳng định (nét Âu, mắt xám xanh, tóc nâu nhạt rẽ ngôi, "stay exactly as in the reference photo ... every clip"), gen lại cả video (13 cảnh, 43 phút).
+- Kết quả: ĐẠT (13 cảnh cùng một người, chỉ lệch nhẹ độ rám / tóc ở cảnh 11-12; đủ lời theo Whisper). Kiểm lời cảnh 4 bị bỏ qua vì nhận dạng giọng không phản hồi lúc 3 luồng ghép chạy cùng: phải nghe lại bằng Whisper sau đó.
+- Thương hiệu 40 video: 6-14 phút một video khi chạy 3 luồng (logo bay .mov đọc từ Drive), tổng 101 phút; kiểm độ dài / logo / outro 40/40 đạt.
+- Áp dụng chung?: CÓ (mô tả nhân vật phải khớp ảnh tham chiếu, đặc biệt nét và màu da; soát mặt bằng nhiều khung rải đều)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · speaker-tang-4-aiva · 40 biến thể app Aiva (sinh từ dự án 003) · loai: muse
+- Cách làm: mọi file sinh từ dự án 003 bằng `cong-cu/tao_du_an.py` (type riêng, không sửa 003). Màn hình điện thoại: lượt đầu chỉ đưa logo người dùng + tả chữ, Muse vẽ đúng ngay; cắt màn hình đó làm ảnh chuẩn cho cả dự án.
+- Lỗi code: đổi tên cờ bằng thay chuỗi `E._stk4` bỏ sót `hasattr(E, "_stk4")` → gen lỗi ngay, tự chạy lại 3 lần rồi dừng, mất ~1 giờ không ai biết. Đã sửa; thử hai gen.py chung tiến trình bằng engine giả (`userdata/tmp-aiva/thu_gen.py`) trước khi chạy thật.
+- Lỗi Muse (soát từng video): mất điện thoại đúng lúc chỉ tay ở cảnh 6 (phổ biến nhất), biểu tượng sách thừa dưới tên app, chữ "TED"/chữ lạ trên khối đỏ, cảnh toàn ghép chồng người to, tự mọc ria ở cảnh 5-6, đọc lặp "AI, AI" (Hindi nam lớn tuổi) hoặc lặp từ cuối. Gen lại đúng cảnh; một bản mất tay chỉ do bị cắt sớm sửa được KHÔNG tốn lượt (tăng "Giữ sau lời" tạm, xoá cut + last, chạy lại mục: `cat_lai.py`).
+- Kết quả: ĐẠT 40/40 sau soát (một số cảnh phải gen 2-3 lần). Chưa nghe bằng tai.
+- Áp dụng chung?: CÓ (kiểm lỗi hàng đợi trong 10 phút đầu; cắt lại từ clip trước khi gen lại; tả khung cuối cảnh cầm đồ + chỉ tay)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · speaker-tang-4-aiva · gắn thương hiệu 005 và soát khung cuối · loai: studio
+- Soát ở các mốc 0,1 / 0,6 / 0,97 vẫn bỏ sót 1 bản mất điện thoại; soát riêng một bảng khung cuối (0,9 và 0,995) cho cả 40 video thì bắt được.
+- "Giữ sau lời" tăng tạm cho một bản (2,0-3,4 s) rồi cắt lại từ clip có sẵn: lấy được động tác chỉ tay muộn và câu cuối sau quãng nghỉ, không tốn lượt Muse (2 bản).
+- Thương hiệu Learning 005 cho 40 video (phần 1 ngắn): 3 luồng, 34 phút; kiểm 40/40 đạt.
+- Kết quả: ĐẠT
+- Áp dụng chung?: CÓ
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · soát video final bản 23/11 và sửa · loai: studio
+- Hiện tượng: (1) đầu cảnh 9 là 1 s cảnh hoàn toàn khác (scene9_pre_clip.mp4: cảnh sát nam, xe khác); (2) cảnh 8 cắt khi chưa trao xong giấy; (3) VAD đo được lời bắt đầu 0,5-1,3 s nhưng voice_span trả 0,0 → thừa im đầu cảnh; tiếng nền trên -35 dB nên silencedetect không thấy; (4) "heh" trước "Give"; (5) tài xế gọi cảnh sát nữ "sir"; (6) đèn pin đổi tay, giấy biến mất, chữ hãng xe, tài xế nhìn ống kính, tay dài.
+- Nguyên nhân (đã chứng minh với 1, 3, 5): đoạn "Mở đầu video" của cảnh KHÔNG có "Prompt ảnh" được gen không kèm ảnh nào, không CHAR LOCK; Whisper kéo mốc từ đầu về 0,0 s; đổi cặp khác giới mà giữ lời gốc. (6) là giả thuyết: tả "right/left hand" mơ hồ, đạo cụ chỉ nêu ở cảnh trao.
+- Cách làm / sửa: engine.py đoạn mở đầu nối từ khung cuối cảnh trước và clip chính nối từ khung cuối đoạn mở đầu; voice_span(vad_onset) bật bằng khối [CAT LOI]: vad (Silero trong tiến trình Whisper, bỏ đoạn rất ngắn đứng trước lời). Kịch bản: Giữ sau lời 2.8 thay đoạn mở đầu, ma'am, khoá tay đạo cụ theo "tay phía xe / tay gần máy quay", thân xe trơn, mặt tài xế chếch 3/4.
+- Số đo: bật VAD trên 51 clip của vài lượt chạy gần đây: 29 clip bắt đầu muộn hơn, nghe lại đủ chữ cả 29 (nên cân nhắc bật cho thể loại khác). Cắt lại 11 clip cũ: 36,2 → 32,8 s.
+- Kiểm tra "nhìn ống kính": ô mặt mặc định không dò được mặt (None cả 11 cảnh); đặt BOX_ thì báo nhầm gần mọi cảnh → không bật.
+- Kết quả: phần cắt lời ĐẠT trên clip cũ; phần prompt và đoạn mở đầu engine CHỜ KIỂM CHỨNG (chưa gen lại)
+- Áp dụng chung?: CÓ (đoạn mở đầu, đầu im, xưng hô theo giới) | riêng thể loại (kịch bản)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · luồng riêng thứ 7, chạy lượt sua1 (goc) · loai: cong-cu
+- Hiện tượng: cần gen lại dự án khi hàng đợi Studio đang chạy 6 video dự án khác và Studio chưa khởi động lại (engine cũ trong bộ nhớ).
+- Cách làm / sửa: cong-cu/luong_rieng.py chạy engine mới trong tiến trình riêng, dùng LUO-API đang chạy (giới hạn mặc định 8 lệnh song song), không ghi queue.json, không đổi "parallel"; kết quả ở runs/<dự án>/<biến thể>-sua<N>.
+- Kết quả: CHỜ KIỂM CHỨNG (lượt sua1 đang gen)
+- Áp dụng chung?: KHÔNG (script khoá cứng cho dự án này theo yêu cầu người dùng)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · soát lượt sua1 (goc, luồng riêng) · loai: muse
+- Hiện tượng: ĐẠT: hết cảnh chèn sai, trao giấy trọn, đầu cảnh còn ~0,45 s, hết "heh", đọc "ma'am", hết chữ hãng xe, cảnh 6 tài xế nhìn xuống. CHƯA ĐẠT: cảnh 7 giơ tay CẦM ĐÈN PIN thay tay trống; cảnh 11 đưa điện thoại sớm, áp cạnh mặt, nhìn ống kính; ngắt 1,0-1,4 s ở cảnh 9, 10, 11 dù prompt dặn nói liền; phù hiệu vai trắng trơn ở cảnh 1-6 rồi thành phù hiệu có hình từ cảnh 7.
+- Nguyên nhân: Whisper tách "ma'am" thành "ma" + "'am" nên bộ kiểm lời báo thiếu, gen lại thừa 6 lượt (cảnh 2, 4, 8). Muse không giữ lời dặn "nói liền một hơi".
+- Cách làm / sửa: engine gộp "ma" + "'am"; [CAT LOI] vad rút quãng ngắt giữa câu theo VAD (còn ~0,5 s, thử trên clip cũ không mất chữ). Prompt cảnh 7 (chỉ tay trống giơ, tay đèn pin đứng yên), cảnh 8, cảnh 11 (điện thoại giấu tới chữ "Here", thấp dưới cằm, màn nghiêng về cảnh sát). Gen lại cảnh 7-11 thành lượt sua2.
+- Kết quả: CHỜ KIỂM CHỨNG (lượt sua2)
+- Áp dụng chung?: CÓ (từ rút gọn có dấu nháy; quãng ngắt khi clip có tiếng nền)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · soát lượt sua2 (gen lại cảnh 7-11) · loai: muse
+- Hiện tượng: ĐẠT: cảnh 7 giơ tay trống, đèn pin ở yên tay kia; cảnh 8 nhận giấy bằng tay trống; cảnh 11 điện thoại ra thấp, hướng về cảnh sát, tài xế nhìn cảnh sát; cảnh 10 ngắt còn ~0,45 s. CÒN: phù hiệu vai trắng trơn cảnh 1-6, có hình + chữ từ cảnh 7; điện thoại cầm ngang; cảnh 11 liếc ống kính ~0,3 s; đèn xanh đỏ nhấp nháy phía xa và trên thân xe.
+- Cảnh 9 còn ngắt ~1,1 s: Whisper viết "OK" cho "Okay" -> tưởng mất chữ -> cắt lại bản rộng, bỏ việc rút ngắt. Sửa _speech_tokens (ok -> okay), cắt lại từ clip có sẵn (không gen).
+- Cách làm đã xác nhận: tả đạo cụ theo "tay trống, gần người xem" / "tay đèn pin không cử động" Muse làm đúng; "right/left hand" thì sai.
+- Kết quả: ĐẠT (cảnh 7, 8, 10, 11); CHỜ KIỂM CHỨNG (cảnh 9 sau cắt lại)
+- Áp dụng chung?: CÓ (cách tả tay; "OK"/"Okay")
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · cắt lại sua2 + phụ đề · loai: hau-ky
+- Hiện tượng: sau khi rút ngắt cảnh 9, phụ đề "Okay. Wow..." hiện chậm / "Your English..." hiện sớm hơn lời ~1,4 s; cảnh 11 cũng lệch.
+- Nguyên nhân: config hậu kỳ dùng Whisper "small" đa ngôn ngữ kèm initial_prompt: mỗi lần chạy ra mốc khác nhau, có lần bỏ "Okay. Wow".
+- Cách làm / sửa: config.json của thể loại đổi whisper -> "small.en" (3 lần chạy cho mốc trùng nhau, 13/13 dòng khớp). Engine bỏ qua cảnh đã có scene<N>_cut.mp4: muốn cắt lại phải chuyển hết file cut đi (giữ clip) rồi chạy lại, cắt đủ mọi cảnh để chuẩn màu vẫn là cảnh 1.
+- Kết quả: ĐẠT (sua2 final 34,7 s; không gen thêm). Bản hook chưa gen.
+- Áp dụng chung?: CÓ (video tiếng Anh nên dùng small.en cho hậu kỳ; cắt lại từ clip)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · đưa lượt sua2 vào Studio · loai: studio
+- Cách làm: đổi tên thư mục cũ thành bien-the-01-goc-ban-23-11 (không xoá), chép file của sua2 vào bien-the-01-goc, thêm bản <tên biến thể>.mp4; không sửa queue.json. Studio phục vụ đúng file mới.
+- Lưu ý: "Thêm vào hàng đợi" một biến thể đã có đủ scene<N>_cut.mp4 sẽ dùng lại cảnh cũ; gen mới phải "Gen lại từ cảnh này" ở cảnh 1.
+- Kết quả: ĐẠT
+- Áp dụng chung?: CÓ
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · gen bản hook lượt 1 (luồng riêng) · loai: muse
+- Hiện tượng: chạy lần đầu bản hook với kịch bản đã sửa, sau khi người dùng khởi động lại Studio; song song hàng đợi Studio (Talka sân khấu rồi Aiva sân khấu).
+- Kết quả: CHỜ KIỂM CHỨNG (đang gen)
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · soát hook lượt 1 + gen goc lượt 3 · loai: muse
+- Hiện tượng (hook, 34,3 s): ĐẠT: không cảnh lạ, ma'am, ngắt ~0,5 s, cảnh 7-8 trao giấy đúng tay, phụ đề 14/14 khớp. CHƯA ĐẠT: cảnh 11 điện thoại ra sớm (trước "Here"), cầm ngang, tài xế liếc ống kính; phù hiệu vai xám trơn cảnh 1-10 rồi có hình ở cảnh 11; đèn xanh phía xa nhấp nháy.
+- Cách làm / sửa: phù hiệu tả cụ thể (huy hiệu tròn vàng-xanh, không chữ) thay "trơn"; NEN_DUONG bỏ đèn cảnh sát; điện thoại cầm dọc; NEGATIVE thêm đèn nhấp nháy. Gen mới goc lượt 3 để kiểm chứng.
+- Kết quả: CHỜ KIỂM CHỨNG (goc sua3)
+- Áp dụng chung?: CÓ (Muse tả "trơn / không chữ" cho phù hiệu thì ra mảng xám và không giữ được giữa các cảnh: tả hình cụ thể)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · f367a5ff-canh-sat-chan-xe-tai · soát goc lượt sua3 (gen mới 11 cảnh) · loai: muse
+- Hiện tượng: ĐẠT: phù hiệu vai đồng nhất cả 11 cảnh, hết đèn xanh đỏ nhấp nháy, trao giấy trọn, ngắt ~0,5 s, phụ đề 13/13, 32,5 s. CHƯA ĐẠT: cảnh 7 giơ lại tay CẦM ĐÈN PIN; cảnh 11 điện thoại ra từ câu đầu (trước "Here"), cầm ngang; bình xăng ngả xanh ở cảnh cuối.
+- Nguyên nhân / ghi nhận: tả "tay trống giơ, tay đèn pin đứng yên" đúng ở sua2 và hook nhưng sai ở sua3 (không ổn định, ~2/3 đúng); "giấu điện thoại tới chữ Here" và "cầm dọc" Muse không giữ. Tả phù hiệu cụ thể giữ được đồng nhất. Một tài khoản hết hạn mức giữa chừng, luồng riêng tự đổi tài khoản và chạy tiếp.
+- Kết quả: CHƯA ĐẠT (giữ sua2 trong Studio)
+- Áp dụng chung?: CÓ (tả đạo cụ cụ thể thay "trơn"; mốc đưa đồ theo chữ thoại không tin được)
+- Đã chưng cất vào: chưa
+
+
+### 2026-11-29 · speaker-tang-4 / speaker-tang-4-aiva · phần 2 video call dùng sân khấu và trang phục phần 1 · loai: muse
+- Cách làm: ảnh gốc người học = một khung thật của video phần 1 (chọn bằng face mesh: nhìn thẳng, mở mắt, miệng khép), dịch xuống cho đầu ở ~42% khung (dải trên nằm sau ô robot, kéo giãn nền phía trên đầu), đặt sẵn `base_HOC.png` trong thư mục chạy; kịch bản `tao_call_san_khau.py`.
+- Lỗi 1: gửi thêm khung phần 1 CHƯA dịch làm ảnh tham chiếu → Muse dựng lại đúng bố cục ảnh tham chiếu (phóng 1,4 lần, mặt dưới ô robot), 40 mục phải dừng. Sửa: không gửi ảnh tham chiếu người học.
+- Lỗi 2: khối đỏ ở mép khung biến thành chữ đỏ to kiểu "TED" → tả khẳng định "plain square glowing red light boxes ... smooth and blank" (đỡ ở các clip gen sau).
+- Lỗi 3: robot đọc thừa "Onde você é de" trước câu tiếng Anh ở cảnh 1 (3/11 clip Portuguese) → cắt cả scene1_cut.mp4 và raw.mp4 cùng đoạn rồi chạy lại hậu kỳ (chỉ cắt raw thì Studio không tìm được mốc cảnh). Phụ đề tách dấu " thành ô riêng → gộp trong post.py.
+- Kết quả: ĐẠT 9/11 Talka đã ghép; 2 clip chữ đỏ chờ gen lại (cần người dùng cho phép xoá cảnh).
+- Áp dụng chung?: CÓ (không gửi ảnh tham chiếu cùng cảnh khác bố cục với khung đầu)
+- Đã chưng cất vào: chưa
+
+### 2026-11-29 · speaker-tang-4* · phụ đề Ả Rập xen chữ Latinh bị đảo thứ tự từ · loai: hau-ky
+- Hiện tượng: dòng có "Talka AI" / "Aiva AI" (kể cả phần 1 đã giao) hiện sai thứ tự từ; chèn RLM sau dấu câu không đủ vì libass xếp đoạn theo hướng trái-sang-phải.
+- Sửa: bọc `PD.write_ass` trong `speaker-tang-4/post.py` (bản aiva chép y; hai thể loại call nạp module này): style Encoding -1 + RLM đầu mỗi dòng có chữ Ả Rập. Thử dựng riêng: ĐẠT. 20 video Ả Rập phần 1 và các clip call đã xong phải chạy lại hậu kỳ.
+- Áp dụng chung?: CÓ (mọi thể loại phụ đề Ả Rập; nên đưa vào `_chung/phu_de.py` khi được phép sửa code chung)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai · sửa video cũ từ clip cũ · loai: hau-ky
+- Hiện tượng: người dùng yêu cầu sửa CHÍNH video cũ; các lượt sua1-3 và hook đã làm là video gen mới (hiểu sai yêu cầu).
+- Cách làm / sửa: sua_ban_cu.py chạy engine trên clip cũ với Api.generate bị chặn; tắt start_jump (đèn pin rọi lên bị nhận là nhảy hình, đứng hình 1,5 s đầu cảnh 1 đang nói). Lời giữ "sir" vì nằm trong tiếng.
+- Kết quả: ĐẠT (32,7 s, không tốn lượt gen)
+- Áp dụng chung?: CÓ (yêu cầu "sửa lỗi video" = sửa đúng video đó trước; start_jump báo nhầm khi ánh sáng đổi mạnh)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · 60 biến thể 003/005 + màn hình điện thoại · loai: kich-ban
+- Cách làm: kỹ năng chung man_hinh_dt.py; cảnh 11 khung đầu cận riêng; gen thử khung đầu cảnh 11 mỗi app: đúng robot + tên app, đọc rõ, trang phục lao động và đồng phục đúng.
+- Kết quả: khung đầu ĐẠT; video CHỜ KIỂM CHỨNG (60 mục đang chờ trong hàng đợi)
+- Áp dụng chung?: CÓ (mục 6c sổ tay)
+- Đã chưng cất vào: SO-TAY 6c; SKILL bước 3
+
+### 2026-11-30 · speaker-tang-4-aiva-call · soát 39 clip phần 2 sân khấu trước khi ghép · loai: muse
+- Hiện tượng: 14/39 clip lỗi hình: Muse tự vẽ chữ giả trong ô robot hoặc trên người học (Arabic NAM-30-45-02, NU-20-30-04/10, HINDI NU-20-30-06); chữ đỏ hoặc hình giống logo ở nền (Spanish NAM-30-45-03, NU-30-45-05, Portuguese NU-20-30-09, NU-30-45-01, HINDI NAM-30-45-05); 5 clip Hindi gen từ khung đầu cũ (trước khi bỏ ảnh tham chiếu người học) mất đầu hoặc nhảy cỡ khung (NU-20-30-07/08, NU-30-45-05/08, NAM-20-30-10): chạy tiếp mục cũ thì cảnh lỗi vẫn giữ nguyên.
+- Cách làm: lưới 13 cảnh x 3 khung từ scene*_cut.mp4 (userdata/tmp-aiva-call-sk/soi_canh.py, soi_chu.py), phóng to khung nghi (zoom_canh.py), xem lại trong final.mp4 xem phụ đề có che không (zoom_final.py).
+- Kết quả: CHƯA ĐẠT 14 clip (chờ người dùng cho phép gen lại cảnh lỗi). Spanish NAM-30-45-08 dừng ở cảnh 7: Muse từ chối tạo video.
+- Áp dụng chung?: CÓ (soát hình từng cảnh trước khi ghép; sửa khung đầu thì phải gen lại từ cảnh 1, chạy tiếp không đủ)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · speaker-tang-4-aiva-call · câu ngắn bị đọc lặp ở đuôi cảnh, cắt không gen lại · loai: hau-ky
+- Hiện tượng: 10 cảnh (9 clip Arabic/Hindi) đọc lại câu hoặc chữ cuối ở lượt người học ngắn ("لكن ليس لدي مال" hai lần, "सच में? में?"), 1 clip Spanish đọc thừa "De dónde eres?" trước câu mở đầu. Kiểm lời theo ngưỡng giống nhau (< 0,75) bỏ sót lỗi thừa 1-2 chữ; mô hình small bỏ sót ở Hindi, medium thì bắt được.
+- Cách làm: soi_lap.py (in cảnh có số từ nghe được > số từ kịch bản, câu 6/8/10/12) -> bao_am.py chọn mốc cắt trong khoảng lặng -> cat_canh.py (giữ .goc, cắt scene<n>_cut.mp4, ráp lại raw.mp4 bằng engine.concat_clips, POST /api/post) -> nghe lại bằng Whisper.
+- Kết quả: ĐẠT (nghe lại đủ câu, hết lặp; chỗ nối chỉ lệch tư thế nhẹ).
+- Áp dụng chung?: CÓ (mọi ghép 2 lớp: lời rất ngắn trong cảnh dài hay bị đọc lặp; kiểm thêm số từ, không chỉ độ giống)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · speaker-tang-4-aiva · ghép phần 2 đợt 1, logo + outro Learning 005 · loai: hau-ky
+- Cách làm: thư mục ghép D:/Video call de ghep/Speaker Tang 4 Aiva - phan 2 (chỉ tệp trùng đúng tên biến thể), extra_dir của dự án phần 1; ngôn ngữ khác Ả Rập rebrand=True, 10 bản Ả Rập chạy lại hậu kỳ đầy đủ để sửa thứ tự chữ phụ đề (userdata/tmp-aiva/ghep_part2.py, kiem_ghep.py).
+- Kết quả: ĐẠT 25 video (91-110 s, 1080x1920), đã chép sang Drive NHIPTY/2911/005 và đối chiếu MD5; extra-preview khớp 25 theo tên, không tệp thừa. Hậu kỳ 3 video một lượt, máy tải nặng: 28 mục mất 103 phút.
+- Áp dụng chung?: CÓ (ghép thêm theo đợt: thư mục chỉ chứa bản đạt, biến thể chưa có tệp thì Studio bỏ qua)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · ghép part 2 cho 005, chuyển video xuất sang D: · loai: hau-ky
+- Cách làm: `app/production/branding.py <final xe tải> --extra <clip call>` (chỉ ghép, không logo / outro), clip call Aiva trùng hẳn tên biến thể (`D:\Final Luotool\Video call Aiva 005 san khau`, bản sân khấu của speaker). Kết quả ở `D:\Final Luotool\Cảnh sát chặn xe tải 005 Aiva AI - da ghep part 2` và Drive `NHIPTYÁ1`.
+- Hiện trạng: 30 biến thể 005 chỉ 7 có clip call trùng tên (3 HINDI, 4 Spanish); thiếu 7 HINDI, 6 Spanish, 10 English. Người dùng nói chỉ ghép loạt HINDI rồi bảo "không gỡ, để nguyên" khi 4 bản Spanish đang bị gỡ -> đã trả lại.
+- Bài học: không tự gỡ tệp đã giao lên Drive khi người dùng đổi phạm vi; hỏi trước.
+- Kết quả: ĐẠT một phần
+- Áp dụng chung?: CÓ
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · ghép part 2 cho 003 (X0181) · loai: hau-ky
+- Cách làm: ghép bằng branding.py --extra (chỉ part 2), tên `X0181_Xe tải <HINDI|AR|PT|ES>_003 (n)` đánh số như đợt 29/11; nguồn: HINDI = `D:\Video call de ghep  biến thể - phần 1`, AR = `... phần 2` (cùng nhân vật Ấn), ES = `Speaker Tang 4 - phan 2` / Drive `Spanish`, PT = `Video call Talka 003 san khau (11)`. Không dùng video final dự án khác làm part 2.
+- Kết quả: ĐẠT 33/33 trên Drive 3011 (HINDI 10, AR 10, ES 9, PT 4), khớp SHA-256; ES thiếu NU-30-45-LAT-01; bảng đối chiếu `doi-chieu-ten.txt` ở thư mục ghép trên D:.
+- 005 HINDI: người dùng báo clip đã lên Drive nhưng 12:11 quét mọi gốc Drive trên máy vẫn chỉ 3/10; chờ đường dẫn.
+- Áp dụng chung?: CÓ (cách đặt tên giao hàng)
+- Đã chưng cất vào: chưa
+
+
+### 2026-11-30 · speaker-tang-4-aiva-call · gen lại đúng cảnh lỗi của 14 clip · loai: muse
+- Cách làm: sao lưu thư mục chạy, xoá đúng tệp các cảnh lỗi rồi gọi /api/queue/redo (userdata/tmp-aiva-call-sk/gen_lai_14.py); cảnh tốt giữ nguyên. Ưu tiên một ngôn ngữ: tạm dừng mục khác, chờ các mục ưu tiên vào chạy hết rồi cho chạy lại (uu_tien_hindi.py); bản hậu kỳ cũng chiếm chỗ chạy.
+- Kết quả: 12/14 đạt sau một lượt gen lại cảnh; HINDI NU-30-45-05 cảnh 8 lại ra chữ giả "Sac, me?" (lượt hai đạt); Portuguese NU-30-45-01 cảnh 8 lại ra khối đỏ hình chữ (lượt hai bị dừng giữa chừng, chờ người dùng). 5 clip mất đầu / nhảy khung gen lại từ khung đầu đúng thì hết lỗi. Câu rất ngắn ở cảnh gen lại vẫn hay đọc lặp (cảnh 8/10/13): cắt như mục trước.
+- Áp dụng chung?: CÓ (chỉ làm lại cảnh lỗi, chỗ nối chấp nhận được khi có khoá camera)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · speaker-tang-4 / speaker-tang-4-aiva · chạy lại hậu kỳ Ả Rập và giao Drive · loai: hau-ky
+- Kết quả: ĐẠT 10/10 video Ả Rập Talka 003 đúng thứ tự chữ (kiểm cảnh 5), bản mới ở thư mục xuất; Drive 2911/003 vẫn là bản cũ (chờ người dùng). Aiva: 37/40 trên Drive 2911/005 theo tên X0170A-D; Talka Bồ Đào Nha 8 video chép sang 2911/003 thành X0170D Speaker PT_003.
+- Lưu ý: thư mục xuất của Studio đổi sang D:/Final Luotool trong ngày: công cụ kiểm phải đọc /api/settings export_dir, không ghi cứng đường dẫn.
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · xe-tai-call-app · part 2 video call bản English, trong cabin xe tải đỗ · loai: anh-tham-chieu + muse
+- Cách làm: công cụ `SAMPLE/f367a5ff-canh-sat-chan-xe-tai/cong-cu/tao_call_cabin.py`. Ảnh gốc người học gen TRƯỚC (LUO-API, ảnh): tham chiếu #1 = khung cắt người lái từ video part 1 (dò mặt, cắt đầu + thân trên) để giữ đúng đồ, #2 = ảnh kho để giữ mặt; chép vào thư mục chạy `base_HOC.png`, biến thể KHÔNG gắn ref người học.
+- Đo: 20/20 ảnh đúng người, đúng đồ, đúng cabin ngay lượt đầu; Muse bỏ qua yêu cầu "đỉnh đầu ở 44%" (ra 21-34% ở 19/20) nên dịch ảnh xuống bằng `split.shift_down`, dải nhoè nằm sau ô BOT. Mũ tả "đội ngược" ở part 1 thực tế hiện đội xuôi -> tả theo hình đã hiện.
+- Video thử 005 (1 bản, ~1 giờ): đủ 13 lượt đúng lời, phụ đề đúng (small.en), cabin và cảnh ngoài kính đứng yên. Lỗi nhẹ: câu nghe "slow blinks" làm người lái nhắm mắt lâu, nghiêng đầu -> đổi thành "eyes stay OPEN... only brief quick natural blinks, head upright" (chờ kiểm chứng ở đợt 20 bản).
+- Người dùng chốt: bản English dùng nhân vật VÀ BOT thị trường Âu Mỹ theo đơn "FORM TÊN: English_..."; lần đầu mình lấy BOT theo tên part 1 (Latin) là sai đơn. Trước khi dựng biến thể ngôn ngữ mới, tìm đơn đặt hàng trong `don-hang-*.txt` để lấy lời và BOT.
+- Lỗi công cụ tự gây: lệnh Bash mở đầu bằng `cat > /dev/null` đứng chờ stdin, phần Python phía sau không chạy.
+- Phát hiện ở part 1: 005 `NAM-20-30-AUMY-03`, `NU-20-30-AUMY-03/04/05` cảnh 11 cảnh sát cầm điện thoại app (đầu cảnh hoặc cả cảnh) thay vì tài xế; chưa sửa.
+- Kết quả: ảnh ĐẠT; video 20 bản CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (part 2 đổi bối cảnh: gen ảnh gốc từ khung thật part 1 + ảnh kho rồi đặt sẵn)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · ghép part 2 HINDI 005 (X0181) · loai: hau-ky
+- Nguồn người dùng chỉ định: Drive `Video call de ghep\hindi\005` (40 clip `Hindi_<mã>_BOT-AIVA-DEF-INDIA-*`, bản bếp 27/11; 12:11 cùng ngày chưa thấy, tức mới đồng bộ sau). Khớp theo mã tài xế + BOT, ghép bằng `branding.py --extra`.
+- Kết quả: ĐẠT 9 video mới `X0181 Xe tải HINDI_005 (2..10)`, khớp độ dài và SHA-256. `(1)` đã giao trước (bản sân khấu 30/11 từ D:) giữ nguyên nên kiểu part 2 khác 9 bản kia: chờ người dùng quyết. Bảng đối chiếu `doi-chieu-ten.txt` ở thư mục ghép trên D:.
+- Bài học: đường dẫn Windows trong chuỗi Python không raw: `\005` thành ký tự điều khiển (đã sửa bảng).
+- Part 1 lỗi sẵn: (4) NAM-30-45-IND-04 và (5) NAM-20-30-IND-03 cảnh 11 cảnh sát cầm điện thoại ở đầu cảnh; chưa sửa.
+- Arabic 005: `uae\005\arab p1 30` 14:40 mới có 2 clip (đang tải lên); chờ đủ 10 mã rồi ghép `X0181 Xe tải AR_005 (n)`.
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · ghép part 2 Arabic 005 đợt 1 · loai: hau-ky
+- Nguồn: Drive `uae\005\arab p1 30` (đang tải lên; 14:50 mới 19 clip, có đủ 5 nhân vật nữ của xe tải, chưa có 5 nam).
+- Cách làm: như 003, ghép clip Arabic sau video phần 1 nhân vật India (biến thể HINDI_*), tên `X0181 Xe tải AR_005 (n)` với n trùng số bản HINDI cùng nhân vật.
+- Kết quả: ĐẠT 5 video (3), (7), (8), (9), (10), khớp độ dài và SHA-256; còn (1), (2), (4), (5), (6) chờ clip nam.
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · f367a5ff-canh-sat-chan-xe-tai-app · ghép part 2 Arabic 005 đợt 2 · loai: hau-ky
+- `arab p2 30` có đủ 5 nhân vật nam lúc 15:20 (BOT-AIVA-DEF-INDIA-01 theo đơn Arabic): ghép (1), (2), (4), (5), (6). Đủ `X0181 Xe tải AR_005 (1..10)`, số trùng bản HINDI cùng nhân vật.
+- Kết quả: ĐẠT 10/10 (đúng người khi soát khung, khớp độ dài, khớp SHA-256 lúc chép).
+- Cách chờ tải lên: lệnh nền kiểm 3 phút/lần tới khi đủ mã cần và cỡ tệp đứng yên.
+- Áp dụng chung?: CÓ (chờ clip đang tải lên Drive)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · xe-tai-call-app · soát 10 video part 2 EN 003 và ghép X0181_Xe tải EN_003 · loai: muse + hau-ky
+- Soát: nghe lại cả video (small.en): đủ 13 lượt lời, đúng BOT theo đơn, đúng người, đúng đồ, cabin đứng yên. Chữ "thiếu" ở đầu vài lượt (Oh / Perfect / Money / Almost) là Whisper bỏ sót khi nghe cả video; nghe riêng `sceneN_cut.mp4` thì đủ.
+- Mắt nhắm (điểm `eyeBlink` của mediapipe blendshapes > 0.5, lấy mẫu 0,2 s): 8-21% thời lượng; chỉ 2/10 video có một đoạn >= 1 s (1,4 s và 1,2 s). Câu NGHE HOC mới đỡ hơn nhưng Muse vẫn nhắm mắt chậm ở nhiều cảnh nghe. Đo bằng tỉ lệ mí mắt (EAR từ điểm mốc) ra 0% = không dùng được.
+- Ghép: khớp theo mã tài xế, `branding.py --extra`, số (n) theo thứ tự biến thể part 1; 10/10 khớp độ dài và SHA-256, chép vào Drive `3011\003`. Soát khung chỗ nối 10/10 đúng người.
+- Kết quả: ĐẠT lời, nhân vật, ghép; mắt nhắm CHƯA ĐẠT hẳn (chờ người dùng xem)
+- Áp dụng chung?: CÓ (đo mắt nhắm bằng blendshapes; kiểm chữ thiếu bằng clip từng lượt)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · xe-tai-call-app · soát 9 video part 2 EN 005 xong trước và ghép X0181 Xe tải EN_005 · loai: muse + hau-ky
+- `NAM-30-45-AUMY-04` (video (1)) lỗi: lượt 7 (giây 18-27 của part 2) Muse TỰ VẼ phụ đề sai chính tả trong ô gia sư ("Forguet about expensive Apps courses", "cempletly"); lượt 12 nói lặp "right now, right now" (nghe lại bằng small.en và small).
+- `NAM-20-30-AUMY-05` (video (5)) lỗi: lượt 8 "Really?" dài 6,2 s, lặng ~4 s sau lời (khoảng giây 29-33 của part 2); bước cắt của engine không cắt đuôi.
+- `NU-20-30-AUMY-04` lượt 4 nghe ra "Ugh" thay cho "Oh" (nhẹ).
+- Mắt nhắm 13-16% thời lượng; đoạn >= 1 s: NAM-30-45-04, NAM-30-45-05 (1,0 s), NU-20-30-03 (1,6 s).
+- Vẫn ghép theo yêu cầu người dùng, báo rõ lỗi; chưa sửa, chưa thay tệp đã giao.
+- Kiểm chữ Muse tự vẽ: cắt đáy ô gia sư ở 35% và 75% mỗi lượt, xếp bảng xem mắt (19 video, chỉ 1 dính). Soát khung giữa lượt ở cỡ 270x480 suýt bỏ sót.
+- Part 1 EN 005 `NAM-20-30-AUMY-05` cũng bị Muse tự vẽ phụ đề sai ("Real conversationes exactly like this one.") ở cảnh cuối; 19 bản part 1 EN còn lại sạch (soát dải đáy khung mỗi 1,5 s). Chưa sửa.
+- Áp dụng chung?: CÓ (mọi ghép 2 lớp: soát đáy ô gia sư tìm chữ tự vẽ; soát lượt dài bất thường; part 1 cũng soát dải đáy)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · xe-tai-call-app · sửa tại chỗ EN_005 (1), (5) rồi thay tệp (người dùng đồng ý) · loai: muse + hau-ky + cong-cu
+- Công cụ mới `cong-cu/sua_call.py`: chép sang `<biến thể>-sua1`, `--lai` gen lại clip nói một lượt, `--cat` cắt cảnh ghép, `--nhanh N:t:x` tua nhanh và tắt tiếng đoạn cuối cảnh.
+- Kịch bản NỐI KHUNG (không có dòng `noi:` vẫn là nối khung): cắt đuôi cảnh đã ghép làm cảnh sau nhảy tư thế (lệch khung 6-14 so với 0,5-1,1 khi giữ nguyên đuôi). Tìm cặp khung giống nhau để bỏ khúc giữa không ra. Tua nhanh x3 đoạn lặng giữ liền hình.
+- (5): lượt 8 6,23 s -> 3,8 s, khoảng lặng dài nhất cả video còn 1,8 s, chỗ nối liền.
+- (1): gen lại lượt 7 kèm yêu cầu "no on-screen text"; lượt 12 từ 3,76 s tua x2 tắt tiếng bỏ "right now" lặp.
+- Kết quả: ĐẠT cả hai, đã thay tệp trên Drive (bản cũ ở `ban-cu-bi-loi` trên D:). Lượt gen lại 1 lần là sạch chữ; chỗ nối 6->7, 7->8 lệch khung 1,4-4,9, 12->13 giữ nguyên như bản gốc.
+- (10) `NU-20-30-AUMY-05` gen xong 18:00: đủ lời (đầu lượt 4 nghe "Ugh"), "Aiva" hai lần nghe ra "either", mắt nhắm 19% (đoạn dài nhất 2,0 s), ô gia sư sạch chữ. Chưa ghép.
+
+### 2026-12-01 · xe-tai-call-es · part 2 Spanish 005 cho 6 tài xế thiếu clip · loai: cong-cu + studio
+- Xe tải Spanish 005 chỉ 4/10 tài xế trùng nhân vật với clip video call speaker Aiva (lúc dựng biến thể xe tải không đối chiếu bộ nhân vật đã có clip call). Người dùng bảo gen 6 bản.
+- Đã dựng `cong-cu/tao_call_cabin_es.py` (kịch bản, biến thể, thể loại `xe-tai-call-es`), `video-moi.py kiem-tra` 0 lỗi, cắt xong 6 khung part 1.
+- Gen 6 ảnh gốc KHÔNG ra ảnh nào sau ~10 phút: LUO-API liên tục "Trang Touch VPN không mở được (tiện ích treo, hoặc trình duyệt chặn --load-extension)" và đổi tài khoản; khoảng 15:04 Studio + API tắt. Chưa tạo dự án, chưa xếp hàng.
+- Bài học: lệnh gen ảnh chạy nền ngay từ đầu, không bọc `timeout` + `grep` (mất thông báo từng ảnh); theo dõi `userdata/logs/api.log`.
+- Kết quả: CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (kiểm log API khi gen đứng)
+- Đã chưng cất vào: chưa
+- Áp dụng chung?: CÓ (mọi ghép 2 lớp nối khung: rút khoảng lặng bằng tua nhanh, không cắt đuôi)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · bbq-phong-van-gia-su-ai · nhân vật kho + điện thoại hiện màn hình Talka AI · loai: kich-ban
+- Yêu cầu: nhân vật lấy từ kho (mẹ và chồng Latin da trắng 20-30t, người phỏng vấn nữ Âu Mỹ, người lớn tuổi Latin, bot Talka AI); cảnh CHI giơ điện thoại áp kỹ năng màn hình app của dự án speaker.
+- Cách làm: `tao_bien_the.py` lấy ngoại hình từ `mo_ta` của mã + trang phục vai, `refs` ghi mã; `tao_kich_ban.py` góc R thành cận vừa, điện thoại sẵn trong tay (cảnh 26 khung đầu riêng, `Ảnh bố cục: 25`; cảnh 28, 30 `Khung đầu từ cảnh: 26`), chèn MAN_HINH / GIU_NGUYEN / NEGATIVE; STYLE LOCK, NEGATIVE phần 1 chỉ cấm chữ ngoài màn hình điện thoại; thêm câu "ảnh kho chỉ lấy mặt, tóc, dáng"; bỏ "long hair" viết cứng và động tác chỉnh kính (người kho không đeo kính). Cập nhật Studio tại chỗ (PUT loại + dự án).
+- Kết quả: `kiem-tra --tai-anh` 0 lỗi 0 cảnh báo; mô phỏng ảnh gửi theo cảnh: LOGO_DT chỉ đi cùng cảnh 26/28/30. Gen: CHỜ KIỂM CHỨNG (soát scene26_start: đúng robot, đúng một dòng "Talka AI", không che mặt, trên vùng phụ đề). Phần 2 chưa dặn phát âm tên app theo PHAT_AM.
+- Áp dụng chung?: CHƯA (chờ gen)
+- Đã chưng cất vào: chưa
+
+### 2026-11-30 · bbq-phong-van-gia-su-ai · gen lần 1 (cảnh 1-26): quần áo ảnh kho đè trang phục vai · loai: muse
+- Hiện tượng: cảnh 25, 26 người mẹ mặc áo hoa hồng của ảnh kho thay áo len; cảnh 14-16 vai áo hoa thay vest; cảnh 19-22 chồng mặc polo vàng thay áo xám; cảnh 13 tay áo đỏ của người phỏng vấn; cảnh 1 khung đầu đúng nhưng CLIP đổi áo hai người đàn ông theo ảnh kho; cảnh 18 áo vợ lẫn hoa. Cảnh 16, 20 (khung đầu dùng lại đúng) clip nhảy sang bố cục của clip trước. Cảnh 26 màn hình điện thoại ĐẠT: đúng robot, một dòng "Talka AI", giữ nguyên đến khung cuối.
+- Nguyên nhân: `refs` gửi ảnh kho TOÀN THÂN, engine ghi chú "copy ... clothing" và gửi kèm cả bước gen video; câu dặn "ảnh chỉ lấy mặt" trong prompt không thắng được; nhiều góc chỉ nêu TEN_ mà không nêu trang phục.
+- Cách sửa: `cong-cu/cat_mat.py` cắt ảnh mặt, `refs` người thật trỏ `anh/mat/`; góc I, J, L, M, Q, R ghi rõ trang phục. Đã PUT loại + dự án. Dừng hàng đợi sau cảnh 26.
+- Kết quả: ĐẠT phần quần áo (gen lại 01/12: cảnh 1, 13-15, 18-25 đúng trang phục). Cảnh 16, 20 nhảy bố cục: xem mục 01/12.
+- Áp dụng chung?: CÓ (dự án đổi trang phục so với ảnh kho thì gửi ảnh mặt)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · gen lại 12 cảnh + sửa lỗi nhảy góc · loai: muse
+- Hiện tượng: cảnh 16, 20 (`Khung đầu từ cảnh`, không có `Prompt ảnh`) vẫn nhảy góc: `scene16_clip.mp4`, `scene20_clip.mp4` khung 0 giống `scene15_last.png` / `scene19_last.png`, không giống `scene<n>_start.png`.
+- Nguyên nhân (đã đọc code): `engine.py` đặt `has_img` theo `Prompt ảnh`; bước video dùng `start = img_f if has_img else prev_last`. Khung dùng lại được chép ra `img_f` và log báo "khung đầu dùng nguyên khung" nhưng video vẫn nối từ cảnh trước.
+- Cách sửa: `cong-cu/tao_kich_ban.py` ghi thêm `Prompt ảnh` cho mọi cảnh không nối (6 cảnh: 16, 20, 27-30). Ảnh không gen thêm vì khung đã chép sẵn. Chưa sửa engine (code dùng chung). Cảnh cùng lỗi ở thể loại khác: 8da55fc4-dien-gia-hindi cảnh 3, san-khau-chia-doi-gia-su-ai cảnh 7 (chưa kiểm).
+- Kết quả: ĐẠT (cảnh 16, 20, 27, 28 giữ đúng góc máy của khung đầu).
+- Áp dụng chung?: CÓ (đã sửa trong engine, xem mục ngay dưới)
+- Đã chưng cất vào: SO-TAY mục dòng `Khung đầu từ cảnh: N`
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · lượt gen chậm: cảnh 26 hơn 40 phút · loai: studio
+- Hiện tượng: cảnh 26 từ 14:22 tới 15:03 chưa xong; log "nhận dạng giọng không phản hồi" lúc 14:30, 14:53, 15:03 (`userdata/logs/studio-loi.log`); bước cân màu 11 phút. Thêm 1 lần gen lại video vì "máy trôi". Người dùng mở lại Studio lúc 15:05, clip cảnh 26 dở dang bị dọn, gen lại.
+- Nguyên nhân: repo ở ổ D: là HDD, bận 100% (đo 15:06-15:25: hàng đợi đĩa 7-80, ghi ~200 lượt/s, ~4 MB/s). Nguồn chính suy ra từ `userdata/logs/api.log`: trang Touch VPN liên tục 'chưa sẵn sàng' nên Studio mở trình duyệt VPN mới, 41 hồ sơ trong `userdata/profiles/vpn` được tạo trong 30 phút (hồ sơ mới nhất 19 MB, 560 file). Chưa đo được từng file ghi (cần quyền quản trị) và chưa đo đúng lúc cảnh 26 treo.
+- Cách làm: người dùng tắt VPN (khoảng 15:35). Đo 15:36: D: rảnh 74%, hàng đợi 0,6, ghi 27 lượt/s (trước đó rảnh 0%, ~200 lượt/s); video gen tiếp bình thường. Log không còn mở trình duyệt VPN mới từ 15:29.
+- Kết quả: ĐẠT phần ổ đĩa, nhưng tắt VPN thì Muse từ chối gen video (xem mục 01/12 'tắt VPN'). Không dùng cách này để chạy tiếp.
+- Áp dụng chung?: CÓ (máy này)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · lời cảnh 19 và hạn mức Muse · loai: muse
+- Hiện tượng: cảnh 19 ("Tengo otra entrevista en una semana.") 3 lần đều lỗi lời, Studio giữ bản ít lỗi nhất (nhận dạng báo thiếu "entrevista"). Tài khoản Muse đầu hết hạn mức giữa cảnh 13, Studio tự đổi tài khoản và chạy tiếp.
+- Nguyên nhân: chưa rõ (Muse đọc sai hoặc Whisper nghe sai).
+- Cách làm: nghe lại bằng faster-whisper `small` (beam 5) `scene19_cut.mp4`: đủ cả câu. Cảnh 27, 29 bị cảnh báo mất đầu câu cũng nghe đủ.
+- Kết quả: ĐẠT (cảnh báo của lượt gen không đúng)
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · engine · `Khung đầu từ cảnh` không cần `Prompt ảnh` · loai: cong-cu
+- Hiện tượng: xem mục "gen lại 12 cảnh + sửa lỗi nhảy góc" ở trên.
+- Cách sửa: `app/luo-studio/engine.py` `run_variant`: chép khung đầu dùng lại NGAY sau khi có đường dẫn file của cảnh (trước đoạn mở đầu, cân màu, vẽ khung) và đặt `has_img` khi đã có khung; không tìm được cảnh nguồn và không có `Prompt ảnh` thì nối từ khung cuối cảnh trước (log nói rõ). Cảnh dùng lại giờ cũng là chuẩn màu của chính nó.
+- Kết quả: ĐẠT với API giả (11/11; bản cũ 7/11). CHỜ KIỂM CHỨNG trên Studio thật: phải mở lại Studio mới nạp engine mới.
+- Áp dụng chung?: CÓ (mọi thể loại cảnh thường)
+- Đã chưng cất vào: SO-TAY mục dòng `Khung đầu từ cảnh: N`
+
+### 2026-12-01 · xe-tai-call-es · tắt Touch VPN rồi gen lại ảnh, xếp hàng video · loai: studio + muse
+- Còn bật Touch VPN: 3 ảnh hết giờ chờ 600 s cả lần 1 và lần 2; tài khoản báo "không đính được ảnh tham chiếu", "không thấy ô nhập chat", chờ gen quá hạn; máy rất chậm.
+- Người dùng tự tắt VPN (userdata/api/data/vpn.json enabled false). Gen lại: 4/6 ảnh trong 6 phút, 0 lỗi, đúng người / đồ / cabin; xếp hàng 4 video lúc ~15:35, chạy ngay. 2 ảnh còn lại (NAM-30-45-LAT-05, NU-30-45-LAT-04) đang gen.
+- Bài học: ảnh / video đứng hàng loạt kèm lỗi VPN -> báo người dùng sớm, đề xuất tắt Touch VPN (người dùng quyết); xếp hàng từng video ngay khi có ảnh gốc.
+- Kết quả: ảnh ĐẠT; video CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · xe-tai-call-es · đủ 6 ảnh, xếp đủ 6 video · loai: studio
+- Ảnh 6/6 đúng người / đồ / cabin (2 ảnh cuối cần lần thử 2 sau hết giờ). 15:41 trong hàng đợi: 5 đang chạy, 1 chờ (song song 6, cùng 1 video dự án khác).
+- Kết quả: video CHỜ KIỂM CHỨNG
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · phần 1 xong 30 cảnh · loai: muse
+- Hiện tượng: cảnh 16, 20, 27-30 giữ đúng góc; cảnh 26, 28 màn hình đúng robot + "Talka AI". Cảnh 30 khi đưa điện thoại về phía trước thì màn hình hiện THÊM một chữ "Talka AI" nhỏ ở góc trên (khung giữa và cuối). Phần 2 `base_HOC.png`: đầu ở 20% khung, bị dịch xuống 25%, còn vạch ghép ngang ở ~25% (phần lớn nằm dưới ô robot) và mất cái cốc.
+- Nguyên nhân: cảnh 30 hành động "tip the phone gently forward" làm Muse vẽ lại màn hình (giả thuyết). base_HOC: Muse không theo "đỉnh đầu ~35%".
+- Cách làm: chưa sửa.
+- Kết quả: CHỜ KIỂM CHỨNG (người dùng quyết định có gen lại cảnh 30; xem khung ghép phần 2)
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · 60 video đổi bối cảnh (003 + 005) · loai: studio + muse
+- Người dùng duyệt bảng pick: mỗi video thay 1-3 mục (STT trong "Untitled document.txt"), giữ thoại / nhân vật / 11 cảnh; 2 video Noel mỗi app. Nữ Noel (chỉnh khi đang tạo): váy đỏ cúp ngực không tay, tóc vàng xoăn sóng thả.
+- Cách làm: `cong-cu/tao_boi_canh.py` lấy biến thể từ dự án app đang có, token hoá nơi chốn / giờ / thời tiết / xe / góc máy (NOI, SANG, XE, NEN_DUONG, NEN_DONG, THAN_XE, CHU_THEM, CAM_NEN, MAY, GOC_1, GOC_XE, GOC_CS). "Diễn biến" đi vào prompt video nên bỏ câu "rọi đèn pin". Ảnh ông già Noel + nữ Noel gen từ lời tả / ảnh kho (`bien-the-boi-canh/anh/`).
+- Chia luồng: `cong-cu/nap_hang_doi.py` giữ tối đa 5 video ngoài BBQ trong hàng đợi (song song 6) -> luôn trống 1 luồng cho BBQ.
+- Kết quả: kiểm tra 0 lỗi, đã nhập Studio và bắt đầu 01/12 17:05; video CHỜ KIỂM CHỨNG (góc 35, monster truck, nữ / nam Noel cần soát trước)
+- Áp dụng chung?: KHÔNG (chỉ dự án xe tải)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · ảnh nữ Noel và soát khung đầu · loai: muse
+- Muse từ chối mô tả "strapless tube-top ... bare shoulders and bare arms ... covers the chest well" ("I can't make that image as described"). Viết lại theo kiểu thời trang trung tính ("elegant floor-length strapless Christmas evening gown, a sleeveless design, neat white faux-fur trim along the neckline", không nhắc bộ phận cơ thể): 2/2 ảnh ra ngay, đúng mặt, tóc vàng xoăn sóng.
+- Khung đầu: ông già Noel (003, 005) và monster truck đúng ý (monster: cửa sổ cao, soát cảnh 8 đưa giấy). Góc 35 sau lưng cảnh sát: phù hiệu vai to ở tiền cảnh bị vẽ chữ "TECIIOS" dù mô tả "no words" (chờ người dùng quyết gen lại).
+- Từ 16:38 nhiều tài khoản Muse báo "Video generation isn't available in your country or region" (Touch VPN đang tắt); Studio tự đổi tài khoản.
+- Kết quả: ảnh ĐẠT; video CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (câu mô tả trang phục dạ hội; phù hiệu ở góc sau lưng)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · đổi toàn bộ cảnh sát sang người da trắng; lỗi vùng chặn gen video · loai: studio + muse
+- Người dùng: TẤT CẢ cảnh sát là người Âu Mỹ da trắng. Nhãn AUMY trong kho có cả người da màu: xem ảnh 20 người AUMY 06-10, dùng 11 người da trắng rõ (nam 5, nữ 6), mỗi người lặp 5-6 video (`CS_TRANG` trong tao_boi_canh.py). Góc 35: tay áo trơn không phù hiệu.
+- Cách làm: dừng 3 video đã gen khung đầu với cảnh sát cũ, chuyển thư mục chạy sang `userdata/studio/runs-cu/`, cập nhật dự án bằng PUT /api/projects/<id>, thêm lại hàng đợi. `nap_hang_doi.py` thêm `chay_lai` để chạy tiếp video bị dừng trước một mốc.
+- Từ ~17:05: 0 clip video nào xong trong 15 phút, 99 lỗi "Video generation isn't available in your country or region" trên 14 tài khoản đang bật (trước 16:38 vẫn ra video bình thường khi Touch VPN tắt). Ảnh vẫn gen được. Đã tạm ngừng nạp (file hang-doi.dung).
+- Soát Spanish 005: NAM-20-30-LAT-04 lượt 1 gia sư nói lảm nhảm thêm ~5,5 s, lượt 4 chờ ~3 s; NAM-30-45-LAT-04 lượt 4 "Ay, ay" lặp; NAM-30-45-LAT-05 đạt. Chưa sửa.
+- Kết quả: CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (kiểm tra ảnh kho khi yêu cầu chủng tộc; theo dõi tỉ lệ lỗi vùng khi hàng đợi đứng)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · tài xế phải thò ra cửa sổ bên · loai: muse
+- Hiện tượng: nữ Noel 005 (xe trang trí, nhìn gần chính diện) Muse đặt tài xế sau kính trước dù prompt ghi "In the window ... leaning out".
+- Cách làm: ghi rõ "wide-open SIDE window of the driver's door, never behind the windshield ... head, shoulders and both folded forearms outside the truck", thêm câu khoá trong PROPS và negative "behind the windshield or behind glass; sitting back inside the cab". Cập nhật loại bằng PUT /api/types/<id>, gen lại khung đầu.
+- Kết quả: khung đầu mới ĐẠT (cửa sổ cửa lái, tay tì bậu cửa); video CHỜ KIỂM CHỨNG (vẫn lỗi vùng)
+- Áp dụng chung?: CÓ (mọi cảnh người lái nhoài ra xe)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · cửa xe phải đóng · loai: muse
+- Hiện tượng: "wide-open SIDE window ... leaning well OUT" làm Muse mở / hé cả cánh cửa (2 lần), nhất là khi xe nhìn gần chính diện.
+- Cách làm: ghi "door is SHUT and latched, flush, thin even seam, lower edge in line with the body above the step; only the glass of its SIDE window is lowered", góc máy thấy chủ yếu bên hông ("long left SIDE facing the camera at a shallow angle"), negative "open truck door; the door swung open".
+- Kết quả: khung đầu nữ Noel 005 ĐẠT (cửa đóng khít, tì tay trên bậu cửa sổ)
+- Áp dụng chung?: CÓ
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · studio · tắt VPN thì Muse từ chối gen video theo vùng · loai: studio
+- Hiện tượng: từ khoảng 17:15 các tài khoản lần lượt báo "Video generation isn't available in your country or region"; cả 5-6 video trong hàng đợi dính, một video dừng vì hết tài khoản để đổi. Vài chục phút đầu sau khi tắt VPN (15:35 trở đi) vẫn gen được.
+- Nguyên nhân (giả thuyết): lúc đầu còn trình duyệt VPN cũ đang mở; các trình duyệt mở sau không còn IP Mỹ.
+- Cách làm: đã dừng riêng video BBQ, chờ bật VPN.
+- Kiểm chứng 17:47: thêm 16 tài khoản mới (17:31-17:40) vẫn bị chặn; 29/30 tài khoản ghi lỗi vùng lúc 17:46; không video nào trong hàng đợi gen xong clip nào từ 17:25; chạy thử BBQ bị chặn 3/3 lần trong 110 s, đã dừng. Studio không có tuỳ chọn proxy; hồ sơ VPN 4,1 GB / 31 nghìn file nằm trên HDD, E: (SSD) trống 42 GB.
+- Kết quả: CHƯA ĐẠT
+- Áp dụng chung?: CÓ (mọi video)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · 10 góp ý của người dùng (cảnh 6-22, 37, 39, 45) · loai: kich-ban
+- Hiện tượng: 6 không liền 5; 7 phòng chờ trống; 8 đầu cảnh đứng im; 10-12 vợ không bế con (13 lại bế), vợ gật đầu nhiều; 13, 16 mất bàn; 18-22 khác khung, 18-20 thiếu bé; 37 clip nghe HOC trôi máy (dời nền 13,6 px, phóng 7%); 45 clip nghe HOC hé môi (mức đo 0,007 vẫn dưới ngưỡng 0,02); 39 đổi lời.
+- Cách sửa: 6 nối khung cuối 5; góc E đặt vợ giữa ứng viên + `Ảnh bố cục` 7<->8; góc H thêm bé + câu giữ đầu yên + negative gật đầu; góc I thêm bàn + `Ảnh bố cục: 10`; 18-21 chung góc N (18 vẽ, 19-21 chép; lượt này đặt sẵn `phan1/scene18_start.png` = khung cảnh 21, giữ `scene18_cut.mp4` ở thư mục chạy để `nhieu_phan` không xoá); 8 cắt lại 0,8->3,0 s từ clip gốc, cân màu bằng hàm engine (không gen); 37/45 thay clip nghe bằng clip nghe đạt của cảnh 35/42 (không gen); 39 chỉ gen lại clip nói.
+- Kết quả: CHỜ KIỂM CHỨNG (đã nạp vào Studio, chưa chạy). Cảnh 8 cắt xong 2,2 s.
+- Áp dụng chung?: CÓ một phần (clip nghe trôi máy / hé môi: đo mọi clip nghe, thay bằng clip đạt cùng nhân vật rồi ghép lại, không tốn lượt gen)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · studio · bật Touch VPN hết lỗi vùng khi gen video · loai: studio + muse
+- 17:50 người dùng bật Touch VPN: đến 17:58 có 4 clip xong, 0 lỗi vùng (trước đó 30 phút 0/127 clip). Còn lỗi do trình duyệt VPN chậm: "提示词未发出", "找不到聊天输入框", "附加参考图失败"; mới một số tài khoản ra được clip.
+- Nữ Noel 003: Muse vẽ cửa lái (đóng, tài xế thò ra) nằm ở mặt trước xe, phía trên lưới tản nhiệt - XE tả nhiều chi tiết lưới tản nhiệt kéo góc nhìn chính diện (giả thuyết). Chờ người dùng quyết gen lại.
+- Kết quả: CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (lỗi vùng hàng loạt -> đề xuất Touch VPN, người dùng quyết)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · studio · bật lại VPN với 6 video song song: trang Muse không nhận prompt · loai: studio
+- Hiện tượng: VPN bật 17:51, hết lỗi vùng; BBQ cảnh 6 lỗi 3 lần "提示词未发出" / "找不到聊天输入框"; log có 52 lần "提示词未发出" (17:50-18:12), 17 lần mở trình duyệt VPN; 18:12 D: rảnh 0%, hàng đợi đĩa 12, ghi 166 lượt/s. 18:13 VPN bị tắt lại trong Studio (vpn.json 18:12:56, region "any"), lỗi vùng quay lại; BBQ được dừng.
+- Nguyên nhân (giả thuyết): ổ HDD nghẽn làm trang chậm tải.
+- Cách làm: đề xuất chạy riêng BBQ khi bật VPN, hoặc chuyển `userdata/profiles` sang SSD. Chưa đổi.
+- Kết quả: CHƯA ĐẠT
+- Áp dụng chung?: CÓ (máy này)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · nữ Noel 003 gen lại; VPN tắt lại · loai: muse + studio
+- Bản gen lại lần 1 (xe mũi dài, nhìn bên hông): cửa vẫn mở bung. Lần 2 thêm "whole side of the cab is one continuous surface, the door only a thin seam line, no edge standing out, no gap, no cab interior visible": ĐẠT. Đã đưa câu này vào kịch bản chung.
+- 18:12 trở đi Touch VPN bị tắt (trước đó lỗi "Trang Touch VPN không mở được"): lỗi vùng trở lại, 0 clip trong 30 phút. Đã tạm ngừng nạp.
+- Kết quả: khung đầu ĐẠT; video CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (câu khoá cửa xe đóng)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · push bộ bối cảnh mới lên GitHub (code 25) · loai: studio
+- Commit b760436 đẩy thẳng `HEAD:main` (update.ps1 máy khác kéo main). Gồm dự án xe tải (trừ phan-2-call), 3 loại f367a5ff, man_hinh_dt, engine / split / phụ đề dùng chung. Kiểm trên bản checkout sạch: 0 lỗi.
+- Máy khác: Cap nhat.bat → mở Studio → `cong-cu/nhap_boi_canh.py` (userdata không đồng bộ nên phải nhập dự án).
+- Lỗi đã gặp khi thử công cụ: GET /api/projects luôn trả [] (danh sách dự án ở /api/boot) → tạo nhầm 2 dự án trùng tên; đã chuyển ra `userdata/studio/du-an-thua-0112/` và sửa công cụ.
+- Kết quả: ĐẠT trên máy này; CHỜ KIỂM CHỨNG trên máy khác
+- Áp dụng chung?: CÓ (công cụ gọi API Studio)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · phân vai 30 biến thể mở đầu · loai: anh-tham-chieu
+- Hiện tượng: `cong-cu/cat_mat.py` cắt sai ảnh `NAM-20-30-AUMY-*` (nền xanh sẫm, ngưỡng nền không nhận ra). Trong nhóm này chỉ 05, 06, 07, 08, 10 là nam da trắng không đội mũ.
+- Nguyên nhân: ảnh nhóm này dùng nền xanh khác các nhóm còn lại.
+- Cách làm: `cong-cu/phan_vai.py` sinh `PHAN-VAI-30.md` + `anh/phan-vai/nhom-*.jpg`, riêng nhóm trên cắt theo tỉ lệ khung. Trước khi gen phải cho `cat_mat.py` cắt nhóm này theo cùng cách.
+- Kết quả: CHỜ KIỂM CHỨNG (chưa gen; người dùng chưa duyệt phân vai)
+- Áp dụng chung?: CÓ (mọi dự án cắt mặt từ kho)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · thống nhất 3 tuần + lời 3 ngôn ngữ · loai: kich-ban
+- Hiện tượng: lượt 14, 19, 20 nói "một tuần", lượt 24 nói "Tres semanas".
+- Cách sửa: người dùng chốt BA TUẦN, sửa lượt 14, 19, 20 trong `cong-cu/tao_bien_the.py`; bản Anh, Hindi (`cong-cu/loi_thoai_3ngu.py` → `LOI-THOAI-3-NGON-NGU.md`) sửa theo; bản Hindi đổi "from Mexico" → "from India" (lượt 34, 35). Giữ nguyên các đoạn tiếng Anh gốc; Talka AI không dạy tiếng Tây Ban Nha nên bản tiếng Anh vẫn học tiếng Anh.
+- Kết quả: CHỜ KIỂM CHỨNG (chưa nạp Studio; video gốc đã gen vẫn nói "một tuần" ở cảnh 14, 19, 20).
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · dựng 30 biến thể mở đầu, nạp Studio (chưa gen) · loai: kich-ban
+- Hiện tượng: người dùng cần 3 dự án theo ngôn ngữ, 10 biến thể mỗi dự án, tên `0112_<Ngôn ngữ> Nói xấu vợ <số>_003`.
+- Cách làm: `cong-cu/tao_30.py` dùng lại bảng của `tao_kich_ban.py`, chỉ token hoá cảnh 1-6, tay áo/trang phục ở góc I, J, N và câu chỉ ngôn ngữ; dữ liệu ở `cong-cu/du_lieu_mo_dau.py`; ra `bien-the-30/`. Loại hậu kỳ mới `bbq-mo-dau-gia-su-ai` và `...-hindi` (Nirmala UI, shaping complex; đã thử vẽ một dòng Hindi đúng). Mô tả mẹ đổi tuổi thành đầu 20; chồng `AUMY-10` bỏ chữ "weathered"; xe không ghi "cũ".
+- Lỗi gặp: tên token có CHỮ SỐ (`MD_DONG_1`) không được thay, `kiem-tra` chỉ báo "khoá không có trong kịch bản" -> đổi thành `MD_DONG_MOT`.
+- Phạm vi: phần 1-2 (47 cảnh); phần 3 đang được phiên khác thêm vào bản gốc, chưa đưa vào 30 biến thể.
+- Kết quả: CHỜ KIỂM CHỨNG (kiem-tra --tai-anh 0 lỗi cả 3 file, Studio nạp đủ ảnh; chưa gen cảnh nào).
+- Áp dụng chung?: CÓ (token không dùng chữ số)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · thêm phần 3 và nhập Studio · loai: kich-ban
+- Hiện tượng: người dùng duyệt đề cương phần kết quả; yêu cầu gen riêng phần cuối, khớp video đang có.
+- Cách làm: thêm 10 cảnh (góc V W X Y S T U), nhân vật GD, lượt "phan": 3, `config.json` thêm vị trí phụ đề phần 3, bảng lời 3 ngôn ngữ thêm 8 câu. `cong-cu/phan3_rieng.py` tách phần 3 thành dự án riêng (một phần), mượn khung cảnh 9 của video chính làm `Ảnh bố cục` (file `scene11_start.png`), sau đó chép clip về cảnh 48-57. `kiem-tra --tai-anh` 0 lỗi (bản đủ và bản riêng). Đã nhập dự án riêng, mục hàng đợi e83edb37.
+- Kết quả: CHỜ KIỂM CHỨNG. Chưa gen: lúc 19:47 Studio không còn tài khoản Muse nào (`userdata/api/data/accounts.json` rỗng từ 18:49) và VPN tắt.
+- Áp dụng chung?: CÓ (cách gen riêng một phần rồi ghép bằng cách chép clip)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · xe-tai-call-app · part 2 cho 2 nhân vật Noel (003 + 005) · loai: studio + muse
+- Tạo `cong-cu/tao_call_noel.py`: 2 dự án "Video call xe tai Noel 003 Talka AI / 005 Aiva AI", mỗi dự án 2 biến thể (ông già Noel nam, nữ Noel), dùng lại loại part 2 English của từng app. Tên `English_<mã tài xế>_<BOT Âu Mỹ>`, ghép part 1 theo mã tài xế. File ở `bien-the-boi-canh/phan-2-noel/`.
+- Ảnh gốc người lái ngồi cabin Giáng sinh gen từ ảnh nhân vật Noel (không có khung cận phần 1 vì chưa gen): 4/4 đạt lần đầu, đúng mặt / đồ / tóc, mặt ở nửa dưới khung; ảnh bị dịch xuống 8-14% để tránh ô gia sư.
+- Kết quả: ảnh ĐẠT; video CHỜ KIỂM CHỨNG (chưa xếp hàng)
+- Áp dụng chung?: KHÔNG
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · phần cuối: xem thử lần 1 (cảnh 2, 5, 6, 8) · loai: kich-ban
+- Hiện tượng: phần cuối gen đủ 10/10 (dự án riêng, xuất `D:\Final Luotool\3011 BBQ nói xấu vợ - phần cuối (cảnh 48-57)\`). Góp ý: cảnh 2, 5 thiếu em bé; cảnh 6 phải cận mặt mẹ cùng khung cảnh 3-4, mắt rưng rưng vì vui chứ không khóc, thêm lời "Thank you so much" giọng biết ơn; cảnh 8 phải dùng khung cảnh 7, 9, mẹ đi ngang sau lưng hai người vừa bế con vừa nghe điện thoại, hai người nhìn theo, nói xong thì rời khung hình về lại khung chỉ có hai người.
+- Cách sửa: góc W thêm em bé ở mép trái; góc Y viết lại thành cận mặt cùng hướng máy, `Ảnh bố cục: 4`, có lời (lượt 53, emo `relieved` vì chưa có `grateful` trong EMO_CUES); cảnh 8 đổi sang góc S, `Khung đầu từ cảnh: 7`, `Giữ sau lời: 2.5` để có đoạn rời khung; góc T bỏ; cảnh 10 `Ảnh bố cục: 7`. Đã nạp vào dự án riêng và gen lại cảnh 2, 5, 6, 8 (sao lưu ở `userdata-backup/20261201-195506-...`).
+- Kết quả: ĐẠT (người dùng duyệt phần cuối 02/12/2026 sau lượt sửa thứ hai: cảnh 2, 5 tư thế ngồi đối diện + em bé, cảnh 3, 4 nhiệt huyết hơn, cảnh 5 giám đốc vui vừa phải, cảnh 6 cận mặt mắt rưng rưng + "Thank you so much", cảnh 8 hai người không gật và về đúng khung cảnh 9).
+- Áp dụng chung?: CÓ một phần (cảnh có người đi ngang qua rồi rời khung: dùng `Khung đầu từ cảnh` + `Giữ sau lời`)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · xe-tai-call-es · ghép 23 video 005 bối cảnh; sửa lảm nhảm NAM-20-30-LAT-04; dự án Spanish 4 bản · loai: studio + muse
+- Ghép part 2 vào 23/30 video 005 bối cảnh theo MÃ tài xế, chép Drive NHIPTY\0112\005 (độ dài = part 1 + part 2, SHA khớp, ảnh nối soát): ES 1,2,5,9,10; EN 2-8,10 (bản `-sua1` cho NAM-20-30-AUMY-05, BOT Âu Mỹ); HINDI 1-10 (Drive hindi\005). Chưa ghép: 2 video Noel, ES 3/4/6/7/8.
+- Sửa lảm nhảm (lượt 1 gia sư nói thêm ~6 s): `sua_call.py ... --nhanh 1:2.5:6` (tua x6 + tắt tiếng từ 2,5 s, giữ khung cuối nên không nhảy): 8,5 -> 3,5 s, video 64,3 -> 59,4 s. Công cụ thêm dự án Spanish (hậu kỳ xe-tai-call-es) và chuỗi atempo cho hệ số > 2.
+- Còn lỗi khác trong cùng video: câu đầu của gia sư nghe thành tiếng TÂY BAN NHA "¿De dónde eres?" (Whisper nhận es 0,99) trong khi phụ đề và 2 video kia là tiếng Anh "Where are you from?". Cần gen lại cảnh 1 (chờ người dùng quyết).
+- Dự án "Video call xe tai Spanish 005 Aiva AI (4 ban boi canh)" (`tao_call_es4.py`): 4 tài xế NAM-20-30-LAT-03, NU-30-45-LAT-04, NU-30-45-LAT-05, NU-20-30-LAT-03; NU-30-45-LAT-05 ảnh gốc mới từ khung part 1 mới (áo khoác mùa đông, đạt); 2 bản đã gen dở (11/13, 12/13) được chép sang để chạy tiếp. Đã xếp hàng và bắt đầu.
+- Kết quả: ghép ĐẠT; video part 2 mới CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (nhanh x lớn để rút đoạn thừa không giật hình)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · xe-tai-call-es · gen lại cảnh 1 NAM-20-30-LAT-04 (câu đầu gia sư tiếng Anh) · loai: muse
+- `sua_call.py ... --lan 2 --lai 1 --ghi-chu "say this first line in ENGLISH, word for word ... Do NOT translate it into Spanish"`: lượt 1 ra đúng "Where are you from?" (Whisper en 0,99), 1,8 s, không đoạn thừa; chỗ nối sang cảnh 2 liền; video 64,3 -> 57,7 s. Gen mất vài lần vì Muse tự phóng khung (mức 1,08 / 1,01, DAY lệch cỡ x1,18) rồi chấp nhận lần cuối.
+- Ghép: `Xe tải bối cảnh ES_005 (4)` 90,6 s = 32,9 + 57,7, đã lên Drive 0112\005 (24 video), SHA khớp.
+- Nguyên nhân gốc lỗi: câu tiếng Anh đầu lượt 1 trong kịch bản Spanish bị Muse dịch / đọc tiếng Tây Ban Nha và nói thêm; ghi chú ép tiếng Anh sửa được.
+- Kết quả: ĐẠT
+- Áp dụng chung?: CÓ (Spanish part 2 còn câu tiếng Anh nguyên văn: soát lượt 1, 2)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · bbq-phong-van-gia-su-ai · đưa các góp ý vào thể loại để video sau không lặp lỗi · loai: kich-ban
+- Hiện tượng: người dùng yêu cầu mọi lỗi đã góp ý phải được sửa vào dự án chứ không chỉ video đang gen.
+- Cách làm: (1) mọi sửa kịch bản nằm trong `tao_kich_ban.py` / `tao_bien_the.py`; `tao_30.py` lấy lại các bảng đó nên bộ 30 biến thể được sinh lại và có thêm phần 3 (giám đốc, phòng khách / bếp, giọng Anh theo nhóm, phụ đề Hindi); (2) `_chung/bbq_kiem_nghe.py` kiểm tra thêm clip nghe của người thật (nền dời, phóng, miệng) cho ba thể loại BBQ, bọc `split._gen_listen` bằng cờ threading.local nên video thể loại khác không bị ảnh hưởng; (3) 10 quy tắc ghi trong `PROMPT-CHO-AGENT.txt`.
+- Kết quả: `kiem-tra --tai-anh` 0 lỗi cả ba file 30 biến thể và bản gốc; thử hàm kiểm tra trên clip thật: bắt đúng cảnh 37 và 45 bản cũ, không bắt các clip đạt (cảnh 33, 35, 40, 42, 43), mô phỏng gen lại chọn đúng clip đạt, thread khác không bị ảnh hưởng. CHỜ KIỂM CHỨNG trên lượt gen thật.
+- Áp dụng chung?: CÓ một phần (kiểm tra trôi máy / hé môi của clip nghe có thể dùng cho thể loại khác nếu người dùng yêu cầu; hiện chỉ BBQ)
+- Đã chưng cất vào: chưa
+
+### 2026-12-01 · f367a5ff-canh-sat-chan-xe-tai-boicanh · soát lỗi thân xe + cửa xe, sửa kịch bản chung · loai: muse + studio
+- Soát khung đầu 30 video 005 (xong) và 5 video 003 (đang gen): CẢ 30 video chỉ có đầu kéo (cabin + bình dầu) không có thùng / rơ-moóc, phía sau cabin trống rỗng ở những khung lộ phần sau; cửa lái BỊ MỞ BUNG ở 005 #14 (trắng, bãi container) và #30 (đỏ, cầu biển), cả hai góc 18 (chéo từ đầu xe); 003 #3 / #14 / #30 khi gen thử cũng mở cửa. Người dùng: chỉ sửa video nào góc cam LỘ thân xe bị mất; góc không lộ thì giữ.
+- Cách sửa (tao_boi_canh.py → Studio PUT loại + 2 dự án): token `TRAILER` (thùng cùng sơn / trang trí với cabin) vào SET LOCK ("wherever the camera sees behind the cab it shows this trailer, never empty space or a bare cab"); câu thùng trong khung 1 chỉ cho góc lộ phần sau (mặc định, 18, nữ Noel 003; góc 35 không); khoá cửa: "The driver sits inside the cab behind the SHUT door and does not get out: the door is closed and flush in the flat side wall, its edges only thin seam lines, no gap, no hinge side standing away, handle on the flat wall below the window; only the glass of the SIDE window is lowered", negative "standing on the footstep, getting out; a door standing away from the cab body; a visible hinge gap; a bare tractor cab with no trailer". Cảnh 11: "leans out through the rolled-down window of the shut driver's door". Bản thử 3/3 (003 #3, #14, #30) đóng cửa + có thùng, trước đó 0/3.
+- Bài học: nhắc "cửa đóng" ngắn không đủ; phải tả cửa là mặt phẳng liền trên thân cabin + cấm tài xế bước ra bậc; mỗi mô tả "wide-open window" đều làm Muse mở cửa. Gen thử khung ngoài hàng đợi chậm khi LUO-API đang bận (3 ảnh / 10 phút), nên duyệt khung đầu do pipeline tự gen thì nhanh hơn.
+- Đang làm: 003 chạy lại sau khi sửa (5 video làm lại từ cảnh 1; slot 1, 2 khung đầu mới đạt, clip cảnh 1 đã gen). Chưa sửa video 005 đã xong.
+- Kết quả: khung đầu ĐẠT (5/5 mẫu mới); video CHỜ KIỂM CHỨNG
+- Áp dụng chung?: CÓ (mọi dự án có xe tải / cabin có người thò ra cửa sổ)
+- Đã chưng cất vào: chưa
+
+## 02/12/2026 · 761c6e30-diego-rua-bat: sửa theo góp ý biến thể test diego-goc-01 (sửa tại chỗ, chưa gen lại)
+- Góp ý: cảnh 1 thiếu Diego + điện thoại robot, phải là cảnh 2 bồi bàn đặt chậu đĩa lên bồn chế giễu; điện thoại lệch chỗ giữa cảnh 1-4; cảnh 4 phải dùng lại khung cảnh 3; cảnh 6-7, 10 phải là góc rộng nhà bếp (quản lý đẩy cửa chạy vào, nhân viên áo đỏ ngơ ngác, Diego đi nhanh lại); cảnh 8 nền đổi liên tục; nói chậm ở 7-10, 15-18; cảnh 11-13 thêm 2 nhân viên phụ phía sau (há hốc mồm / vỗ tay SONG SONG hành động chính); cảnh 13 đĩa bị ném rồi biến mất; cảnh 14 phải nối khung cuối cảnh 13.
+- Nguyên nhân: kịch bản gốc tự đơn giản hoá (cảnh 1 chỉ 2 bồi bàn, cận mặt cho cảnh 6/7); mỗi cảnh tả điện thoại một kiểu; cảnh 8 cận mặt mà nền chỉ tả "mờ" nên Muse đổi nền; tốc độ 3,7 từ/giây dùng chung cho mọi cảnh.
+- Sửa (SAMPLE/761c6e30-diego-rua-bat/cong-cu/tao_kich_ban.py + tao_bien_the.py; cập nhật PUT loại a997/e60b và dự án 392a/b339 bằng cong-cu/cap_nhat_studio.py): token VI_TRI_DT (một chỗ đặt điện thoại cho góc A,B,C + SET LOCK); cảnh 4 dùng `Khung đầu từ cảnh: 3` (cùng góc C); góc L rộng (cảnh 6, nối sang 7 với Diego đi vào từ mép phải, người khác đứng yên), góc W rộng (cảnh 10, hai bồi bàn chạy ra khỏi khung); cảnh 8/9 cận nhưng nền bếp ghi cố định (BG8); trường mới `pace` (4,6 / 4,4 từ/giây), `fond` (người phụ làm song song từ khung đầu), `people`, `after`; cảnh 13 đặt đĩa lên gờ bồn rồi bắt tay; cảnh 14 = góc S nối khung cuối cảnh 13, quản lý quay đi, hai bồi bàn chạy tới và hỏi (góc G bắt đầu ở cảnh 15). Robot ở cảnh 1 chỉ máy môi, không có tiếng (một clip một giọng).
+- Kết quả: CHỜ KIỂM CHỨNG (Studio gen lại toàn bộ). Rủi ro: cảnh 1 có 3 người + điện thoại; hai bồi bàn chạy ra khỏi khung đúng nhịp cảnh 10; "nói nhanh" phụ thuộc Muse (có thể cần nâng Tốc độ tăng tối đa). Riêng thể loại; chưa chưng cất.
+
+### 2026-12-02 · bbq-phong-van-gia-su-ai · duyệt phần cuối · loai: kich-ban
+- Hiện tượng: người dùng xem bản `bbq-goc-lucia-phan3-lan2.mp4` và báo "phần này đã hoàn thiện, oke rồi".
+- Cách làm: đánh dấu đề cương phần 3 ĐÃ DUYỆT; bộ 30 biến thể (đã có phần 3) chờ người dùng cho phép gen, video chính còn đang chạy.
+- Kết quả: ĐẠT với phần cuối; kiểm tra clip nghe tự động (`_chung/bbq_kiem_nghe.py`) vẫn CHỜ KIỂM CHỨNG trên lượt gen thật.
+- Áp dụng chung?: CÓ (phần cuối cho cả 30 biến thể)
+- Đã chưng cất vào: chưa
+
+### 2026-12-02 · bbq-phong-van-gia-su-ai · video chính: cảnh 8 nối khung cuối cảnh 7, cảnh 19 quay đầu về phía chồng · loai: muse
+- Hiện tượng: cảnh 8 (hàng ứng viên) bắt đầu bằng khung vẽ riêng, cắt tay; cảnh 19 vợ quay mặt về phía camera khi nói.
+- Cách sửa: `tao_kich_ban.py`: cảnh 8 đổi thành góc E nối khung cuối cảnh 7 (`noi`), hành động cười khinh bỉ giữ nguyên, mẹ ngồi yên; bỏ `Ảnh bố cục` 8 của cảnh 7. Cảnh 19: chỉ đổi dòng hướng nhìn và hành động (đầu quay về phía chồng đứng sau bên phải), giữ khung đầu cảnh 18 và lời thoại. Nạp kịch bản bản 47 lượt (bỏ PHAN 3) vào Studio, xoá cảnh 8 và video cảnh 19, sao lưu `userdata-backup/20261202-005256-...`.
+- Kết quả: ĐẠT cảnh 8 (khung đầu lệch 4,9/255 so với khung cuối cảnh 7). Cảnh 19: vợ quay đầu về phía chồng từ giây 1,6; lời nghe đủ "Tengo otra entrevista en una semana." (lần gen thứ 3; hai lần đầu Muse nói sai chữ). CHỜ NGƯỜI DÙNG DUYỆT.
+- Áp dụng chung?: CÓ (cảnh 8 nối khung cuối cảnh 7 và hướng nhìn của cảnh 19 nằm trong bộ sinh kịch bản nên bộ 30 biến thể sinh lại sẽ có)
 - Đã chưng cất vào: chưa

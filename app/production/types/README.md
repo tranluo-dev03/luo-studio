@@ -56,7 +56,10 @@ Sau hậu kỳ riêng, Studio vẫn gắn Thương hiệu của dự án (logo, 
 Thể loại mới cần trộn chế độ hoặc phụ đề kiểu này: tạo `types/<mã>/gen.py` / `post.py` vài dòng gọi `_chung` (xem `san-bay-gia-su-ai/`), chỉ viết code mới cho phần thật sự khác.
 
 ## Thể loại có code riêng
+- `speaker-tang-4/`: MỘT phần cảnh thường, một diễn giả. Chỉ hậu kỳ: phụ đề in hoa trắng, cụm ≤ 3 từ, qua `_chung/hau_ky.py`.
 - `talka-bang-tu-vung/`: hậu kỳ: bút đỏ chỉ chữ + chữ tiếng Anh hiện khi đọc, logo, bảng chữ quảng cáo, end card, không phụ đề.
+- `check-hanh-ly-cong-quet-arab/`: hậu kỳ: phụ đề song ngữ Anh/Ả Rập, mỗi dòng ≤ 7 từ (`phu_de.toi_da_tu`), chữ Ả Rập shaping complex.
+- `check-hanh-ly-cong-quet-spanish-hook`: bản đổi hook của `check-hanh-ly-cong-quet-spanish`: phụ đề Anh/Tây Ban Nha qua `_chung/hau_ky.py`, rồi `hook_fx.py` thêm chữ, viền đỏ, đóng băng, làm mờ, đếm ngược và tiếng theo `HK_MA`/`HK_CHU` vào đoạn mở đầu của cảnh 1.
 - `ai-tutor-ngoi-doc/`: hậu kỳ: khung bảng gen bằng AI + chữ/phiên âm điền theo lời đọc, nhãn góc dưới, không phụ đề.
 - `san-bay-gia-su-ai/`: gen: phần 1 tình huống (cảnh thường) + phần 2 người dùng và AI gen riêng rồi ghép, nhoè chuyển cảnh; hậu kỳ: phụ đề 2 màu + dòng dịch + ❌/✅/$ + viền sai/đúng.
 - `canh-sat-gia-su-ai/`: cùng khuôn `san-bay-gia-su-ai` (hoạt hình 3D): phần 1 cảnh sát chặn xe, 3 nhân vật, mỗi cảnh một góc máy; phần 2 tài xế + AI ghép 2 lớp; phụ đề ô vàng / ô đen chữ xanh ngọc / ô trắng, tô màu từ sai/đúng. Chỉ khác `config.json`.

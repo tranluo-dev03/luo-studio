@@ -30,6 +30,13 @@
   "POS_JEFA": "RIGHT",
   "NGHE_JEFA": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
   "NHIN_JEFA": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
+  "TEN_GD": "the director",
+  "NGUOI_GD": "a man in his mid forties with light olive skin and short gray hair, a charcoal grey suit over a white shirt and a dark blue tie",
+  "GIONG_GD": "a calm, deep, professional man's voice around 115-125 Hz",
+  "VAI_GD": "company director",
+  "POS_GD": "RIGHT",
+  "NGHE_GD": "keeps the mouth closed and looks where the clip's EYE LINE says, small natural blinks, hands where the clip puts them",
+  "NHIN_GD": "keeps the eyes where the clip's EYE LINE says while speaking, never into the lens",
   "TEN_CHI": "the older woman",
   "NGUOI_CHI": "a woman in her mid forties with dark-brown skin and short curly gray hair, a dark purple zip jacket over a grey t-shirt",
   "GIONG_CHI": "a lower, mature, direct Mexican woman's voice around 180 Hz, slightly husky",
@@ -57,6 +64,7 @@
   "NEN_PV": "a small plain interview room with beige walls and a wooden floor",
   "NEN_BEP_TOI": "a home kitchen with light wooden cabinets, a granite counter, a steel sink and an open doorway",
   "NEN_BAN_AN": "a cosy dining kitchen with a round stone table, a white fridge and sheer curtains",
+  "NEN_CUOI": "a cosy living room with a beige sofa, two wooden chairs, a small low table and an open doorway",
   "UNG_VIEN": "four young Mexican job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
   "nguoi_theo_canh": true,
   "LOGO_DT": "the app screen shown in the screen reference image, copied exactly: a bright blue background, a white humanoid robot with a calm female face, head and shoulders facing front, filling the upper two thirds, a dark navy band below it with the words \"Talka AI\" in large bold white letters, the same sizes, positions and colours as in that reference image; under that single name the dark navy band continues completely empty and smooth down to the bottom edge of the screen",
@@ -157,7 +165,7 @@
    },
    {
     "who": "jefa",
-    "text": "Tranquila. Tienes una semana para prepararte.",
+    "text": "Tranquila. Tienes tres semanas para prepararte.",
     "emo": "reassuring",
     "fx": "none",
     "phan": 1
@@ -192,14 +200,14 @@
    },
    {
     "who": "hoc",
-    "text": "Tengo otra entrevista en una semana.",
+    "text": "Tengo otra entrevista en tres semanas.",
     "emo": "hesitant",
     "fx": "none",
     "phan": 1
    },
    {
     "who": "chong",
-    "text": "¿Y en una semana sí vas a hablar inglés?",
+    "text": "¿Y en tres semanas sí vas a hablar inglés?",
     "emo": "skeptical",
     "fx": "none",
     "phan": 1
@@ -408,6 +416,82 @@
     "fx": "none",
     "phan": 2,
     "c": "yellow"
+   },
+   {
+    "who": "hoc",
+    "text": "[KHONG LOI]",
+    "emo": "",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "gd",
+    "text": "So, tell me. What's your greatest strength?",
+    "emo": "friendly, interested",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Cuéntame, ¿cuál es tu mayor fortaleza?"
+   },
+   {
+    "who": "hoc",
+    "text": "My greatest strength is that I never give up.",
+    "emo": "hopeful, enthusiastic",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Mi mayor fortaleza es que nunca me rindo."
+   },
+   {
+    "who": "hoc",
+    "text": "And I learn fast, even with a baby.",
+    "emo": "enthusiastic, hopeful",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Y aprendo rápido, incluso con un bebé."
+   },
+   {
+    "who": "gd",
+    "text": "Excellent. Welcome to the team.",
+    "emo": "warm, relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Excelente. Bienvenida al equipo."
+   },
+   {
+    "who": "hoc",
+    "text": "Thank you so much.",
+    "emo": "relieved",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Muchas gracias."
+   },
+   {
+    "who": "ban",
+    "text": "Oye, ¿no decías que ella no hablaba inglés?",
+    "emo": "surprised",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yes, Monday at nine. See you there.",
+    "emo": "confident",
+    "fx": "none",
+    "phan": 3,
+    "dich": "Sí, el lunes a las nueve. Nos vemos allí."
+   },
+   {
+    "who": "chong",
+    "text": "Me equivoqué contigo.",
+    "emo": "embarrassed",
+    "fx": "none",
+    "phan": 3
+   },
+   {
+    "who": "hoc",
+    "text": "Yo empecé a practicar con Talka AI. ¿Y tú?",
+    "emo": "warm",
+    "fx": "none",
+    "phan": 3
    }
   ],
   "refs": {
@@ -417,6 +501,7 @@
    "NGUOI_JEFA": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-AUMY-02.jpg",
    "NGUOI_CHI": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NU-30-45-LAT-08.jpg",
    "NGUOI_DAY": "BOT-TALKA-DEF-LATIN-02",
+   "NGUOI_GD": "SAMPLE/bbq-phong-van-gia-su-ai/anh/mat/NAM-30-45-AUMY-08.jpg",
    "LOGO_DT": [
     "SAMPLE/_chung/man-hinh-dt/talka-003.png"
    ]

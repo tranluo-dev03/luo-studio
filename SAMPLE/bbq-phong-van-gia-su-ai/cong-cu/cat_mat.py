@@ -23,6 +23,14 @@ def nguoi(im):
 
 def cat(ma):
     im = Image.open(os.path.join(KHO, ma + ".webp")).convert("RGB")
+    if ma.startswith("NAM-20-30-AUMY"):   # nhóm này nền xanh sẫm, ngưỡng nền không nhận ra (01/12): người đứng giữa khung, cắt theo tỉ lệ
+        w_, h_ = im.size
+        out = im.crop((round(w_ * .36), round(h_ * .025), round(w_ * .64), round(h_ * .185)))
+        out = out.resize((768, round(768 * out.height / out.width)), Image.LANCZOS)
+        os.makedirs(OUT, exist_ok=True)
+        p = os.path.join(OUT, ma + ".jpg")
+        out.save(p, quality=95)
+        return p
     m = nguoi(im)
     x0, y0, x1, y1 = m.getbbox()
     h = round((y1 - y0) * CAO_DAU)

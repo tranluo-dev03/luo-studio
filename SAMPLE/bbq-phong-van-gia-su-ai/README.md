@@ -44,5 +44,15 @@ Gọi dự án bằng mã `bbq-phong-van-gia-su-ai` (biến thể `bbq-goc-lucia
 Lệnh `nhap` luôn tạo dự án MỚI. Máy đã có dự án cũ muốn dùng lại thì cập nhật kịch bản của loại dự án và biến thể thay vì nhập lại.
 Clip đã gen không đi theo; các chỗ chỉnh tay trên lượt gen cũ (cắt cảnh 8, thay clip nghe cảnh 37, 45) không áp dụng cho lượt gen mới, cần soát lại.
 
+Phần 3 (thêm 01/12, theo `DE-CUONG-PHAN-3.md`): 10 cảnh 48-57, phỏng vấn lại -> được nhận -> ở nhà người chồng nhận mình sai -> lời mời Talka AI.
+Giám đốc `GD` = `NAM-30-45-AUMY-08`. Góc mới V, W, X, Y (phỏng vấn) và S, T, U (trong nhà, `NEN_CUOI`). Video đủ: 57 cảnh.
+Gen riêng phần cuối không đụng cảnh khác: `cong-cu/phan3_rieng.py tao` -> nhập `phan3/*` thành dự án riêng -> `khung` (ảnh bố cục phòng chờ từ cảnh 9 video chính)
+-> gen -> `ghep` (chép clip sang cảnh 48-57 của video chính) -> nạp kịch bản + biến thể đủ 57 lượt vào dự án chính.
+Lưu ý khi ghép: lời cảnh 14, 19, 20 đã đổi sang "ba tuần"; clip cảnh 14 cũ vẫn nói "một tuần", phải gen lại cảnh 14 (và 15 nối khung).
+
+Kiểm tra tự động clip nghe (01/12/2026): `app/production/types/_chung/bbq_kiem_nghe.py`, gen.py của `bbq-phong-van-gia-su-ai`, `bbq-mo-dau-gia-su-ai`, `bbq-mo-dau-gia-su-ai-hindi` bật.
+Clip nghe của người thật nền dời quá 3 px, phóng quá 3% hoặc miệng quá 0,0062 thì gen lại thêm tối đa 2 lần, vẫn xấu thì dùng clip nghe đạt của chính nhân vật. Đã thử trên clip cảnh 37 (13,6 px) và 45 (0,0066-0,0079).
+Bộ 30 biến thể (`bien-the-30/`) từ 01/12 có đủ phần 3, mỗi biến thể 57 cảnh: giám đốc theo `GIAM_DOC` trong `tao_30.py`, phần cuối ở phòng khách (bối cảnh số lẻ) hoặc bếp (số chẵn).
+
 Rủi ro: HOC/JEFA/CHI cùng giới chung khung (Muse dễ nhép nhầm); em bé dễ đổi hình giữa các góc; nhân vật quay lưng ở góc H.
-Chưa làm: phần kết quả (phỏng vấn lại, BBQ lần 2) đã bàn riêng, không nằm trong bản bám gốc.
+Bản bám gốc là phần 1-2; phần 3 (kết quả) là phần thêm mới 01/12, bộ 30 biến thể (`bien-the-30/`) chưa gồm phần 3.
