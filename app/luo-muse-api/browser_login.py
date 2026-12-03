@@ -1,7 +1,7 @@
 """Cửa sổ Chrome thật (có giao diện) cho từng tài khoản Muse.
 
 - Đăng nhập: mở Chrome với hồ sơ TRỐNG (cookie sạch) ở muse.ai. Người dùng tự nhập email / mã. Nếu tài khoản có hộp thư
-  Outlook kèm refresh_token + client_id (tuỳ chọn), LUO tự điền email, tự đọc mã OTP trong hộp thư và điền vào; bước nào
+  nhận mã (chuỗi Outlook hoặc link hộp thư, xem hop_thu.py; tuỳ chọn), LUO tự điền email, tự đọc mã OTP và điền vào; bước nào
   không tự làm được (captcha, trang khác thường) thì người dùng làm tiếp bằng tay trong cùng cửa sổ. Khi phiên Muse đã được cấp
   (/api/session trả "assigned"), LUO đọc cookie (kể cả httpOnly, qua CDP), lưu vào tài khoản rồi tự đóng cửa sổ.
   Hồ sơ trình duyệt đó được giữ lại làm hồ sơ "xem" của tài khoản.
@@ -18,6 +18,7 @@ import hashlib
 import json
 import logging
 import os
+import re
 import shutil
 import socket
 import subprocess
@@ -25,6 +26,7 @@ import threading
 import time
 import uuid
 
+import hop_thu
 from cdp import CDP, http_json
 
 log = logging.getLogger("muse2api.login")
@@ -32,6 +34,18 @@ log = logging.getLogger("muse2api.login")
 LOGIN_TIMEOUT = 15 * 60          # chờ người dùng đăng nhập tối đa 15 phút
 BATCH_ITEM_TIMEOUT = 6 * 60      # thêm theo lô: mỗi tài khoản tối đa 6 phút rồi chuyển sang dòng kế
 NEED = ("hatch_sess", "hatch_native_auth_device")
+
+# Trang Muse chặn sau khi đã gửi mã: nhận ra để báo đúng lý do, không ngồi chờ hết giờ
+BLOCK_PAGES = (
+    (re.compile(r"waitlist|you.?re on the list", re.I), "Tài khoản đang ở danh sách chờ (whitelist)."),
+    (re.compile(r"confirm (that )?you.?re (a )?human|verify you.?re human|i am not a robot", re.I), "Muse đòi xác minh người thật (check human)."),
+    (re.compile(r"account (has been |is )?(disabled|suspended)|you.?ve been disconnected", re.I), "Tài khoản đã bị khoá / disconnect."),
+    (re.compile(r"finish (setting up|creating)|your birthday|date of birth", re.I), "Muse đòi tạo tài khoản mới (tài khoản cũ có thể đã bị xoá)."),
+    (re.compile(r"confirm your meta account|authenticator app|two-factor|upload (a |your )?(photo|id)", re.I), "Muse bắt xác minh tài khoản."),
+    (re.compile(r"continue with your meta account", re.I), "Muse hỏi chọn dùng Meta Account cũ hay tạo mới."),
+    (re.compile(r"something went wrong", re.I), "Muse báo 'Something went wrong'."),
+)
+BLOCK_AFTER = 60                 # thêm theo lô: điền mã xong chừng này giây chưa vào được thì đọc trang xem bị chặn gì
 
 
 def _free_port() -> int:
@@ -79,7 +93,7 @@ class _Sess:
         self.message = ""
         self.created = time.time()
         self.cancel = threading.Event()
-        self.mail: dict | None = None    # {"email","refresh_token","client_id"}: tự điền email + tự lấy OTP
+        self.mail: dict | None = None    # {"email","hop"} (bản cũ: email, refresh_token, client_id): tự điền email + tự lấy OTP
         self.fail_fast = False           # chạy theo lô: tự động thất bại hẳn thì báo lỗi ngay, không chờ người làm tay
         self.auto_failed = ""            # lý do tự động thất bại hẳn (dùng với fail_fast)
 
@@ -232,7 +246,7 @@ class LoginBrowsers:
                     return s.public()
             tmp = _Sess("login", label, account_id, "")
             tmp.profile = self._login_profile(tmp.token)
-            tmp.mail = dict(mail) if mail and mail.get("refresh_token") else None
+            tmp.mail = dict(mail) if hop_thu.dung_duoc(mail) else None
             tmp.fail_fast = bool(fail_fast and tmp.mail)
             self._sess[tmp.token] = tmp
         shutil.rmtree(tmp.profile, ignore_errors=True)
@@ -298,7 +312,7 @@ class LoginBrowsers:
             return {"cookies": cookies, "cookies_exp": exp} if cookies.get("hatch_vml") else None
         return r if r.get("ok") else None
 
-    # ---------------- tự đăng nhập bằng hộp thư Outlook (tuỳ chọn) ----------------
+    # ---------------- tự đăng nhập bằng hộp thư nhận mã (tuỳ chọn) ----------------
     _JS_EMAIL = r"""(() => {
       const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && !e.disabled; };
       const lab = i => ((i.labels && i.labels[0] && i.labels[0].textContent) || '') + ' ' + (i.getAttribute('aria-label') || '') + ' ' + (i.placeholder || '');
@@ -422,12 +436,19 @@ class LoginBrowsers:
         time.sleep(3)
 
     def _auto_round(self, s: _Sess, page: CDP, rnd: int, new_token) -> tuple[str, str]:
-        """Một vòng: điền email -> Muse gửi mã -> lấy mã MỚI trong Outlook -> điền -> kiểm tra Muse có nhận không.
+        """Một vòng: điền email -> Muse gửi mã -> lấy mã MỚI trong hộp thư -> điền -> kiểm tra Muse có nhận không.
         Trả ("ok", "") | ("retry", lý do) | ("fail", lý do)."""
-        import outlook_otp
         tag = f" (vòng {rnd}/3)" if rnd > 1 else ""
         email = s.mail["email"]
-        sent, since, ignore = False, 0.0, None
+        hop = dict(hop_thu.hop_cua(s.mail))
+
+        def save_token(rt: str):
+            if s.mail.get("hop"):
+                s.mail["hop"] = {**s.mail["hop"], "refresh_token": rt}
+            new_token(rt)
+
+        box = None
+        sent, ignore = False, set()
         for attempt in range(1, 4):   # chưa sang bước nhập mã thì tải lại trang và điền lại
             if s.state != "waiting" or s.cancel.is_set():
                 return "ok", ""
@@ -441,13 +462,10 @@ class LoginBrowsers:
                 self._reload(page)
                 continue
             try:   # chụp danh sách thư hiện có TRƯỚC khi bấm Continue: mã cũ trong hộp thư sẽ bị bỏ qua
-                ignore = outlook_otp.snapshot(s.mail, new_token)
-            except outlook_otp.MailAuthError as exc:
+                box = box or hop_thu.tao(hop, lambda url: self._read_url(s, url), save_token)
+                ignore = hop_thu.chup(box)
+            except hop_thu.HopThuLoi as exc:   # không biết mã nào cũ thì không xin mã: tránh điền nhầm
                 return "fail", f"{exc}."
-            except Exception as exc:  # noqa: BLE001
-                log.info("không chụp được hộp thư: %s", exc)
-                ignore = None
-            since = time.time()
             if not page.evaluate(self._JS_SUBMIT, timeout=10):
                 self._press_enter(page)
             end = time.time() + 20
@@ -464,16 +482,16 @@ class LoginBrowsers:
             s.message = f"Muse chưa nhận email (lần {attempt}/3), tải lại trang và thử lại…"
             self._reload(page)
         if not sent:
-            return "fail", "Muse không chuyển sang bước nhập mã sau 3 lần thử (trang tải chậm hoặc có captcha)."
-        s.message = f"Đã gửi mã tới {email}, đang đợi thư MỚI trong hộp Outlook…{tag}"
+            return "fail", self._blocked(page) or "Muse không chuyển sang bước nhập mã sau 3 lần thử (trang tải chậm hoặc có captcha)."
+        s.message = f"Đã gửi mã tới {email}, đang đợi thư MỚI trong hộp thư…{tag}"
         try:
-            code = outlook_otp.wait_code(s.mail, since, timeout=180, cancel=s.cancel, on_new_token=new_token, ignore=ignore)
-        except outlook_otp.MailAuthError as exc:
+            code = hop_thu.doi_ma(box, ignore, timeout=180, huy=s.cancel)
+        except hop_thu.HopThuLoi as exc:
             return "fail", f"{exc}."
         if s.state != "waiting" or s.cancel.is_set():
             return "ok", ""
         if not code:
-            return "fail", "Quá 3 phút chưa thấy thư mã mới của Muse (Hộp thư đến / Junk)."
+            return "fail", "Quá 3 phút chưa thấy thư mã mới của Muse trong hộp thư."
         kind = self._wait_js(s, page, self._JS_CODE, 30)
         if not kind:
             return "fail", f"Đã lấy được mã {code} nhưng không thấy ô nhập mã."
@@ -534,6 +552,8 @@ class LoginBrowsers:
             for rnd in range(1, 4):
                 res, why = self._auto_round(s, page, rnd, new_token)
                 if res == "ok":
+                    if s.fail_fast:
+                        self._report_block(s, page, fail)
                     return
                 if res == "fail":
                     return fail(why)
@@ -547,6 +567,42 @@ class LoginBrowsers:
         finally:
             if page:
                 page.close()
+
+    def _read_url(self, s: _Sess, url: str) -> str:
+        """Chữ trên một trang hộp thư, mở ở tab phụ của cửa sổ đăng nhập (trang không có API để đọc)."""
+        try:
+            res = s.browser.send("Target.createTarget", {"url": url, "background": True}, timeout=20)
+            tid = res.get("result", {}).get("targetId")
+            time.sleep(6)
+            tab = next((t for t in http_json(f"http://127.0.0.1:{s.port}/json/list", timeout=5) if t.get("id") == tid), None)
+            if not tab:
+                raise RuntimeError("không thấy tab hộp thư")
+            c = CDP(tab["webSocketDebuggerUrl"], timeout=30)
+            try:
+                return str(c.evaluate("document.body ? document.body.innerText : ''", timeout=15) or "")
+            finally:
+                c.close()
+                s.browser.send("Target.closeTarget", {"targetId": tid}, timeout=10)
+        except Exception as exc:  # noqa: BLE001
+            raise hop_thu.HopThuLoi(f"Không đọc được trang hộp thư ({str(exc)[:100]})") from None
+
+    def _blocked(self, page: CDP) -> str:
+        """Lý do Muse chặn, đọc từ chữ trên trang; không nhận ra thì trả rỗng."""
+        try:
+            text = str(page.evaluate("document.body ? document.body.innerText.slice(0, 4000) : ''", timeout=10) or "")
+        except Exception:  # noqa: BLE001
+            return ""
+        return next((why for rx, why in BLOCK_PAGES if rx.search(text)), "")
+
+    def _report_block(self, s: _Sess, page: CDP, fail):
+        end = time.time() + BLOCK_AFTER
+        while time.time() < end:
+            if s.state != "waiting" or s.cancel.is_set():
+                return
+            time.sleep(1)
+        why = self._blocked(page)
+        if why and s.state == "waiting":
+            fail(why)
 
     def _watch_login(self, s: _Sess):
         deadline = time.time() + LOGIN_TIMEOUT
@@ -668,11 +724,10 @@ class LoginBrowsers:
             with self._lock:
                 self._sess.pop(s.token, None)
 
-    # ---------------- thêm tài khoản theo lô (mỗi dòng email|password|refresh_token|client_id) ----------------
+    # ---------------- thêm tài khoản theo lô (mỗi dòng một tài khoản + hộp thư nhận mã) ----------------
     def start_batch(self, lines: list[str], item_timeout: int = BATCH_ITEM_TIMEOUT) -> dict:
         """Đăng nhập lần lượt từng dòng (mỗi lần một cửa sổ Chrome, tự điền email + OTP). Email đã có trong LUO thì
         đăng nhập lại chính tài khoản đó thay vì thêm trùng."""
-        import outlook_otp
         with self._lock:
             for b in self._batches.values():
                 if b["state"] == "running":
@@ -682,10 +737,10 @@ class LoginBrowsers:
             line = raw.strip().lstrip("﻿")
             if not line or line.startswith("#"):
                 continue
-            mail = outlook_otp.parse_line(line)
+            mail = hop_thu.parse_line(line)
             if not mail:
-                items.append({"line": n, "email": line.split("|")[0][:60], "state": "skipped",
-                              "message": "Sai định dạng (cần email|password|refresh_token|client_id)"})
+                items.append({"line": n, "email": re.split(r"[\s|,;]", line)[0][:60], "state": "skipped",
+                              "message": "Dòng thiếu email hoặc hộp thư nhận mã"})
                 continue
             key = mail["email"].lower()
             if key in seen:

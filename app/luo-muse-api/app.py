@@ -658,7 +658,7 @@ class AccountRequest(BaseModel):
 class AccountPatch(BaseModel):
     label: str | None = None
     enabled: bool | None = None
-    mail: str | None = None        # "email|password|refresh_token|client_id" để tự lấy OTP; "" = bỏ hộp thư đã lưu
+    mail: str | None = None        # chuỗi Outlook hoặc "email link-hộp-thư" để tự lấy OTP; "" = bỏ hộp thư đã lưu
 
 
 # ------------------------- 提示词构造 -------------------------
@@ -1897,7 +1897,7 @@ def login_account(payload: dict = Body(default={}), _=Depends(auth)):
     acc = store.get_account(aid) if aid else None
     if aid and not acc:
         raise HTTPException(404, "账号不存在")
-    # Tuỳ chọn: chuỗi "email|password|refresh_token|client_id" -> LUO tự điền email và tự lấy mã OTP từ Outlook.
+    # Tuỳ chọn: một dòng "email + hộp thư nhận mã" (xem hop_thu.parse_line) -> LUO tự điền email và tự lấy mã OTP.
     # Đăng nhập lại mà không gửi chuỗi thì dùng hộp thư đã lưu của tài khoản (nếu có).
     raw = str(payload.get("mail") or "").strip()
     mail = parse_mail_line(raw) if raw else ((acc or {}).get("mail") or None)
@@ -1905,10 +1905,10 @@ def login_account(payload: dict = Body(default={}), _=Depends(auth)):
 
 
 def parse_mail_line(raw: str) -> dict:
-    from outlook_otp import parse_line
+    from hop_thu import DINH_DANG, parse_line
     mail = parse_line(raw)
     if not mail:
-        raise HTTPException(400, "Chuỗi hộp thư không đúng dạng email|password|refresh_token|client_id")
+        raise HTTPException(400, f"Chuỗi hộp thư không đúng. Cần {DINH_DANG}")
     return mail
 
 
@@ -1922,8 +1922,8 @@ def login_status(token: str, _=Depends(auth)):
 
 @app.post("/admin/accounts/login-batch")
 def login_batch(payload: dict = Body(default={}), _=Depends(auth)):
-    """Thêm tài khoản theo lô: text gồm nhiều dòng email|password|refresh_token|client_id. LUO đăng nhập lần lượt
-    từng dòng trong Chrome (tự điền email + tự lấy OTP). Email đã có thì đăng nhập lại tài khoản đó."""
+    """Thêm tài khoản theo lô: text gồm nhiều dòng, mỗi dòng một tài khoản kèm hộp thư nhận mã (hop_thu.parse_line).
+    LUO đăng nhập lần lượt từng dòng trong Chrome (tự điền email + tự lấy OTP). Email đã có thì đăng nhập lại."""
     text = str(payload.get("text") or "")
     try:
         return logins.start_batch(text.splitlines(), int(payload.get("item_timeout") or 0) or 360)
