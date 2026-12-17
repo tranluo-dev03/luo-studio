@@ -28,6 +28,8 @@ BO = {
     # X0104: nhân vật Ấn Độ nói tiếng Ả Rập; X0105: cùng 20 nhân vật, lời Hindi. Cả hai: điện thoại ở cảnh 6 hiện robot AI của người dùng (nhân vật phụ DT: ảnh tham chiếu NGUOI_DT, Muse vẽ ngay lúc gen, KHÔNG đè hình ở hậu kỳ).
     "arab": dict(file="BIEN-THE-X0104-ARAB-20.json", nat="Indian", lang="ar", ngon="Arabic", tu_olha="إليك الطريقة", dt=True, ma="X0104", ten="Arabic", stt0=0),
     "hindi2": dict(file="BIEN-THE-X0105-HINDI-20.json", nat="Indian", lang="hi", ngon="Hindi", tu_olha="देखिए", dt=True, ma="X0105", ten="Hindi", stt0=0),
+    # X0105b: 30 nữ (máy LUO), cùng kịch bản X0105; tên biến thể = tên ảnh Drive (nu_gia_01, nu_trung_01, nu_tre_01…).
+    "hindi-nu": dict(file="BIEN-THE-X0105B-HINDI-NU-30.json", nat="Indian", lang="hi", ngon="Hindi", tu_olha="देखिए", dt=True, ten_anh=True),
 }
 
 # Điện thoại cầm trong cảnh 6: màn hình = robot AI của người dùng (ảnh nền xanh dương) + chữ "Talka AI". Robot đi vào cảnh như một "nhân vật" DT
@@ -122,10 +124,11 @@ def gioi(nu):
 
 def anh_path(bo, kind, stt):
     d = D.BO[bo][1]
+    ten = stt if isinstance(stt, str) else f"{kind}-{stt:02d}"
     for e in (".webp", ".png", ".jpg"):
-        if os.path.isfile(os.path.join(D.ANH, d, f"{kind}-{stt:02d}{e}")):
-            return REL + f"{d}/{kind}-{stt:02d}{e}"
-    raise FileNotFoundError(f"chưa có ảnh {kind}-{stt:02d} của bộ {bo} (chạy tai_anh_csv.py)")
+        if os.path.isfile(os.path.join(D.ANH, d, f"{ten}{e}")):
+            return REL + f"{d}/{ten}{e}"
+    raise FileNotFoundError(f"chưa có ảnh {ten} của bộ {bo} (chạy tai_anh_csv.py)")
 
 
 def main():
@@ -139,7 +142,7 @@ def main():
             lt, vong, n1 = luot(cfg["lang"], nu)
             v = {
                 # X0104/X0105: tên theo yêu cầu "<mã>_Speaker <Hindi|Arabic> <Nam|Nữ>_<STT>" (STT 01–20 cho cả hai dự án)
-                "name": (f"{cfg['ma']}_Speaker {cfg['ten']} {'Nữ' if nu else 'Nam'}_{stt + cfg['stt0']:02d}" if cfg.get("ma")
+                "name": stt if cfg.get("ten_anh") else (f"{cfg['ma']}_Speaker {cfg['ten']} {'Nữ' if nu else 'Nam'}_{stt + cfg['stt0']:02d}" if cfg.get("ma")
                          else f"bien-the-{stt:02d}-{'nu' if nu else 'nam'}-{tuoi}"),
                 "TEN_HOC": "the speaker", "VAI_HOC": "keynote speaker",
                 "NGUOI_HOC": (f"a {cfg['nat']} {'woman' if nu else 'man'} of about {tuoi} years old, with the face, hair, build "

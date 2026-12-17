@@ -41,3 +41,6 @@ Hậu kỳ: phần 1 phụ đề trắng viền đen giữa khung; phần 2 th�
 | `BIEN-THE-X0057-X0071-HINDI-20.json` | Hindi | 20 (10 nam, 10 nữ) | `...-6CANH.txt` (6 cảnh, lời Hindi từ CSV) |
 | `BIEN-THE-X0059-X0073-MEXICO-40.json` | Mexico | 40 | `...-6CANH.txt` (6 cảnh, lời Tây Ban Nha từ CSV) |
 Ảnh tải về `anh/brazil/`, `anh/brazil-robot/` (bien-the-NN + robot-NN), `anh/hindi/`, `anh/mexico/` bằng `cong-cu/tai_anh_csv.py`; file sinh bằng `cong-cu/tao_bien_the_csv.py`. Kịch bản đổi sang token đại từ ({{HE}}, {{HIS}}, {{HIM}}), {{NGON_NGU}}, {{TU_OLHA}}. Hindi: hậu kỳ dùng Nirmala UI + shaping complex. Đã `video-moi.py kiem-tra`: 0 lỗi. CHƯA gen thử.
+
+### X0105b — 30 nữ Hindi (máy LUO)
+`BIEN-THE-X0105B-HINDI-NU-30.json` — 30 nhân vật nữ (nu_gia / nu_trung / nu_tre 01–10), dùng kịch bản `KICH-BAN-X0105-HINDI.txt`. Tên biến thể = tên ảnh trên Drive. CSV gốc chép ở `csv/`, ảnh ở `anh/hindi-nu/<tên>.webp`. Dựng lại: `python cong-cu/tai_anh_csv.py hindi-nu` rồi `python cong-cu/tao_bien_the_csv.py hindi-nu`. Đã `kiem-tra`: 0 lỗi; đã nhập Studio (dự án `X0105b_MC Nunca_30 nu Hindi`). CHƯA gen thử.

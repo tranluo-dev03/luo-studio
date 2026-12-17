@@ -15,6 +15,8 @@ BO = {  # bộ: (tên file csv, thư mục anh)
     # Hai file này nằm ngay trong NHIPTY (không trong "MC Nunca"); phần tử 3,4 = (thư mục gốc, số cần trừ khỏi STT).
     "arab": ("X0104_MC Nunca_10 biến thể nhân vật HINDI_Arab.xlsx - 20 biến thể.csv", "arab", os.path.dirname(G), 0),
     "hindi2": ("X0105_MC Nunca_20 biến thể nhân vật HINDI.xlsx - 20 biến thể.csv", "arab", os.path.dirname(G), 20),
+    # X0105b: 30 nữ, STT dạng chữ (nu_gia_01…) = tên ảnh trên Drive; ảnh lưu anh/hindi-nu/<tên>.webp. CSV chép vào ../csv/.
+    "hindi-nu": ("X0105b_MC Nunca_30 BT_máy LUO_30 nữ.xlsx - 20 biến thể.csv", "hindi-nu", os.path.join(HERE, "..", "csv"), 0),
 }
 
 def doc(bo):
@@ -24,7 +26,9 @@ def doc(bo):
     rows = list(csv.reader(open(os.path.join(base, e[0]), encoding="utf-8-sig")))
     out = []
     for r in rows:
-        if r and re.match(r"Biến thể \d+$", r[0].strip()):
+        if r and re.match(r"Biến thể [a-z]+_[a-z]+_\d+$", r[0].strip()):
+            out.append((r[0].split()[-1], r[2], r[3], None, None))
+        elif r and re.match(r"Biến thể \d+$", r[0].strip()):
             out.append((int(r[0].split()[-1]) - off, r[2], r[3], r[4] if len(r) > 5 else None, r[5] if len(r) > 5 else None))
     return out
 
@@ -47,9 +51,11 @@ def tai(job):
 def main():
     jobs = []
     for bo, e in BO.items():
+        if sys.argv[1:] and bo not in sys.argv[1:]:   # python tai_anh_csv.py hindi-nu → chỉ tải bộ nêu tên
+            continue
         d = e[1]
         for stt, _, link, _, rlink in doc(bo):
-            jobs.append((os.path.join(ANH, d, f"bien-the-{stt:02d}"), link))
+            jobs.append((os.path.join(ANH, d, stt if isinstance(stt, str) else f"bien-the-{stt:02d}"), link))
             if rlink:
                 jobs.append((os.path.join(ANH, d, f"robot-{stt:02d}"), rlink))
     moi = 0; loi = []
