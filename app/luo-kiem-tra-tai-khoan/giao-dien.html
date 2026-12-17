@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tra tài khoản Muse</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#18202e; --mut:#69728a; --line:#e4e7ee; --acc:#2563eb; --accbg:#e8effe;
+          --ok:#0f7a55; --okbg:#e2f5ec; --warn:#93600b; --warnbg:#fcf0d6; --bad:#b4281f; --badbg:#fde8e6; --gray:#eef0f4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1218; --card:#181c25; --ink:#e8ebf2; --mut:#939db0; --line:#282e3b; --acc:#7aa5ff; --accbg:#1b2740;
+            --ok:#62d6aa; --okbg:#12301f; --warn:#f1c56f; --warnbg:#372b0f; --bad:#ff938a; --badbg:#3a1917; --gray:#222836; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 system-ui,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:1180px; margin:0 auto; padding:18px 20px 90px; }
+  .top { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
+  h1 { font-size:18px; margin:0; flex:1; }
+  button, select, input { font:inherit; color:inherit; }
+  .btn { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:7px 12px; cursor:pointer; }
+  .btn:hover { border-color:var(--mut); }
+  .btn.pri { background:var(--acc); border-color:var(--acc); color:#fff; font-weight:600; padding:9px 18px; }
+  .btn.pri:disabled { opacity:.45; cursor:default; }
+  .btn.stop { background:var(--bad); border-color:var(--bad); color:#fff; font-weight:600; }
+  .sw { display:inline-flex; align-items:center; gap:7px; cursor:pointer; user-select:none; padding:6px 10px; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  .sw i { width:30px; height:17px; border-radius:9px; background:var(--gray); position:relative; transition:.15s; }
+  .sw i::after { content:""; position:absolute; top:2px; left:2px; width:13px; height:13px; border-radius:50%; background:#fff; box-shadow:0 0 2px #0005; transition:.15s; }
+  .sw input { display:none; } .sw input:checked + i { background:var(--ok); } .sw input:checked + i::after { left:15px; }
+
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+  .tab { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:9px 16px; cursor:pointer; text-align:left; min-width:118px; }
+  .tab b { display:block; font-size:22px; line-height:1.15; font-variant-numeric:tabular-nums; }
+  .tab span { color:var(--mut); font-size:12.5px; }
+  .tab.on { border-color:var(--acc); background:var(--accbg); }
+  .tab.ok b { color:var(--ok); } .tab.bad b { color:var(--bad); } .tab.warn b { color:var(--warn); }
+  .subs { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 10px; min-height:0; }
+  .chip { border:1px solid var(--line); background:var(--card); border-radius:99px; padding:3px 11px; font-size:12.5px; cursor:pointer; }
+  .chip.on { border-color:var(--acc); background:var(--accbg); color:var(--acc); font-weight:600; }
+  .chip b { font-variant-numeric:tabular-nums; margin-left:4px; }
+
+  .filters { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:12px 0; }
+  .filters select, .filters input { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:7px 10px; }
+  .filters input { flex:1 1 180px; min-width:150px; }
+  .filters .count { color:var(--mut); font-size:13px; margin-left:auto; }
+
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  table { border-collapse:collapse; width:100%; }
+  th, td { padding:9px 12px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+  th { color:var(--mut); font-weight:600; font-size:12px; background:var(--card); position:sticky; top:0; z-index:1; }
+  tbody tr.r { cursor:pointer; } tbody tr.r:hover td { background:color-mix(in srgb, var(--acc) 5%, transparent); }
+  tr.now td { background:var(--accbg) !important; }
+  td.c { width:34px; } td.c input, th input { width:16px; height:16px; cursor:pointer; }
+  .em { font-weight:600; word-break:break-all; } .sm { color:var(--mut); font-size:12.5px; }
+  .pill { display:inline-block; padding:2px 10px; border-radius:99px; font-size:12.5px; font-weight:600; background:var(--gray); color:var(--mut); white-space:nowrap; }
+  .pill.ok { background:var(--okbg); color:var(--ok); } .pill.warn { background:var(--warnbg); color:var(--warn); } .pill.bad { background:var(--badbg); color:var(--bad); }
+  .meter { display:inline-block; width:70px; height:6px; border-radius:3px; background:var(--gray); vertical-align:middle; margin-right:7px; overflow:hidden; }
+  .meter i { display:block; height:100%; background:var(--ok); } .meter i.hi { background:var(--warn); } .meter i.full { background:var(--bad); }
+  tr.d td { background:var(--bg); font-size:13px; padding:10px 14px 12px 46px; }
+  .kv { display:grid; grid-template-columns:110px 1fr; gap:3px 12px; } .kv span:nth-child(odd) { color:var(--mut); }
+  .more { padding:12px; text-align:center; color:var(--mut); font-size:13px; }
+  .empty { padding:40px 20px; text-align:center; color:var(--mut); }
+  a { color:var(--acc); }
+
+  .dock { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); box-shadow:0 -4px 16px #0001; }
+  .dock .in { max-width:1180px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:14px; }
+  .dock .txt { flex:1; min-width:0; } .dock .txt div { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bar { height:5px; background:var(--gray); border-radius:3px; overflow:hidden; margin-top:6px; } .bar i { display:block; height:100%; background:var(--acc); transition:width .3s; }
+
+  dialog { border:1px solid var(--line); border-radius:12px; background:var(--card); color:var(--ink); padding:20px; width:min(520px, 92vw); }
+  dialog::backdrop { background:#0006; }
+  dialog h2 { font-size:16px; margin:0 0 14px; } dialog label { display:block; color:var(--mut); font-size:12.5px; margin:10px 0 4px; }
+  dialog input, dialog select { width:100%; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
+  dialog .row { display:flex; gap:8px; justify-content:flex-end; margin-top:18px; }
+  .err { background:var(--badbg); color:var(--bad); border-radius:8px; padding:8px 12px; margin-bottom:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1>Kiểm tra tài khoản Muse</h1>
+    <label class="sw" title="Mỗi tài khoản đăng nhập qua một IP khác. Tắt thì Muse thấy IP thật của máy."><input type="checkbox" id="vpn"><i></i>VPN</label>
+    <button class="btn" id="csv">Xuất CSV</button>
+    <button class="btn" id="caidat" title="Cài đặt">⚙</button>
+  </div>
+  <div id="loi" class="err" hidden></div>
+
+  <div class="tabs" id="tabs"></div>
+  <div class="subs" id="subs"></div>
+
+  <div class="filters">
+    <select id="fTab"></select><select id="fLo"></select><select id="fUser"></select><select id="fStatus"></select>
+    <input id="fTim" placeholder="Tìm email…">
+    <span class="count" id="dem"></span>
+  </div>
+
+  <div class="card">
+    <table>
+      <thead><tr><th class="c"><input type="checkbox" id="tatca" title="Chọn tất cả"></th><th>Tài khoản</th><th>Sheet</th><th>Kết quả</th><th>Hạn mức tuần</th><th>Kiểm tra</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+    <div id="them" class="more" hidden></div>
+  </div>
+</div>
+
+<div class="dock"><div class="in">
+  <div class="txt"><div id="dTxt"></div><div class="bar" id="dBar" hidden><i id="thanh"></i></div></div>
+  <button class="btn" id="boChon" hidden>Bỏ chọn</button>
+  <button class="btn pri" id="chay">Kiểm tra</button>
+  <button class="btn stop" id="dung" hidden>Dừng</button>
+</div></div>
+
+<dialog id="dlg">
+  <h2>Cài đặt</h2>
+  <label>Link Google Sheet</label><input id="nguon">
+  <label>Tên các tab (cách nhau dấu phẩy)</label><input id="tabsIn">
+  <label>Vùng VPN</label><select id="vung"></select>
+  <div class="sm" id="vpnTt" style="margin-top:6px"></div>
+  <label>Nghỉ giữa 2 tài khoản (giây)</label><input id="nghi" type="number" min="0" value="15">
+  <div class="row"><button class="btn" id="dong">Đóng</button><button class="btn pri" id="luu">Lưu và tải lại sheet</button></div>
+</dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S = { hang: [], chay: {}, nhan: {}, cfg: {} }, chon = new Set(), mo = new Set(), nhom = '*', loai = '', gioiHan = 200;
+const NHOM = { dung_duoc:'ok', het_han_muc:'het' };                 // còn lại có kết quả = 'loi', chưa có = 'chua'
+const nhomCua = h => !h.ket_qua ? 'chua' : (NHOM[h.ket_qua] || 'loi');
+const MAU = k => k === 'dung_duoc' ? 'ok' : k === 'het_han_muc' ? 'warn' : ['khong_co_ma','hop_thu_loi','hop_thu_captcha','loi_vpn','khong_ro_han_muc','loi'].includes(k) ? 'warn' : 'bad';
+
+async function api(path, body) {
+  const r = await fetch(path, body ? { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body) } : undefined);
+  return r.json();
+}
+function opts(sel, ten, vals) {
+  const key = vals.join('\n'); if (sel._key === key) return; sel._key = key;
+  const cur = sel.value;
+  sel.innerHTML = `<option value="">${ten}</option>` + vals.map(v => `<option>${esc(v)}</option>`).join('');
+  if ([...sel.options].some(o => o.value === cur)) sel.value = cur;
+}
+function nen() {   // lọc theo sheet (chưa tính nhóm kết quả) -> dùng để đếm các ô ở trên
+  const t = $('fTim').value.trim().toLowerCase();
+  return S.hang.filter(h => (!$('fTab').value || h.tab === $('fTab').value) && (!$('fLo').value || h.lo === $('fLo').value) &&
+    (!$('fUser').value || (h.user || '—') === $('fUser').value) && (!$('fStatus').value || (h.status || '—') === $('fStatus').value) &&
+    (!t || (h.email + ' ' + h.ghi_chu + ' ' + h.device).toLowerCase().includes(t)));
+}
+const loc = () => nen().filter(h => (nhom === '*' || nhomCua(h) === nhom) && (!loai || h.ket_qua === loai));
+
+function ve() {
+  const uniq = (ds, f) => [...new Set(ds.map(f))].sort((a, b) => a.localeCompare(b, 'vi', { numeric:true }));
+  opts($('fTab'), 'Mọi tab', uniq(S.hang, h => h.tab));
+  opts($('fLo'), 'Mọi lô', uniq(S.hang.filter(h => !$('fTab').value || h.tab === $('fTab').value), h => h.lo));
+  opts($('fUser'), 'Mọi user', uniq(S.hang, h => h.user || '—'));
+  opts($('fStatus'), 'Mọi trạng thái', uniq(S.hang, h => h.status || '—'));
+
+  const base = nen(), dem = { ok:0, het:0, loi:0, chua:0 };
+  base.forEach(h => dem[nhomCua(h)]++);
+  const o = (k, n, ten, cls) => `<button class="tab ${cls} ${nhom === k ? 'on' : ''}" data-k="${k}"><b>${n}</b><span>${ten}</span></button>`;
+  $('tabs').innerHTML = o('*', base.length, 'Tất cả', '') + o('ok', dem.ok, 'Dùng được', 'ok') + o('het', dem.het, 'Hết hạn mức', 'warn') +
+    o('loi', dem.loi, 'Lỗi', 'bad') + o('chua', dem.chua, 'Chưa kiểm tra', '');
+  for (const el of $('tabs').children) el.onclick = () => { nhom = el.dataset.k; loai = ''; gioiHan = 200; ve(); };
+
+  if (nhom === 'loi') {   // chia nhỏ từng loại lỗi
+    const c = {}; base.filter(h => nhomCua(h) === 'loi').forEach(h => c[h.ket_qua] = (c[h.ket_qua] || 0) + 1);
+    $('subs').innerHTML = Object.entries(c).sort((a, b) => b[1] - a[1]).map(([k, n]) =>
+      `<button class="chip ${loai === k ? 'on' : ''}" data-k="${k}">${esc(S.nhan[k] || k)}<b>${n}</b></button>`).join('');
+    for (const el of $('subs').children) el.onclick = () => { loai = loai === el.dataset.k ? '' : el.dataset.k; ve(); };
+  } else $('subs').innerHTML = '';
+
+  const ds = loc();
+  $('dem').textContent = `${ds.length} tài khoản`;
+  $('tatca').checked = ds.length > 0 && ds.every(h => chon.has(h.email));
+  const hien = S.chay.hien;
+  $('tb').innerHTML = ds.length ? ds.slice(0, gioiHan).map(h => {
+    const pct = h.tuan;
+    const hm = pct == null ? '<span class="sm">—</span>' :
+      `<span class="meter"><i class="${pct >= 100 ? 'full' : pct >= 80 ? 'hi' : ''}" style="width:${Math.min(100, pct)}%"></i></span>${pct}%` +
+      (h.reset ? `<div class="sm">reset ${esc(h.reset)}</div>` : '');
+    const kq = h.email === hien ? `<span class="pill">Đang kiểm tra…</span>`
+      : h.ket_qua ? `<span class="pill ${MAU(h.ket_qua)}">${esc(h.nhan)}</span>` : '<span class="sm">—</span>';
+    const luc = h.luc ? new Date(h.luc * 1000).toLocaleString('vi-VN', { day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit' }) : '';
+    let row = `<tr class="r ${h.email === hien ? 'now' : ''}" data-e="${esc(h.email)}">
+      <td class="c"><input type="checkbox" ${chon.has(h.email) ? 'checked' : ''}></td>
+      <td><div class="em">${esc(h.email)}</div><div class="sm">${esc([h.lo, h.user, h.device].filter(Boolean).join(' · '))}</div></td>
+      <td>${esc(h.status)}${h.ghi_chu ? `<div class="sm">${esc(h.ghi_chu)}</div>` : ''}</td>
+      <td>${kq}</td><td>${hm}</td><td class="sm">${luc}</td></tr>`;
+    if (mo.has(h.email)) {
+      const kv = [['Chi tiết', esc(h.chi_tiet)], ['Muse', esc(h.ket_noi)], ['Gói', esc(h.goi)], ['Token thêm', esc(h.them_con)], ['VPN', esc(h.vpn)],
+        ['Hộp thư', h.link ? `<a href="${esc(h.link)}" target="_blank" rel="noreferrer">${esc(h.hop_thu)}</a>` : esc(h.hop_thu)],
+        ['Trang Muse', h.ket_qua && h.ket_qua !== 'dung_duoc' ? esc(h.trang) : ''],
+        ['Ảnh chụp', h.anh ? `<a href="/anh/${encodeURIComponent(h.anh)}" target="_blank">Xem ảnh</a>` : '']]
+        .filter(x => x[1]).map(x => `<span>${x[0]}</span><span>${x[1]}</span>`).join('');
+      row += `<tr class="d"><td colspan="6"><div class="kv">${kv || '<span>Chưa kiểm tra</span><span></span>'}</div></td></tr>`;
+    }
+    return row;
+  }).join('') : `<tr><td colspan="6" class="empty">${S.hang.length ? 'Không có tài khoản nào khớp bộ lọc.' : 'Đang tải sheet…'}</td></tr>`;
+  $('them').hidden = ds.length <= gioiHan;
+  $('them').innerHTML = `<a href="#" id="xemThem">Hiện thêm (${ds.length - gioiHan} còn lại)</a>`;
+  if ($('xemThem')) $('xemThem').onclick = e => { e.preventDefault(); gioiHan += 300; ve(); };
+  for (const tr of $('tb').querySelectorAll('tr.r')) {
+    const e = tr.dataset.e, cb = tr.querySelector('input');
+    cb.onclick = ev => { ev.stopPropagation(); cb.checked ? chon.add(e) : chon.delete(e); veDock(); };
+    tr.onclick = () => { mo.has(e) ? mo.delete(e) : mo.add(e); ve(); };
+  }
+  $('loi').hidden = !S.loi_sheet; $('loi').textContent = 'Không đọc được sheet: ' + (S.loi_sheet || '');
+  if (document.activeElement !== $('vpn')) $('vpn').checked = !!(S.cfg && S.cfg.vpn);
+  veDock();
+}
+function mucTieu() {   // có chọn -> các dòng đã chọn; không chọn -> mọi dòng đang lọc
+  return chon.size ? S.hang.filter(h => chon.has(h.email)) : loc();
+}
+function veDock() {
+  const c = S.chay, ds = mucTieu();
+  $('chay').hidden = !!c.dang; $('dung').hidden = !c.dang; $('dBar').hidden = !c.dang;
+  $('boChon').hidden = !!c.dang || !chon.size;
+  if (c.dang) {
+    $('dTxt').innerHTML = `<b>${c.xong}/${c.tong}</b> · ${esc(c.hien)} <span class="sm">· ${esc(c.buoc)}</span>`;
+    $('thanh').style.width = (c.tong ? 100 * c.xong / c.tong : 0) + '%';
+  } else {
+    $('dTxt').innerHTML = chon.size ? `Đã chọn <b>${chon.size}</b> tài khoản` : `<span class="sm">Chọn dòng, hoặc bấm để kiểm tra cả ${ds.length} tài khoản đang lọc</span>`;
+    $('chay').textContent = `Kiểm tra ${ds.length} tài khoản`;
+    $('chay').disabled = !ds.length;
+  }
+}
+async function tai() { S = await api('/api/state'); ve(); }
+
+$('tatca').onchange = e => { loc().forEach(h => e.target.checked ? chon.add(h.email) : chon.delete(h.email)); ve(); };
+for (const id of ['fTab','fLo','fUser','fStatus']) $(id).onchange = () => { gioiHan = 200; ve(); };
+$('fTim').oninput = ve;
+$('boChon').onclick = () => { chon.clear(); ve(); };
+$('chay').onclick = async () => {
+  const ds = mucTieu(), dangDung = ds.filter(h => h.status === 'Đang sử dụng').length;
+  if (dangDung && !confirm(`${dangDung} tài khoản đang được người khác dùng.\nĐăng nhập từ máy này có thể làm họ bị đăng xuất. Vẫn kiểm tra?`)) return;
+  if (!chon.size && ds.length > 30 && !confirm(`Kiểm tra cả ${ds.length} tài khoản đang lọc?`)) return;
+  if (!S.cfg.vpn && !confirm('VPN đang tắt: Muse sẽ thấy IP thật của máy. Tiếp tục?')) return;
+  const r = await api('/api/chay', { emails: ds.map(h => h.email), nghi: +$('nghi').value || 0 });
+  if (!r.ok) alert(r.loi); else { chon.clear(); tai(); }
+};
+$('dung').onclick = async () => { await api('/api/dung', {}); tai(); };
+$('csv').onclick = () => { location.href = '/api/csv'; };
+$('vpn').onchange = async e => { await api('/api/vpn', { bat: e.target.checked }); tai(); };
+$('caidat').onclick = () => {
+  $('nguon').value = S.cfg.nguon || ''; $('tabsIn').value = (S.cfg.tabs || []).join(', ');
+  const v = S.vpn || { vung: {} };
+  $('vung').innerHTML = Object.entries(v.vung).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join(''); $('vung').value = S.cfg.vpn_vung;
+  $('vpnTt').textContent = v.da_cai ? `Touch VPN ${v.phien_ban} · chạy bằng ${v.ten_trinh_duyet}` : `Touch VPN chưa tải, sẽ tự tải ở lần chạy đầu · ${v.ten_trinh_duyet || ''}`;
+  $('dlg').showModal();
+};
+$('dong').onclick = () => $('dlg').close();
+$('luu').onclick = async () => {
+  $('luu').disabled = true;
+  await api('/api/vpn', { vung: $('vung').value });
+  const r = await api('/api/tai-lai', { nguon: $('nguon').value, tabs: $('tabsIn').value });
+  $('luu').disabled = false;
+  if (!r.ok) return alert(r.loi);
+  $('dlg').close(); tai();
+};
+tai();
+setInterval(() => { if (!$('dlg').open && (S.chay.dang || document.visibilityState === 'visible')) tai(); }, 2500);
+</script>
+</body>
+</html>
