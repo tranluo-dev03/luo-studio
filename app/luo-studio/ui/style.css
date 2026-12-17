@@ -410,6 +410,8 @@ details.cn-adv{margin:10px 0}details.cn-adv>summary{cursor:pointer;color:var(--m
 .gr-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .gr-top select,.gr-top input{background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:6px 9px;outline:none}
 .gr-top input{width:74px}.gr-top label{display:flex;align-items:center;gap:7px;color:var(--mute);font-size:12.5px}
+.gr-ta{position:relative}.gr-ta textarea{padding-right:38px!important;display:block}
+.gr-ta [data-ga="copy"]{position:absolute;top:6px;right:6px;opacity:.65}.gr-ta [data-ga="copy"]:hover{opacity:1}
 .gr textarea{width:100%;background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;outline:none;resize:vertical;font-size:13px;line-height:1.5;min-height:74px}
 .gr textarea:focus,.gr-top select:focus,.gr-top input:focus{border-color:var(--accent)}
 .gr [disabled]{opacity:.6}

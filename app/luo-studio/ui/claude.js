@@ -438,7 +438,8 @@ async function pageClaudeJob(id) {
             <label>Số lượng <input type="number" min="1" max="50" data-gk="count" value="${g.count}" ${lock ? "disabled" : ""}></label>
             <span class="tag ${cl}">${lb}${g.state === "xong" ? " · " + g.n + " biến thể" : ""}</span><span style="flex:1"></span>${acts}
             ${g.state === "dang_viet" ? "" : `<button class="ib danger" data-ga="rm" title="Bỏ nhóm này (không xoá file biến thể và dự án đã tạo)">${ico("trash")}</button>`}</div>
-          <textarea data-gk="desc" rows="3" ${lock ? "disabled" : ""} placeholder="${esc(CGPH[g.script])}">${esc(g.desc)}</textarea>
+          <div class="gr-ta"><textarea data-gk="desc" rows="3" ${lock ? "disabled" : ""} placeholder="${esc(CGPH[g.script])}">${esc(g.desc)}</textarea>
+            <button class="ib" data-ga="copy" title="Chép mô tả (prompt) của nhóm này">${ico("copy")}</button></div>
           ${g.state === "xong" ? `<div class="gr-info">File: ${esc(g.file)}${g.project_ok ? " · đã thêm thành dự án" : " · bấm Thêm dự án để đưa danh sách biến thể này vào Studio"}</div>` : ""}
           ${g.state === "loi" && g.note ? `<div class="gr-info" style="color:var(--err)">${esc(g.note)}</div>` : ""}</div>`;
       };
@@ -524,6 +525,15 @@ async function pageClaudeJob(id) {
       }
       if ((x = e.target.closest("[data-ga]"))) {
         const g = J.groups.find(q => q.id === x.closest("[data-g]").dataset.g), a = x.dataset.ga; if (!g) return;
+        if (a === "copy") {
+          const t = (x.closest("[data-g]").querySelector("textarea").value || "").trim();
+          if (!t) return toast("Ô này chưa có nội dung", 1);
+          // Trình duyệt chặn navigator.clipboard (cửa sổ ứng dụng, http) thì chép bằng ô ẩn + execCommand
+          const old = () => { const ta = document.createElement("textarea"); ta.value = t; ta.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(ta); ta.select();
+            let ok = false; try { ok = document.execCommand("copy"); } catch (_) {} ta.remove(); toast(ok ? "Đã chép mô tả nhóm" : "Không chép được", !ok); };
+          if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(t).then(() => toast("Đã chép mô tả nhóm"), old);
+          return old();
+        }
         if (a === "rm") {
           if ((g.desc.trim() || g.state === "xong") && !confirm(g.state === "xong" ? "Bỏ nhóm này khỏi danh sách? File biến thể và dự án đã tạo vẫn được giữ." : "Bỏ nhóm này?")) return;
           J.groups = J.groups.filter(q => q !== g); (J.removed = J.removed || []).push(g.id); drawGroups(j); return saveGroups();
