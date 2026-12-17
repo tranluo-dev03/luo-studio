@@ -34,6 +34,16 @@ NHOM = {   # nhóm phân vai -> mã ngôn ngữ, tên trong dự án, loại h�
 }
 
 
+# Phòng phỏng vấn của bộ 30 (góp ý 02/12/2026: phòng cũ chỉ có cái bàn, thiếu chuyên nghiệp)
+PV_MOI = "bright soft daylight from tall office windows in a modern professional corporate meeting room"
+NEN_PV = ("a modern professional corporate meeting room on a high floor: a wide dark-walnut meeting desk with a closed laptop and a clipboard on it, "
+          "black leather high-back office chairs, floor-to-ceiling windows with a softly blurred city skyline along one side, a light grey acoustic wall panel "
+          "with a framed abstract print, a tall green potted plant in the corner and a glass wall to the corridor with frosted stripes; no text or logos anywhere")
+CHO_NGOI = ("SEATING, the same in every shot of this room: the young mother always sits on the LEFT side of the desk facing right, the interviewer always sits "
+            "on the RIGHT side of the desk facing left; they face each other across the desk; the baby is always in the young mother's arms against her chest and "
+            "is visible in the frame.")
+
+
 def thay(s, cu, moi):
     assert s.count(cu) == 1, ("không khớp bản gốc", cu[:90], s.count(cu))
     return s.replace(cu, moi)
@@ -49,26 +59,70 @@ def kich_ban(g, goc):
     n = NHOM[g]
     TK.ANG, TK.SC, TK.HEAD, TK.PART2 = copy.deepcopy(goc[0]), copy.deepcopy(goc[1]), goc[2], goc[3]
     TK.SC3, TK.HEAD3 = copy.deepcopy(goc[4]), goc[5]
-    TK.ANG["A"] = ("góc A: mẹ bế con nhìn hai người đàn ông (bố cục theo việc đang làm)", "{{MD_ANH_SANG}}",
-                   "CAMERA ANGLE A, vertical shot: {{MD_KHUNG_DAU}} {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_MO_DAU}}, holds {{DAO_BE}} against the chest with one arm and "
-                   "{{DAO_CAM}} in the other hand. The two men are {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_MD}}, and {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_MD}}; "
-                   "they are {{MD_HAI_ONG_LAM}}. The place: {{NEN_SAN}}.", ["HOC", "CHONG", "BAN"])
+    # Cảnh 1 (góp ý 02/12): mẹ đứng CÁCH XA hai người đàn ông 5-8 m, góc điện ảnh chéo từ sau vai mẹ nhìn về phía họ; mặt bình thường (chưa nghe thấy gì).
+    TK.ANG["A"] = ("góc A: góc điện ảnh chéo sau vai mẹ, mẹ bế con đứng xa 5-8 m nhìn hai người đàn ông", "{{MD_ANH_SANG}}",
+                   "CAMERA ANGLE A, cinematic vertical shot from slightly behind and to the right of the young mother, looking past her toward the two men: "
+                   "{{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_MO_DAU}}, stands in the left foreground {{MD_CHO_ME}}, from the waist up, seen from behind her right shoulder "
+                   "at a diagonal: her shoulder, the back and side of her head and the side of her face are visible, her face calm and neutral, with no emotion yet. "
+                   "She holds {{DAO_BE}} against her chest with one arm, the baby's head clearly visible past her arm, and {{DAO_CAM}} in the other hand. "
+                   "FAR AWAY from her, about six to eight metres away across open space, in the middle distance on the right of the frame, {{MD_XA}}: "
+                   "{{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_MD}}, and {{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_MD}}; they are {{MD_HAI_ONG_LAM}}, "
+                   "turned toward each other as if chatting, paying no attention to her; they look small in the frame, their whole bodies visible, and a wide empty gap "
+                   "separates them from her. The place: {{NEN_SAN}}.", ["HOC", "CHONG", "BAN"])
     TK.ANG["B"] = ("góc B: hai người đàn ông đang làm, chồng trái, bạn phải", "{{MD_ANH_SANG}}",
                    "CAMERA ANGLE B, medium shot in {{NEN_SAN}}: {{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_MD}}, on the left {{MD_B_TRAI}}; "
                    "{{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_MD}}, on the right {{MD_B_PHAI}}. The two men are turned slightly toward each other, three-quarters to the camera.",
                    ["CHONG", "BAN"])
-    vn, _, body, people = TK.ANG["C"]
-    TK.ANG["C"] = (vn, "{{MD_SANG_BEP}}", thay(body, "wearing {{DO_NHA}}", "wearing {{DO_MO_DAU}}"), people)
+    # Cảnh 5-6 (góp ý 02/12): khóc, hôn con và bỏ đi NGAY TẠI chỗ đứng ở cảnh 1 (không phải trong bếp); khóc suốt hai cảnh.
+    TK.ANG["C"] = ("góc C: cận mặt mẹ bế con tại đúng chỗ đứng ở cảnh 1 (ngược hướng máy), mắt đỏ, đang khóc", "{{MD_ANH_SANG}}",
+                   "NEW CAMERA ANGLE, much closer than the layout reference, in the same place, the same light, the same clothes and the same baby as the layout reference: "
+                   "a close medium shot of {{TEN_HOC}} ({{NGUOI_HOC}}), wearing {{DO_MO_DAU}}, standing on the same spot {{MD_CHO_ME}}, from the waist up, centred, facing the camera; "
+                   "the camera now faces her from the direction of the two men, who are NOT in this shot. One arm cradles {{DAO_BE}} against her chest, the baby clearly visible, "
+                   "{{DAO_CAM}} held low in the other hand. Her eyes are red and wet, tears on her cheeks. Behind her, softly out of focus, the part of {{NEN_SAN}} where she stands.",
+                   ["HOC"])
+    # Phòng phỏng vấn (góp ý 02/12): văn phòng / phòng họp chuyên nghiệp; vị trí ngồi cố định khi đổi góc; em bé luôn trong tay mẹ.
+    for k in ("H", "I", "J", "W", "X", "Y"):
+        vn, light, body, people = TK.ANG[k]
+        assert light == TK.PV, k
+        for cu, moi in (("light wooden desk with metal legs", "wide dark-walnut meeting desk"), ("light wooden desk", "dark-walnut meeting desk"),
+                        ("the beige wall behind her", "the softly blurred meeting room behind her"), ("sits on a chair on the left", "sits in a black office chair on the left"),
+                        ("the back of her head with the ponytail", "the back of her head"), ("in the navy blue jacket of {{DO_PHONG_VAN}}", "wearing {{DO_PHONG_VAN}}")):
+            body = body.replace(cu, moi)
+        TK.ANG[k] = (vn, PV_MOI, body + ("" if k == "Y" else " " + CHO_NGOI), people)
     goc_may("I", "black blazer sleeve", "{{MD_TAY_PV}}")
-    goc_may("J", "in the navy blue jacket of {{DO_PHONG_VAN}}", "wearing {{DO_PHONG_VAN}}")
+    goc_may("J", "at the left edge only the blurred shoulder of {{TEN_HOC}} wearing {{DO_PHONG_VAN}}.",
+            "at the left edge, out of focus, the shoulder and the back of the head of {{TEN_HOC}} wearing {{DO_PHONG_VAN}}, with {{DAO_BE}} in her arms: "
+            "the baby's head resting on her shoulder is clearly visible at the left edge.")
     goc_may("N", "{{TEN_CHONG}} ({{NGUOI_CHONG}}) stands just behind her", "{{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, stands just behind her")
     # phần 3: NGUOI_CHONG / NGUOI_BAN của bộ 30 không có áo, nên góc S ghi áo ở nhà riêng
     goc_may("S", "{{TEN_CHONG}} ({{NGUOI_CHONG}}) sits on a chair", "{{TEN_CHONG}} ({{NGUOI_CHONG}}), wearing {{DO_CHONG_TOI}}, sits on a chair")
     goc_may("S", "{{TEN_BAN}} ({{NGUOI_BAN}}) sits on another chair", "{{TEN_BAN}} ({{NGUOI_BAN}}), wearing {{DO_BAN_TOI}}, sits on another chair")
     s = TK.SC
     assert [x["g"] for x in s[:6]] == ["A", "B", "B", "B", "C", "C"], "cảnh 1-6 của bản gốc đã đổi bố trí"
-    s[0].update(eye="the young mother looks toward the two men with a hurt look, then down at the baby", dien="Mẹ bế con nhìn hai người đàn ông, hôn đầu con.",
-                cuoi="Mẹ hôn đầu con.", act="she bends her head and kisses the baby's head while the two men keep {{MD_HAI_ONG_LAM}}")
+    s[0].update(eye="the young mother looks at the two men far away with a calm, neutral face",
+                dien="Mẹ bế con đứng xa 5-8 m, bình thản nhìn hai người đàn ông đang làm và trò chuyện (chưa nghe thấy gì).",
+                cuoi="Mẹ vẫn đứng chỗ cũ nhìn về phía hai người đàn ông, mặt bình thường.",
+                act="she stands still on the same spot holding the baby and calmly watches the two men far away, her face neutral because she has not heard anything yet; "
+                    "the two men keep {{MD_HAI_ONG_LAM}} far away, turned toward each other as if chatting, too far away to see their mouths")
+    s[4].update(eye="the young mother looks just past the camera toward the two men with a hurt look, then down at the baby, never into the lens",
+                dien="Cận mẹ tại chỗ đứng cảnh 1: mắt ngấn nước, khóc, cúi hôn con; vẫn khóc sau khi hôn.",
+                cuoi="Mẹ áp môi lên đầu con, vẫn khóc, nước mắt trên má.", layout=1,
+                act="she keeps looking toward the two men with a hurt look, tears fill her eyes and run down her cheeks, her chin trembles, then she lowers her face and "
+                    "presses her lips to the baby's head and stays like that, still crying quietly, tears on her cheeks; restrained and natural, no loud sobbing, "
+                    "her face never turns calm or blank")
+    s[5].update(eye="the young mother looks down at the baby, tearful", dien="Mẹ vẫn khóc, ôm con quay lưng rời khỏi chỗ đứng ở cảnh 1.",
+                cuoi="Mẹ vẫn khóc, ôm con đi khỏi chỗ đứng.",
+                act="from exactly this pose, still crying quietly the whole clip, with red wet eyes, tears on her cheeks and trembling lips, restrained and natural, "
+                    "no loud sobbing and never a calm or blank face, she lifts her face from the baby's head, turns away and walks slowly {{MD_DI}}, holding the baby close, "
+                    "leaving the spot where she stood")
+    for x in s[9:16]:   # cảnh 10-16 phòng phỏng vấn: em bé luôn trong tay mẹ
+        x["who"] = "Only {{TEN_HOC}}, holding the baby in her arms the whole clip, and {{TEN_JEFA}} are in this clip; nobody else appears."
+    assert [x["g"] for x in s[9:16]] == ["H", "H", "H", "I", "J", "J", "I"], "cảnh 10-16 của bản gốc đã đổi bố trí"
+    s[13]["layout"] = 10   # cảnh 14 (góc J): cùng phòng, cùng chỗ ngồi với cảnh 10
+    for x in TK.SC3:
+        if x["g"] in ("W", "X", "Y"):
+            x["who"] = ("Only {{TEN_HOC}}, holding the baby in her arms the whole clip, and {{TEN_GD}} are in this clip; nobody else appears." if x["g"] != "Y"
+                        else "Only {{TEN_HOC}}, holding the baby in her arms the whole clip, is in this clip; nobody else appears.")
     for i, dien in enumerate(("Chồng vừa làm vừa kể xấu vợ với bạn.", "Chồng tiếp tục chê, bạn cười mỉm.", "Chồng buông câu hối hận, bạn cười."), 1):
         s[i].update(dien=dien, cuoi="Chồng và bạn giữ nguyên chỗ, miệng khép.", act="{{MD_DONG_%s}}" % ("MOT", "HAI", "BA")[i - 1])   # tên token không được có chữ số (Studio không thay)
     for x in s:
@@ -125,7 +179,7 @@ def bien_the(g, i, code, base, token_dt, ref_dt):
     mau_c = DL.MAU_CHONG[ban_chu] if DL.MAU_CHONG[ban_chu].split()[-1] != mau_me.split()[-1] else "charcoal grey"
     mau_b = DL.MAU_BAN[ban_chu] if DL.MAU_BAN[ban_chu] != mau_me else "light blue"
     v = {k: copy.deepcopy(x) for k, x in base.items() if k not in ("name", "LUOT", "refs", "DAO_DIA", "DAO_BEP_NUONG", "NEN_CUOI")}
-    v = dict({"name": f"0112_{n['ten']} Nói xấu vợ {so:02d}_003"}, **v)
+    v = dict({"name": f"{n['ten']}_Nói xấu vợ_003_{so:02d}"}, **v)
     me = re.sub(r"(in her (early|mid|late) (twenties|thirties|forties)|about (thirty|forty))", "in her early twenties", mo_ta(ma["HOC"]))   # lời thoại: 23 tuổi
     bao = ", well-groomed with a neat haircut and healthy skin, looking successful and comfortable"
     v.update({
@@ -150,7 +204,7 @@ def bien_the(g, i, code, base, token_dt, ref_dt):
         "DO_CHONG_TOI": f"a clean well-fitted {DL.CHONG_TOI[i]} and dark jeans",
         "MD_TAY_PV": tay_pv, "MD_ANH_SANG": sang, "NEN_SAN": canh,
         "MD_SANG_BEP": DL.BEP[gio][0], "NEN_BEP": DL.BEP[gio][1],
-        "MD_KHUNG_DAU": viec["khung"], "MD_HAI_ONG_LAM": viec["lam"], "MD_B_TRAI": viec["trai"], "MD_B_PHAI": viec["phai"],
+        "MD_CHO_ME": viec["cho"], "MD_XA": viec["xa"], "MD_DI": viec["di"], "NEN_PV": NEN_PV, "MD_HAI_ONG_LAM": viec["lam"], "MD_B_TRAI": viec["trai"], "MD_B_PHAI": viec["phai"],
         "MD_DONG_MOT": viec["d"][0], "MD_DONG_HAI": viec["d"][1], "MD_DONG_BA": viec["d"][2], "DAO_CAM": viec["cam"],
         "UNG_VIEN": "four young job candidates in business clothes: a man in a navy suit and three women in grey, light-blue and black outfits",
     })

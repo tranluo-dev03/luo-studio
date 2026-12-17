@@ -36,7 +36,7 @@ Ba nhóm ngôn ngữ (mỗi nhóm 10 video, không video nào là biến thể c
 | `0112_English Nói xấu vợ_003` | Tiếng Anh (dịch; vẫn học tiếng Anh) | Âu Mỹ | da trắng | Âu Mỹ | Âu Mỹ | `bbq-mo-dau-gia-su-ai` |
 | `0112_Hindi Nói xấu vợ_003` | Hindi (dịch; "from India") | Ấn Độ | da trắng | Ấn Độ | Ấn Độ | `bbq-mo-dau-gia-su-ai-hindi` |
 
-Tên biến thể: `0112_<Spanish|English|Hindi> Nói xấu vợ NN_003` (NN = 01-10). Bảng mã nhân vật từng biến thể: `PHAN-VAI-30.md`.
+Tên biến thể: `<Spanish|English|Hindi>_Nói xấu vợ_003_NN` (NN = 01-10, đổi 02/12/2026). Bảng mã nhân vật từng biến thể: `PHAN-VAI-30.md`.
 Lời thoại ba ngôn ngữ: `LOI-THOAI-3-NGON-NGU.md`. Chồng và bạn chồng đều phải trông thành đạt, sạch sẽ kể cả khi mặc đồ lao động.
 
 Mỗi biến thể có 7 ảnh tham chiếu: 5 mặt cắt từ kho, robot Talka AI, màn hình điện thoại Talka AI.
